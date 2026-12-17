@@ -1,0 +1,30 @@
+// One eligibility query per pilot on the periodic safety pass. Keep the
+// immediate queue-change path and the one-loop cancellation check unmodified.
+bool SA3_SyncTrialCards(bool tc,bool run){
+    int p;
+    int i;
+    int count=0;
+    int j;
+    int[12] pending;
+    bool available;
+    abilcmd cmd;
+    if(!run || !SA3_TestFleetOn || !GameEventList){return true;}
+    for(p=1;p<=12;p+=1){
+        if(SA3_TrialChoice[p]==0 && SA3_TrialAllowed(p)){
+            pending[count]=p;
+            count+=1;
+        }
+    }
+    if(count==0){return true;}
+    for(i=1;i<=15;i+=1){
+        cmd=AbilityCommand("SA3TestYard",i-1);
+        for(j=0;j<count;j+=1){
+            p=pending[j];
+            available=HashIterationCount[p]=="" && !SA3_TrialTaken(p,i);
+            if(available!=TechTreeAbilityIsAllowed(p,cmd)){
+                TechTreeAbilityAllow(p,cmd,available);
+            }
+        }
+    }
+    return true;
+}

@@ -119,9 +119,13 @@ bool SA3_BallotTest(bool tc,bool run){
 }
 '''
 
-def create(label):
-    ar=src()
-    ch=integrate.build(ar)
+def create(label,candidate=None):
+    if candidate:
+        ar=integrate.mpyq.MPQArchive(str(integrate.folder/candidate/integrate.dst))
+        ch={code:ar.read_file(code)}
+    else:
+        ar=src()
+        ch=integrate.build(ar)
     script=ch.pop(code)
     if b'int SA3_TowerKiller(' not in script:
         script=tower.apply(script)
@@ -136,4 +140,4 @@ def create(label):
     laboratory(label,probe(script,body,34),ar,ch)
 
 if __name__=='__main__':
-    create(sys.argv[1])
+    create(*sys.argv[1:])

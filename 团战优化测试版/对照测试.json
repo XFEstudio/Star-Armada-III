@@ -1,0 +1,1326 @@
+{
+  "客户端": "5.0.15.98370",
+  "随机种子": 2701,
+  "计时单位": "毫秒，每批包含四个模拟循环、一次图像和状态回传，无实时锁步",
+  "计时分段": "按每批结束循环划分，空闲 580 至 828，交火 832 至 1084，密集弹着 1088 至 1340，后段 1344 至 1456",
+  "交付版本": "BattleK",
+  "专项": {
+    "构建": {
+      "base": "9ff449500dde42ec1873968f3e25a26eecc2590dad01ac77369cb914757bd708",
+      "sha256": "f610624f61f4691efcbc13fa6fdea8c0dc06389a68b3a306e99fdbe7a60fca11",
+      "lobby": [
+        {
+          "source": "work\\fleet\\BattleK\\星系舰队III纯净版.SC2Map",
+          "dry_run": false,
+          "values": [
+            "正常模式",
+            "死亡比赛",
+            "沙盒模式",
+            "攻城模式",
+            "统治模式",
+            "禁用",
+            "启用"
+          ],
+          "variants": [
+            {
+              "name": "随机分队",
+              "hidden": 49,
+              "random_team": true
+            },
+            {
+              "name": "自由车队",
+              "hidden": 1,
+              "random_team": false
+            }
+          ],
+          "attributes_sha256": "f3d66d787d73f55c86a44a3e056c5f9512aaa9373e35dae422f047c8fd087fd5"
+        }
+      ],
+      "team": {
+        "scriptSha256": "59601515dadfa908010794af60acad545c2b81e6da00a256e6a12869f99dce37",
+        "results": [
+          {
+            "lobby": "3v3",
+            "layouts": 2,
+            "perVariant": 128,
+            "distinctTeam1PerLayout": 20
+          },
+          {
+            "lobby": "4v4",
+            "layouts": 2,
+            "perVariant": 512,
+            "distinctTeam1PerLayout": 70
+          },
+          {
+            "lobby": "5v5",
+            "layouts": 2,
+            "perVariant": 2048,
+            "distinctTeam1PerLayout": 252
+          },
+          {
+            "lobby": "6v6",
+            "layouts": 2,
+            "perVariant": 8192,
+            "distinctTeam1PerLayout": 924
+          },
+          {
+            "lobby": "3v5",
+            "layouts": 2,
+            "perVariant": 512,
+            "distinctTeam1PerLayout": 56
+          },
+          {
+            "lobby": "5v4",
+            "layouts": 2,
+            "perVariant": 1024,
+            "distinctTeam1PerLayout": 126
+          }
+        ],
+        "variantRuns": 24832,
+        "fallbackRuns": 24
+      },
+      "stats": "PASS: 12 viewers x 12 players, persistence, duplicate prevention, unsigned or invalid bank, no solo/sandbox writes, all modes, limits { saves: 70, labels: 648 }\n",
+      "actors": {
+        "removed_light_creates": 64,
+        "affected_detonations": 31,
+        "removed_water_queries": {
+          "CActorMissile": 139,
+          "CActorUnit": 222
+        },
+        "sha256": "705a1847edb82a0e45e00c2c08027a7a1b7301b9e9e3e06393b6b61e6952fa49",
+        "minimal_hosts": [
+          "DetonationANYPROJECTILETEMPDummySpecial",
+          "DetonationAntiMatterMissileDummy",
+          "DetonationLancerMissileDummy",
+          "DetonationSyrexMissileDummy",
+          "DetonationGattlingShellDummy",
+          "DetonationGattlingShellDummySpecial",
+          "DetonationFlakShellDummy",
+          "DetonationRagnarokMissileDummy"
+        ],
+        "burst_layers": {
+          "groups": [
+            "DetonationArmageddonBombCloud",
+            "DetonationBlackHole",
+            "DetonationHeavyAntiMaterNuclearMissileCloud",
+            "DetonationHeavyNuclearMissileCloud",
+            "DetonationMediumNuclearDeathCloud",
+            "DetonationMediumNuclearMissileCloud",
+            "DetonationMicroNuclearShapeChargeTorpedos",
+            "DetonationNuclearCheeseToasterSpawnerDeath",
+            "DetonationNuclearMissileNGCloud",
+            "DetonationNuclearMissileSmall",
+            "DetonationNuclearMissileSmallCloud",
+            "DetonationNuclearMissileSmallCloud2",
+            "DetonationNuclearMissileSmallCloudBlue",
+            "DetonationNuclearSmallCloud",
+            "DetonationNuclearUltimate",
+            "DetonationSmallNuclearMissileCloud",
+            "DetonationTerranBaseCoreCloud"
+          ],
+          "removed_models": 34,
+          "removed_extra_lights": 17,
+          "tinted_models": 20
+        }
+      },
+      "entries": 2479,
+      "changed": [
+        "SA3Pure.galaxy",
+        "Base.SC2Data\\GameData\\ActorData.xml",
+        "(attributes)"
+      ]
+    },
+    "加面板前脚本SHA256": "c876650bcfc1655008c68ed456679f795ec5a74e9e4375b034123c3a1e5f1583",
+    "血盾面板": [
+      {
+        "shieldB": 30000,
+        "shieldA": 5000,
+        "unchanged": 84,
+        "errors": 0,
+        "checks": 1188
+      },
+      {
+        "shieldB": 30000,
+        "shieldA": 5000,
+        "unchanged": 0,
+        "errors": 0,
+        "checks": 1188
+      }
+    ],
+    "船坞": {
+      "switchDead": 0,
+      "lock": 1,
+      "regular": 1,
+      "duplicate": 0,
+      "native": 1,
+      "rebuilt": 1,
+      "warp": 1,
+      "again": 1,
+      "switch": 0,
+      "alive": 1,
+      "lives": 5,
+      "end": 3,
+      "ordered": 1,
+      "disabled": 0,
+      "ready": 15,
+      "rebuild": 1,
+      "after": 4,
+      "done": 1,
+      "firstTime": 20,
+      "hidden": 0,
+      "panel": 374,
+      "valid": 1,
+      "againTime": 20,
+      "hashed": 1,
+      "selected": 1,
+      "queued": 1,
+      "before": 0,
+      "access": 1,
+      "voted": 1
+    },
+    "赏金校验数量": 306,
+    "塔身生成和槽位复用": {
+      "VoidAfter35ChildAlive": 0,
+      "Void1Recent": 1,
+      "Void1Impacts": 1,
+      "Void1Used": 14,
+      "Beam1Impacts": 1,
+      "Beam1Body": 22282243,
+      "Beam2Recent": 1,
+      "Beam2Source": 225,
+      "Beam2Magazine": 1,
+      "Beam1Magazine": 1,
+      "Void2Source": 225,
+      "VoidAfter35HolderAlive": 0,
+      "BeamAfter1HolderAlive": 1,
+      "Beam2Prior": 16,
+      "BeamAfter35ChildAlive": 0,
+      "BeamAfter35HolderAlive": 0,
+      "VoidAfter1ChildAlive": 0,
+      "Void1Magazine": 1,
+      "Beam1Source": 225,
+      "Beam1Slots": 1,
+      "Beam1Slot": 13,
+      "Beam2Slot": 13,
+      "Void1Body": 26214403,
+      "Void2Prior": 16,
+      "Void2Attached": 1,
+      "Beam1Used": 14,
+      "owner": 14,
+      "Void2Recent": 1,
+      "Void2Impacts": 1,
+      "Void2Magazine": 1,
+      "Beam2Slots": 1,
+      "Void1Attached": 1,
+      "Void2Used": 14,
+      "Beam2Body": 46137346,
+      "Beam1Prior": 16,
+      "Beam1Attached": 1,
+      "Beam1Holder": 12058627,
+      "BeamAfter1ChildAlive": 0,
+      "Void1Prior": 16,
+      "Beam1Recent": 1,
+      "Void1Holder": 31195139,
+      "done": 1,
+      "Void2Slot": 12,
+      "Void2Holder": 45875203,
+      "Beam2Impacts": 1,
+      "Beam2Attached": 1,
+      "Void1Source": 225,
+      "Void1Slot": 12,
+      "Void2Body": 45088774,
+      "Beam2Used": 14,
+      "Void1Slots": 1,
+      "Beam2Holder": 42991623,
+      "VoidAfter1HolderAlive": 0,
+      "Void2Slots": 1
+    },
+    "防御塔一致项": 156,
+    "交付包测试终点": 1350
+  },
+  "提示": "此文件为添加面板前的单客户端试验，最终版两人同局数据见多人同步测试.json。",
+  "G常规": {
+    "国服1.2": {
+      "局数": 12,
+      "毫秒": {
+        "空闲": {
+          "批次数": 756,
+          "每批中位数": 22.64,
+          "每批P95": 42.795,
+          "最慢批次": 155.567,
+          "每局总耗时中位数": 1658.579,
+          "每局总耗时均值": 1653.696,
+          "各局总耗时": [
+            1640.567,
+            1504.809,
+            1595.861,
+            1657.809,
+            1523.876,
+            1659.348,
+            1553.212,
+            1684.335,
+            1772.778,
+            1707.319,
+            1830.299,
+            1714.135
+          ]
+        },
+        "首轮交火": {
+          "批次数": 768,
+          "每批中位数": 47.31,
+          "每批P95": 157.804,
+          "最慢批次": 248.687,
+          "每局总耗时中位数": 3715.414,
+          "每局总耗时均值": 3780.385,
+          "各局总耗时": [
+            3960.863,
+            3617.319,
+            4161.968,
+            3679.991,
+            3577.371,
+            3688.067,
+            3784.883,
+            3621.941,
+            3973.053,
+            3742.76,
+            3937.844,
+            3618.555
+          ]
+        },
+        "密集弹着": {
+          "批次数": 768,
+          "每批中位数": 52.196,
+          "每批P95": 64.175,
+          "最慢批次": 100.714,
+          "每局总耗时中位数": 3331.366,
+          "每局总耗时均值": 3388.38,
+          "各局总耗时": [
+            3289.312,
+            3253.02,
+            3519.711,
+            3194.358,
+            3221.717,
+            3263.506,
+            3420.602,
+            3330.717,
+            3531.779,
+            3602.905,
+            3700.922,
+            3332.015
+          ]
+        },
+        "团战合计": {
+          "批次数": 1536,
+          "每批中位数": 51.163,
+          "每批P95": 87.956,
+          "最慢批次": 248.687,
+          "每局总耗时中位数": 7079.071,
+          "每局总耗时均值": 7168.765,
+          "各局总耗时": [
+            7250.176,
+            6870.338,
+            7681.68,
+            6874.349,
+            6799.088,
+            6951.573,
+            7205.485,
+            6952.658,
+            7504.832,
+            7345.666,
+            7638.765,
+            6950.571
+          ]
+        },
+        "后段": {
+          "批次数": 348,
+          "每批中位数": 37.832,
+          "每批P95": 52.009,
+          "最慢批次": 74.887,
+          "每局总耗时中位数": 1135.679,
+          "每局总耗时均值": 1144.607,
+          "各局总耗时": [
+            1116.565,
+            1154.135,
+            1116.47,
+            1140.514,
+            1130.845,
+            1184.876,
+            1085.18,
+            1078.739,
+            1218.537,
+            1161.436,
+            1228.78,
+            1119.207
+          ]
+        }
+      },
+      "计数": {
+        "Sum": 43958,
+        "AfterMinerals": 1340,
+        "AfterHudValueWrites": 2136,
+        "AfterDamage": 10067,
+        "PeakDead": 3949,
+        "FightGas": 676,
+        "PeakDamage": 8800,
+        "BaseHudTicks": 49,
+        "PeakHudValueWrites": 1944,
+        "BaseHudValueWrites": 1176,
+        "Errors": 0,
+        "AfterHudTicks": 89,
+        "AfterGas": 686,
+        "BaseHudLayerWrites": 0,
+        "BaseMinerals": 1300,
+        "BaseBorn": 0,
+        "AfterDeaths": 0,
+        "FightDamage": 5327,
+        "BaseDeaths": 0,
+        "BaseTowerCallbacks": 246,
+        "AfterHudMaxWrites": 2136,
+        "AfterBorn": 4833,
+        "PeakBorn": 4437,
+        "FightDeaths": 0,
+        "FightKills": 0,
+        "FightMinerals": 1315,
+        "FightDead": 1529,
+        "FightBorn": 1704,
+        "BaseKills": 0,
+        "AfterDead": 4715,
+        "PeakHudTicks": 81,
+        "BaseDamage": 0,
+        "AfterTowerCallbacks": 10313,
+        "PeakKills": 0,
+        "PeakTowerCallbacks": 9046,
+        "FightHudLayerWrites": 0,
+        "AfterHudLayerWrites": 0,
+        "PeakMinerals": 1330,
+        "FightHudTicks": 65,
+        "BaseDead": 0,
+        "AfterKills": 0,
+        "PeakHudLayerWrites": 0,
+        "PeakHudMaxWrites": 1944,
+        "PeakDeaths": 0,
+        "PeakGas": 682,
+        "FightHudValueWrites": 1560,
+        "FightTowerCallbacks": 5573,
+        "FightHudMaxWrites": 1560,
+        "BaseHudMaxWrites": 1176,
+        "BaseGas": 670
+      }
+    },
+    "优化版": {
+      "局数": 12,
+      "毫秒": {
+        "空闲": {
+          "批次数": 756,
+          "每批中位数": 22.06,
+          "每批P95": 42.526,
+          "最慢批次": 165.903,
+          "每局总耗时中位数": 1611.884,
+          "每局总耗时均值": 1611.801,
+          "各局总耗时": [
+            1450.386,
+            1594.97,
+            1625.252,
+            1560.379,
+            1705.728,
+            1660.74,
+            1638.792,
+            1628.705,
+            1598.516,
+            1743.601,
+            1575.684,
+            1558.864
+          ]
+        },
+        "首轮交火": {
+          "批次数": 768,
+          "每批中位数": 47.313,
+          "每批P95": 154.666,
+          "最慢批次": 259.018,
+          "每局总耗时中位数": 3643.495,
+          "每局总耗时均值": 3709.853,
+          "各局总耗时": [
+            3534.933,
+            3738.081,
+            4030.157,
+            3602.757,
+            3731.933,
+            3620.102,
+            3599.074,
+            3602.042,
+            3976.499,
+            3612.399,
+            3803.369,
+            3666.888
+          ]
+        },
+        "密集弹着": {
+          "批次数": 768,
+          "每批中位数": 51.767,
+          "每批P95": 72.31,
+          "最慢批次": 964.447,
+          "每局总耗时中位数": 3314.611,
+          "每局总耗时均值": 3635.804,
+          "各局总耗时": [
+            3109.486,
+            3333.665,
+            3225.796,
+            6946.329,
+            3165.258,
+            3229.394,
+            3343.089,
+            3295.557,
+            3458.033,
+            3519.753,
+            3736.995,
+            3266.292
+          ]
+        },
+        "团战合计": {
+          "批次数": 1536,
+          "每批中位数": 50.151,
+          "每批P95": 124.767,
+          "最慢批次": 964.447,
+          "每局总耗时中位数": 7006.955,
+          "每局总耗时均值": 7345.657,
+          "各局总耗时": [
+            6644.419,
+            7071.747,
+            7255.953,
+            10549.086,
+            6897.191,
+            6849.496,
+            6942.163,
+            6897.599,
+            7434.532,
+            7132.152,
+            7540.364,
+            6933.18
+          ]
+        },
+        "后段": {
+          "批次数": 348,
+          "每批中位数": 37.421,
+          "每批P95": 151.163,
+          "最慢批次": 266.719,
+          "每局总耗时中位数": 1115.533,
+          "每局总耗时均值": 1416.25,
+          "各局总耗时": [
+            1115.249,
+            1121.417,
+            1115.817,
+            4612.602,
+            1090.412,
+            1080.52,
+            1016.334,
+            1062.563,
+            1173.726,
+            1261.251,
+            1237.335,
+            1107.767
+          ]
+        }
+      },
+      "计数": {
+        "Sum": 43958,
+        "AfterMinerals": 1340,
+        "AfterHudValueWrites": 24,
+        "AfterDamage": 10067,
+        "PeakDead": 3949,
+        "FightGas": 676,
+        "PeakDamage": 8800,
+        "BaseHudTicks": 49,
+        "PeakHudValueWrites": 24,
+        "BaseHudValueWrites": 24,
+        "Errors": 0,
+        "AfterHudTicks": 89,
+        "AfterGas": 686,
+        "BaseHudLayerWrites": 0,
+        "BaseMinerals": 1300,
+        "BaseBorn": 0,
+        "AfterDeaths": 0,
+        "FightDamage": 5327,
+        "BaseDeaths": 0,
+        "BaseTowerCallbacks": 0,
+        "AfterHudMaxWrites": 24,
+        "AfterBorn": 4833,
+        "PeakBorn": 4437,
+        "FightDeaths": 0,
+        "FightKills": 0,
+        "FightMinerals": 1315,
+        "FightDead": 1529,
+        "FightBorn": 1704,
+        "BaseKills": 0,
+        "AfterDead": 4715,
+        "PeakHudTicks": 81,
+        "BaseDamage": 0,
+        "AfterTowerCallbacks": 0,
+        "PeakKills": 0,
+        "PeakTowerCallbacks": 0,
+        "FightHudLayerWrites": 0,
+        "AfterHudLayerWrites": 0,
+        "PeakMinerals": 1330,
+        "FightHudTicks": 65,
+        "BaseDead": 0,
+        "AfterKills": 0,
+        "PeakHudLayerWrites": 0,
+        "PeakHudMaxWrites": 24,
+        "PeakDeaths": 0,
+        "PeakGas": 682,
+        "FightHudValueWrites": 24,
+        "FightTowerCallbacks": 0,
+        "FightHudMaxWrites": 24,
+        "BaseHudMaxWrites": 24,
+        "BaseGas": 670
+      }
+    }
+  },
+  "G额外爆炸": {
+    "国服1.2": {
+      "局数": 2,
+      "毫秒": {
+        "空闲": {
+          "批次数": 126,
+          "每批中位数": 22.056,
+          "每批P95": 43.035,
+          "最慢批次": 165.139,
+          "每局总耗时中位数": 1631.394,
+          "每局总耗时均值": 1631.394,
+          "各局总耗时": [
+            1626.76,
+            1636.028
+          ]
+        },
+        "首轮交火": {
+          "批次数": 128,
+          "每批中位数": 48.858,
+          "每批P95": 160.374,
+          "最慢批次": 246.623,
+          "每局总耗时中位数": 4006.464,
+          "每局总耗时均值": 4006.464,
+          "各局总耗时": [
+            4170.118,
+            3842.811
+          ]
+        },
+        "密集弹着": {
+          "批次数": 128,
+          "每批中位数": 67.77,
+          "每批P95": 120.878,
+          "最慢批次": 177.939,
+          "每局总耗时中位数": 4789.727,
+          "每局总耗时均值": 4789.727,
+          "各局总耗时": [
+            4911.29,
+            4668.165
+          ]
+        },
+        "团战合计": {
+          "批次数": 256,
+          "每批中位数": 54.641,
+          "每批P95": 133.183,
+          "最慢批次": 246.623,
+          "每局总耗时中位数": 8796.192,
+          "每局总耗时均值": 8796.192,
+          "各局总耗时": [
+            9081.408,
+            8510.975
+          ]
+        },
+        "后段": {
+          "批次数": 58,
+          "每批中位数": 32.251,
+          "每批P95": 50.701,
+          "最慢批次": 66.981,
+          "每局总耗时中位数": 955.793,
+          "每局总耗时均值": 955.793,
+          "各局总耗时": [
+            911.282,
+            1000.304
+          ]
+        }
+      },
+      "计数": {
+        "Sum": 43958,
+        "AfterMinerals": 1940,
+        "AfterHudValueWrites": 2136,
+        "AfterDamage": 14534,
+        "PeakDead": 3543,
+        "FightGas": 676,
+        "PeakDamage": 14087,
+        "BaseHudTicks": 49,
+        "PeakHudValueWrites": 1944,
+        "BaseHudValueWrites": 1176,
+        "Errors": 0,
+        "AfterHudTicks": 89,
+        "AfterGas": 1286,
+        "BaseHudLayerWrites": 0,
+        "BaseMinerals": 1300,
+        "BaseBorn": 0,
+        "AfterDeaths": 0,
+        "FightDamage": 5327,
+        "BaseDeaths": 0,
+        "BaseTowerCallbacks": 246,
+        "AfterHudMaxWrites": 2136,
+        "AfterBorn": 3960,
+        "PeakBorn": 3960,
+        "FightDeaths": 0,
+        "FightKills": 0,
+        "FightMinerals": 1315,
+        "FightDead": 1529,
+        "FightBorn": 1704,
+        "BaseKills": 0,
+        "AfterDead": 3946,
+        "PeakHudTicks": 81,
+        "BaseDamage": 0,
+        "AfterTowerCallbacks": 14780,
+        "PeakKills": 0,
+        "PeakTowerCallbacks": 14333,
+        "FightHudLayerWrites": 0,
+        "AfterHudLayerWrites": 0,
+        "PeakMinerals": 1930,
+        "FightHudTicks": 65,
+        "BaseDead": 0,
+        "AfterKills": 0,
+        "PeakHudLayerWrites": 0,
+        "PeakHudMaxWrites": 1944,
+        "PeakDeaths": 0,
+        "PeakGas": 1282,
+        "FightHudValueWrites": 1560,
+        "FightTowerCallbacks": 5573,
+        "FightHudMaxWrites": 1560,
+        "BaseHudMaxWrites": 1176,
+        "BaseGas": 670
+      }
+    },
+    "优化版": {
+      "局数": 2,
+      "毫秒": {
+        "空闲": {
+          "批次数": 126,
+          "每批中位数": 22.673,
+          "每批P95": 41.503,
+          "最慢批次": 147.709,
+          "每局总耗时中位数": 1659.725,
+          "每局总耗时均值": 1659.725,
+          "各局总耗时": [
+            1734.652,
+            1584.798
+          ]
+        },
+        "首轮交火": {
+          "批次数": 128,
+          "每批中位数": 48.454,
+          "每批P95": 154.827,
+          "最慢批次": 211.089,
+          "每局总耗时中位数": 3796.504,
+          "每局总耗时均值": 3796.504,
+          "各局总耗时": [
+            3749.332,
+            3843.677
+          ]
+        },
+        "密集弹着": {
+          "批次数": 128,
+          "每批中位数": 72.624,
+          "每批P95": 117.022,
+          "最慢批次": 168.522,
+          "每局总耗时中位数": 4840.268,
+          "每局总耗时均值": 4840.268,
+          "各局总耗时": [
+            4705.35,
+            4975.185
+          ]
+        },
+        "团战合计": {
+          "批次数": 256,
+          "每批中位数": 56.252,
+          "每批P95": 121.401,
+          "最慢批次": 211.089,
+          "每局总耗时中位数": 8636.772,
+          "每局总耗时均值": 8636.772,
+          "各局总耗时": [
+            8454.681,
+            8818.862
+          ]
+        },
+        "后段": {
+          "批次数": 58,
+          "每批中位数": 33.745,
+          "每批P95": 48.343,
+          "最慢批次": 49.902,
+          "每局总耗时中位数": 927.352,
+          "每局总耗时均值": 927.352,
+          "各局总耗时": [
+            846.608,
+            1008.097
+          ]
+        }
+      },
+      "计数": {
+        "Sum": 43958,
+        "AfterMinerals": 1940,
+        "AfterHudValueWrites": 24,
+        "AfterDamage": 14534,
+        "PeakDead": 3543,
+        "FightGas": 676,
+        "PeakDamage": 14087,
+        "BaseHudTicks": 49,
+        "PeakHudValueWrites": 24,
+        "BaseHudValueWrites": 24,
+        "Errors": 0,
+        "AfterHudTicks": 89,
+        "AfterGas": 1286,
+        "BaseHudLayerWrites": 0,
+        "BaseMinerals": 1300,
+        "BaseBorn": 0,
+        "AfterDeaths": 0,
+        "FightDamage": 5327,
+        "BaseDeaths": 0,
+        "BaseTowerCallbacks": 0,
+        "AfterHudMaxWrites": 24,
+        "AfterBorn": 3960,
+        "PeakBorn": 3960,
+        "FightDeaths": 0,
+        "FightKills": 0,
+        "FightMinerals": 1315,
+        "FightDead": 1529,
+        "FightBorn": 1704,
+        "BaseKills": 0,
+        "AfterDead": 3946,
+        "PeakHudTicks": 81,
+        "BaseDamage": 0,
+        "AfterTowerCallbacks": 0,
+        "PeakKills": 0,
+        "PeakTowerCallbacks": 0,
+        "FightHudLayerWrites": 0,
+        "AfterHudLayerWrites": 0,
+        "PeakMinerals": 1930,
+        "FightHudTicks": 65,
+        "BaseDead": 0,
+        "AfterKills": 0,
+        "PeakHudLayerWrites": 0,
+        "PeakHudMaxWrites": 24,
+        "PeakDeaths": 0,
+        "PeakGas": 1282,
+        "FightHudValueWrites": 24,
+        "FightTowerCallbacks": 0,
+        "FightHudMaxWrites": 24,
+        "BaseHudMaxWrites": 24,
+        "BaseGas": 670
+      }
+    }
+  },
+  "H常规": {
+    "国服1.2": {
+      "局数": 4,
+      "毫秒": {
+        "空闲": {
+          "批次数": 252,
+          "每批中位数": 18.42,
+          "每批P95": 39.166,
+          "最慢批次": 146.647,
+          "每局总耗时中位数": 1447.852,
+          "每局总耗时均值": 1495.644,
+          "各局总耗时": [
+            1241.73,
+            1618.852,
+            1845.142,
+            1276.851
+          ]
+        },
+        "首轮交火": {
+          "批次数": 256,
+          "每批中位数": 42.234,
+          "每批P95": 159.347,
+          "最慢批次": 237.499,
+          "每局总耗时中位数": 3719.454,
+          "每局总耗时均值": 3587.36,
+          "各局总耗时": [
+            3058.052,
+            3852.481,
+            3758.011,
+            3680.897
+          ]
+        },
+        "密集弹着": {
+          "批次数": 256,
+          "每批中位数": 49.991,
+          "每批P95": 64.478,
+          "最慢批次": 77.703,
+          "每局总耗时中位数": 3369.735,
+          "每局总耗时均值": 3206.808,
+          "各局总耗时": [
+            2587.123,
+            3500.64,
+            3314.078,
+            3425.392
+          ]
+        },
+        "团战合计": {
+          "批次数": 512,
+          "每批中位数": 47.208,
+          "每批P95": 94.968,
+          "最慢批次": 237.499,
+          "每局总耗时中位数": 7089.189,
+          "每局总耗时均值": 6794.168,
+          "各局总耗时": [
+            5645.175,
+            7353.121,
+            7072.089,
+            7106.288
+          ]
+        },
+        "后段": {
+          "批次数": 116,
+          "每批中位数": 36.426,
+          "每批P95": 58.074,
+          "最慢批次": 79.238,
+          "每局总耗时中位数": 1156.379,
+          "每局总耗时均值": 1087.082,
+          "各局总耗时": [
+            789.906,
+            1245.663,
+            1109.007,
+            1203.751
+          ]
+        }
+      },
+      "计数": {
+        "Sum": 43958,
+        "AfterMinerals": 1340,
+        "AfterHudValueWrites": 2136,
+        "AfterDamage": 10067,
+        "PeakDead": 3949,
+        "FightGas": 676,
+        "PeakDamage": 8800,
+        "BaseHudTicks": 49,
+        "PeakHudValueWrites": 1944,
+        "BaseHudValueWrites": 1176,
+        "Errors": 0,
+        "AfterHudTicks": 89,
+        "AfterGas": 686,
+        "BaseHudLayerWrites": 0,
+        "BaseMinerals": 1300,
+        "BaseBorn": 0,
+        "AfterDeaths": 0,
+        "FightDamage": 5327,
+        "BaseDeaths": 0,
+        "BaseTowerCallbacks": 246,
+        "AfterHudMaxWrites": 2136,
+        "AfterBorn": 4833,
+        "PeakBorn": 4437,
+        "FightDeaths": 0,
+        "FightKills": 0,
+        "FightMinerals": 1315,
+        "FightDead": 1529,
+        "FightBorn": 1704,
+        "BaseKills": 0,
+        "AfterDead": 4715,
+        "PeakHudTicks": 81,
+        "BaseDamage": 0,
+        "AfterTowerCallbacks": 10313,
+        "PeakKills": 0,
+        "PeakTowerCallbacks": 9046,
+        "FightHudLayerWrites": 0,
+        "AfterHudLayerWrites": 0,
+        "PeakMinerals": 1330,
+        "FightHudTicks": 65,
+        "BaseDead": 0,
+        "AfterKills": 0,
+        "PeakHudLayerWrites": 0,
+        "PeakHudMaxWrites": 1944,
+        "PeakDeaths": 0,
+        "PeakGas": 682,
+        "FightHudValueWrites": 1560,
+        "FightTowerCallbacks": 5573,
+        "FightHudMaxWrites": 1560,
+        "BaseHudMaxWrites": 1176,
+        "BaseGas": 670
+      }
+    },
+    "优化版": {
+      "局数": 4,
+      "毫秒": {
+        "空闲": {
+          "批次数": 252,
+          "每批中位数": 16.291,
+          "每批P95": 34.996,
+          "最慢批次": 157.143,
+          "每局总耗时中位数": 1246.083,
+          "每局总耗时均值": 1308.747,
+          "各局总耗时": [
+            1164.164,
+            1293.919,
+            1198.247,
+            1578.658
+          ]
+        },
+        "首轮交火": {
+          "批次数": 256,
+          "每批中位数": 44.902,
+          "每批P95": 146.974,
+          "最慢批次": 214.635,
+          "每局总耗时中位数": 3509.795,
+          "每局总耗时均值": 3513.766,
+          "各局总耗时": [
+            3381.79,
+            3658.719,
+            3376.755,
+            3637.8
+          ]
+        },
+        "密集弹着": {
+          "批次数": 256,
+          "每批中位数": 51.977,
+          "每批P95": 63.724,
+          "最慢批次": 79.397,
+          "每局总耗时中位数": 3293.322,
+          "每局总耗时均值": 3301.161,
+          "各局总耗时": [
+            3205.624,
+            3381.021,
+            3161.73,
+            3456.269
+          ]
+        },
+        "团战合计": {
+          "批次数": 512,
+          "每批中位数": 49.923,
+          "每批P95": 79.397,
+          "最慢批次": 214.635,
+          "每局总耗时中位数": 6813.577,
+          "每局总耗时均值": 6814.927,
+          "各局总耗时": [
+            6587.413,
+            7039.74,
+            6538.485,
+            7094.069
+          ]
+        },
+        "后段": {
+          "批次数": 116,
+          "每批中位数": 38.014,
+          "每批P95": 51.594,
+          "最慢批次": 63.425,
+          "每局总耗时中位数": 1089.009,
+          "每局总耗时均值": 1096.754,
+          "各局总耗时": [
+            949.48,
+            1259.517,
+            1158.699,
+            1019.319
+          ]
+        }
+      },
+      "计数": {
+        "Sum": 43958,
+        "AfterMinerals": 1340,
+        "AfterHudValueWrites": 24,
+        "AfterDamage": 10067,
+        "PeakDead": 3949,
+        "FightGas": 676,
+        "PeakDamage": 8800,
+        "BaseHudTicks": 49,
+        "PeakHudValueWrites": 24,
+        "BaseHudValueWrites": 24,
+        "Errors": 0,
+        "AfterHudTicks": 89,
+        "AfterGas": 686,
+        "BaseHudLayerWrites": 0,
+        "BaseMinerals": 1300,
+        "BaseBorn": 0,
+        "AfterDeaths": 0,
+        "FightDamage": 5327,
+        "BaseDeaths": 0,
+        "BaseTowerCallbacks": 0,
+        "AfterHudMaxWrites": 24,
+        "AfterBorn": 4833,
+        "PeakBorn": 4437,
+        "FightDeaths": 0,
+        "FightKills": 0,
+        "FightMinerals": 1315,
+        "FightDead": 1529,
+        "FightBorn": 1704,
+        "BaseKills": 0,
+        "AfterDead": 4715,
+        "PeakHudTicks": 81,
+        "BaseDamage": 0,
+        "AfterTowerCallbacks": 0,
+        "PeakKills": 0,
+        "PeakTowerCallbacks": 0,
+        "FightHudLayerWrites": 0,
+        "AfterHudLayerWrites": 0,
+        "PeakMinerals": 1330,
+        "FightHudTicks": 65,
+        "BaseDead": 0,
+        "AfterKills": 0,
+        "PeakHudLayerWrites": 0,
+        "PeakHudMaxWrites": 24,
+        "PeakDeaths": 0,
+        "PeakGas": 682,
+        "FightHudValueWrites": 24,
+        "FightTowerCallbacks": 0,
+        "FightHudMaxWrites": 24,
+        "BaseHudMaxWrites": 24,
+        "BaseGas": 670
+      }
+    }
+  },
+  "H额外爆炸": {
+    "国服1.2": {
+      "局数": 4,
+      "毫秒": {
+        "空闲": {
+          "批次数": 252,
+          "每批中位数": 19.518,
+          "每批P95": 41.393,
+          "最慢批次": 156.0,
+          "每局总耗时中位数": 1432.644,
+          "每局总耗时均值": 1465.94,
+          "各局总耗时": [
+            1680.175,
+            1373.812,
+            1318.296,
+            1491.476
+          ]
+        },
+        "首轮交火": {
+          "批次数": 256,
+          "每批中位数": 41.911,
+          "每批P95": 152.425,
+          "最慢批次": 243.872,
+          "每局总耗时中位数": 3408.174,
+          "每局总耗时均值": 3488.47,
+          "各局总耗时": [
+            3776.037,
+            3361.495,
+            3374.201,
+            3442.148
+          ]
+        },
+        "密集弹着": {
+          "批次数": 256,
+          "每批中位数": 85.077,
+          "每批P95": 142.186,
+          "最慢批次": 1180.223,
+          "每局总耗时中位数": 5376.356,
+          "每局总耗时均值": 5701.058,
+          "各局总耗时": [
+            6303.639,
+            7834.518,
+            4217.0,
+            4449.074
+          ]
+        },
+        "团战合计": {
+          "批次数": 512,
+          "每批中位数": 53.168,
+          "每批P95": 148.17,
+          "最慢批次": 1180.223,
+          "每局总耗时中位数": 8985.449,
+          "每局总耗时均值": 9189.528,
+          "各局总耗时": [
+            10079.676,
+            11196.013,
+            7591.201,
+            7891.221
+          ]
+        },
+        "后段": {
+          "批次数": 116,
+          "每批中位数": 33.053,
+          "每批P95": 83.974,
+          "最慢批次": 109.118,
+          "每局总耗时中位数": 1122.009,
+          "每局总耗时均值": 1254.21,
+          "各局总耗时": [
+            1294.79,
+            2067.047,
+            705.774,
+            949.229
+          ]
+        }
+      },
+      "计数": {
+        "Sum": 43958,
+        "AfterMinerals": 1940,
+        "AfterHudValueWrites": 2136,
+        "AfterDamage": 14534,
+        "PeakDead": 3543,
+        "FightGas": 676,
+        "PeakDamage": 14087,
+        "BaseHudTicks": 49,
+        "PeakHudValueWrites": 1944,
+        "BaseHudValueWrites": 1176,
+        "Errors": 0,
+        "AfterHudTicks": 89,
+        "AfterGas": 1286,
+        "BaseHudLayerWrites": 0,
+        "BaseMinerals": 1300,
+        "BaseBorn": 0,
+        "AfterDeaths": 0,
+        "FightDamage": 5327,
+        "BaseDeaths": 0,
+        "BaseTowerCallbacks": 246,
+        "AfterHudMaxWrites": 2136,
+        "AfterBorn": 3960,
+        "PeakBorn": 3960,
+        "FightDeaths": 0,
+        "FightKills": 0,
+        "FightMinerals": 1315,
+        "FightDead": 1529,
+        "FightBorn": 1704,
+        "BaseKills": 0,
+        "AfterDead": 3946,
+        "PeakHudTicks": 81,
+        "BaseDamage": 0,
+        "AfterTowerCallbacks": 14780,
+        "PeakKills": 0,
+        "PeakTowerCallbacks": 14333,
+        "FightHudLayerWrites": 0,
+        "AfterHudLayerWrites": 0,
+        "PeakMinerals": 1930,
+        "FightHudTicks": 65,
+        "BaseDead": 0,
+        "AfterKills": 0,
+        "PeakHudLayerWrites": 0,
+        "PeakHudMaxWrites": 1944,
+        "PeakDeaths": 0,
+        "PeakGas": 1282,
+        "FightHudValueWrites": 1560,
+        "FightTowerCallbacks": 5573,
+        "FightHudMaxWrites": 1560,
+        "BaseHudMaxWrites": 1176,
+        "BaseGas": 670
+      }
+    },
+    "优化版": {
+      "局数": 4,
+      "毫秒": {
+        "空闲": {
+          "批次数": 252,
+          "每批中位数": 20.884,
+          "每批P95": 106.674,
+          "最慢批次": 640.23,
+          "每局总耗时中位数": 1526.905,
+          "每局总耗时均值": 2551.573,
+          "各局总耗时": [
+            1553.062,
+            1025.754,
+            6126.728,
+            1500.749
+          ]
+        },
+        "首轮交火": {
+          "批次数": 256,
+          "每批中位数": 50.936,
+          "每批P95": 173.338,
+          "最慢批次": 305.78,
+          "每局总耗时中位数": 3737.237,
+          "每局总耗时均值": 4698.523,
+          "各局总耗时": [
+            3842.253,
+            3632.221,
+            7793.403,
+            3526.214
+          ]
+        },
+        "密集弹着": {
+          "批次数": 256,
+          "每批中位数": 82.182,
+          "每批P95": 175.95,
+          "最慢批次": 1034.225,
+          "每局总耗时中位数": 5158.476,
+          "每局总耗时均值": 5864.219,
+          "各局总耗时": [
+            6103.681,
+            4174.531,
+            8965.393,
+            4213.27
+          ]
+        },
+        "团战合计": {
+          "批次数": 512,
+          "每批中位数": 62.554,
+          "每批P95": 173.338,
+          "最慢批次": 1034.225,
+          "每局总耗时中位数": 8876.344,
+          "每局总耗时均值": 10562.742,
+          "各局总耗时": [
+            9945.935,
+            7806.752,
+            16758.795,
+            7739.484
+          ]
+        },
+        "后段": {
+          "批次数": 116,
+          "每批中位数": 64.011,
+          "每批P95": 224.597,
+          "最慢批次": 304.65,
+          "每局总耗时中位数": 2090.439,
+          "每局总耗时均值": 2471.894,
+          "各局总耗时": [
+            5129.037,
+            577.662,
+            3381.767,
+            799.111
+          ]
+        }
+      },
+      "计数": {
+        "Sum": 43958,
+        "AfterMinerals": 1940,
+        "AfterHudValueWrites": 24,
+        "AfterDamage": 14534,
+        "PeakDead": 3543,
+        "FightGas": 676,
+        "PeakDamage": 14087,
+        "BaseHudTicks": 49,
+        "PeakHudValueWrites": 24,
+        "BaseHudValueWrites": 24,
+        "Errors": 0,
+        "AfterHudTicks": 89,
+        "AfterGas": 1286,
+        "BaseHudLayerWrites": 0,
+        "BaseMinerals": 1300,
+        "BaseBorn": 0,
+        "AfterDeaths": 0,
+        "FightDamage": 5327,
+        "BaseDeaths": 0,
+        "BaseTowerCallbacks": 0,
+        "AfterHudMaxWrites": 24,
+        "AfterBorn": 3960,
+        "PeakBorn": 3960,
+        "FightDeaths": 0,
+        "FightKills": 0,
+        "FightMinerals": 1315,
+        "FightDead": 1529,
+        "FightBorn": 1704,
+        "BaseKills": 0,
+        "AfterDead": 3946,
+        "PeakHudTicks": 81,
+        "BaseDamage": 0,
+        "AfterTowerCallbacks": 0,
+        "PeakKills": 0,
+        "PeakTowerCallbacks": 0,
+        "FightHudLayerWrites": 0,
+        "AfterHudLayerWrites": 0,
+        "PeakMinerals": 1930,
+        "FightHudTicks": 65,
+        "BaseDead": 0,
+        "AfterKills": 0,
+        "PeakHudLayerWrites": 0,
+        "PeakHudMaxWrites": 24,
+        "PeakDeaths": 0,
+        "PeakGas": 1282,
+        "FightHudValueWrites": 24,
+        "FightTowerCallbacks": 0,
+        "FightHudMaxWrites": 24,
+        "BaseHudMaxWrites": 24,
+        "BaseGas": 670
+      }
+    }
+  }
+}

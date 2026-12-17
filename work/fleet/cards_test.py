@@ -1,8 +1,12 @@
 from fleet.integrate import *
 from fleet.cards import PAGES
 import sys
-def create(label):
- ar=src();ch=build(ar)
+def create(label,candidate=None):
+ if candidate:
+  ar=mpyq.MPQArchive(str(folder/candidate/dst))
+  ch={code:ar.read_file(code)}
+ else:
+  ar=src();ch=build(ar)
  pages=[4,12,2,3,7,10,11,13]
  steps=''.join('libNtve_gf_SetDialogItemSubmenu(panel,"%04d",PlayerGroupSingle(1));Wait(2.0,c_timeGame);'%p for p in pages)
  body=br"""
@@ -81,4 +85,4 @@ bool SA3_BallotTest(bool c,bool a){
 }
 """.replace(b'@PAGES@',steps.encode())
  laboratory(label,probe(ch.pop(code),body,38),ar,ch)
-if __name__=='__main__':create(sys.argv[1])
+if __name__=='__main__':create(*sys.argv[1:])

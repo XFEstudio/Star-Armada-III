@@ -1,0 +1,37 @@
+// Only towers can earn a replacement bounty. Use the same live variable
+// references used by the map for its 12 flagship damage listeners.
+// Slots grow with the maximum number of simultaneous towers, not total spawns.
+unit[64] SA3_TowerSlots;
+trigger SA3_TowerWatch;
+int SA3_TowerUsed=0;
+bool SA3_TowerGlobal=false;
+
+void SA3_AttachTower(unit body){
+    int i;
+    unitref ref;
+    if(SA3_TowerGlobal || body==null || !SA3_TowerBody(body)){return;}
+    for(i=0;i<SA3_TowerUsed;i+=1){
+        if(SA3_TowerSlots[i]==body){return;}
+        if(SA3_TowerSlots[i]==null || !UnitIsAlive(SA3_TowerSlots[i])){
+            SA3_TowerSlots[i]=body;
+            return;
+        }
+    }
+    if(SA3_TowerUsed<64){
+        i=SA3_TowerUsed;
+        SA3_TowerSlots[i]=body;
+        ref=UnitRefFromVariable("SA3_TowerSlots["+IntToString(i)+"]");
+        if(ref!=null){
+            if(SA3_TowerWatch==null){SA3_TowerWatch=TriggerCreate("SA3_TowerDamage");}
+            TriggerAddEventUnitDamaged(SA3_TowerWatch,ref,c_unitDamageTypeAny,c_unitDamageEither,null);
+            SA3_TowerUsed+=1;
+            return;
+        }
+    }
+    // Unexpected future map variants get the original universal listener
+    // exactly once. Never leave both subscriptions enabled.
+    if(SA3_TowerWatch!=null){TriggerDestroy(SA3_TowerWatch);}
+    SA3_TowerWatch=TriggerCreate("SA3_TowerDamage");
+    TriggerAddEventUnitDamaged(SA3_TowerWatch,null,c_unitDamageTypeAny,c_unitDamageEither,null);
+    SA3_TowerGlobal=true;
+}
