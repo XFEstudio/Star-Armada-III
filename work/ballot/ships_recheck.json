@@ -1,0 +1,569 @@
+{
+  "unconfirmed": [
+    {
+      "unit": "InfestedMobileShipyard",
+      "name": "感染船坞",
+      "race": "TInf",
+      "cardEntryCount": 115,
+      "description": "Button/Tooltip/IMS",
+      "train": [
+        [
+          "TrainQuantumGateSec",
+          "Train12"
+        ],
+        [
+          "TrainHiveNestZergInfested",
+          "Train3"
+        ]
+      ],
+      "spawnEffects": [
+        "SpawnPlayerSOR2"
+      ],
+      "status": "位于基地命令卡，另有生成效果或特殊解锁，不能按未上线处理。"
+    },
+    {
+      "unit": "PurifierCarrier2",
+      "name": "净化者航母",
+      "race": "Puri",
+      "cardEntryCount": 119,
+      "description": "Button/Tooltip/KCARCreep",
+      "train": [],
+      "spawnEffects": [],
+      "status": "同舰副本、状态切换、分合、弹药或变身形态嫌疑，缺乏独立造舰依据。"
+    },
+    {
+      "unit": "PurifierCommandPlatform",
+      "name": "净化者道标",
+      "race": "Puri",
+      "cardEntryCount": 97,
+      "description": "Button/Tooltip/PVCP",
+      "train": [],
+      "spawnEffects": [
+        "SpawnPurifierCommandPlatform"
+      ],
+      "status": "有专属生成效果，可能为召唤物、特殊形态或特殊出场单位。"
+    },
+    {
+      "unit": "CommandCarrier",
+      "name": "净化者禁卫航母",
+      "race": "Puri",
+      "cardEntryCount": 120,
+      "description": "Button/Tooltip/DCMPCC",
+      "train": [
+        [
+          "TrainQuantumGateSec",
+          "Train11"
+        ],
+        [
+          "TrainQuantumGateProtossPurifier",
+          "Train8"
+        ]
+      ],
+      "spawnEffects": [
+        "SpawnPlayerDCMPCC2",
+        "SpawnPlayerDCMPCC"
+      ],
+      "status": "位于基地命令卡，另有生成效果或特殊解锁，不能按未上线处理。"
+    },
+    {
+      "unit": "MEZketones",
+      "name": "ketones",
+      "race": "MEZrg2",
+      "cardEntryCount": 108,
+      "description": "Button/Tooltip/DVR",
+      "train": [],
+      "spawnEffects": [],
+      "status": "内部阵营 MEZrg2，可能与复制者设想有关，缺乏单位与正式预告的对应关系。"
+    },
+    {
+      "unit": "MEZClifford",
+      "name": "Clifford",
+      "race": "MEZrg2",
+      "cardEntryCount": 95,
+      "description": "Button/Tooltip/BL",
+      "train": [],
+      "spawnEffects": [],
+      "status": "内部阵营 MEZrg2，可能与复制者设想有关，缺乏单位与正式预告的对应关系。"
+    },
+    {
+      "unit": "Tiamat",
+      "name": "Tiamat",
+      "race": "MEZrg2",
+      "cardEntryCount": 79,
+      "description": "Button/Tooltip/PCR",
+      "train": [],
+      "spawnEffects": [],
+      "status": "内部阵营 MEZrg2，可能与复制者设想有关，缺乏单位与正式预告的对应关系。"
+    },
+    {
+      "unit": "PlanetaryDefensePlatform",
+      "name": "Infested Planetary Defense Platform",
+      "race": "Zerg",
+      "cardEntryCount": 80,
+      "description": "Button/Tooltip/TMWP",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "ShadowCorsair",
+      "name": "Corsair",
+      "race": "DPrt",
+      "cardEntryCount": 116,
+      "description": "Button/Tooltip/STHC",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "SkyFury",
+      "name": "天空之怒",
+      "race": "Terr",
+      "cardEntryCount": 110,
+      "description": "Button/Tooltip/VP",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "ZergSpaceAsteroidHive",
+      "name": "Zerg Space Hive",
+      "race": "Zerg",
+      "cardEntryCount": 90,
+      "description": null,
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "GODDICE",
+      "name": "GOD DICE",
+      "race": null,
+      "cardEntryCount": 95,
+      "description": "Button/Tooltip/HWRH",
+      "train": [],
+      "spawnEffects": [],
+      "status": "内部占位或进度标签，无法确认正式舰名。"
+    },
+    {
+      "unit": "MobileShipyard",
+      "name": "星际空间站",
+      "race": "Terr",
+      "cardEntryCount": 112,
+      "description": "Button/Tooltip/ABS",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "SwarmQueen2",
+      "name": "虫后",
+      "race": "Zerg",
+      "cardEntryCount": 94,
+      "description": "Button/Tooltip/DVR",
+      "train": [],
+      "spawnEffects": [],
+      "status": "同舰副本、状态切换、分合、弹药或变身形态嫌疑，缺乏独立造舰依据。"
+    },
+    {
+      "unit": "Cybros",
+      "name": "塞普罗斯",
+      "race": "Puri",
+      "cardEntryCount": 66,
+      "description": "Button/Tooltip/DCM",
+      "train": [],
+      "spawnEffects": [
+        "SpawnPlayerquantumreconsitiute"
+      ],
+      "status": "有专属生成效果，可能为召唤物、特殊形态或特殊出场单位。"
+    },
+    {
+      "unit": "SuperCarrHyperMode",
+      "name": "Supercarrier Bombardment Mode",
+      "race": "Prot",
+      "cardEntryCount": 57,
+      "description": "Button/Tooltip/SCAR",
+      "train": [],
+      "spawnEffects": [],
+      "status": "同舰副本、状态切换、分合、弹药或变身形态嫌疑，缺乏独立造舰依据。"
+    },
+    {
+      "unit": "PrototypeHeavyBattlecruiserGhost",
+      "name": "PrototypeHeavyBattlecruiserGhost",
+      "race": "HybR",
+      "cardEntryCount": 93,
+      "description": "Button/Tooltip/PHBC",
+      "train": [],
+      "spawnEffects": [],
+      "status": "同舰副本、状态切换、分合、弹药或变身形态嫌疑，缺乏独立造舰依据。"
+    },
+    {
+      "unit": "PrimalViperPackAlpha",
+      "name": "Primal Viper Pack",
+      "race": "PZrg",
+      "cardEntryCount": 97,
+      "description": "Button/Tooltip/PVP",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "AdvHeavyCerberus",
+      "name": "??? Work in Progress",
+      "race": "TUmo",
+      "cardEntryCount": 89,
+      "description": "Button/Tooltip/BOR",
+      "train": [],
+      "spawnEffects": [],
+      "status": "内部占位或进度标签，无法确认正式舰名。"
+    },
+    {
+      "unit": "HyperAISavassan",
+      "name": "Hyper A.I. Savassan",
+      "race": "Puri",
+      "cardEntryCount": 85,
+      "description": "Button/Tooltip/DCM",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "AdvancedAssimillatorDrone",
+      "name": "先进同化无人机",
+      "race": "TUmo",
+      "cardEntryCount": 114,
+      "description": "Button/Tooltip/AAD",
+      "train": [
+        [
+          "TrainFlagshipDockTerranUmojan",
+          "Train3"
+        ],
+        [
+          "TrainFlagshipDock",
+          "Train23"
+        ]
+      ],
+      "spawnEffects": [
+        "SpawnAADAdvRetrievalBeaconSpawner",
+        "SpawnPlayerAADAssimilateSpecial",
+        "SpawnPlayerAAD",
+        "SpawnPlayerAADMergeEnd"
+      ],
+      "status": "位于基地命令卡，另有生成效果或特殊解锁，不能按未上线处理。"
+    },
+    {
+      "unit": "PurifierAbstract",
+      "name": "Purifier Abstract",
+      "race": "DPrt",
+      "cardEntryCount": 107,
+      "description": "Button/Tooltip/STHC",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "CrimsonTyphoon",
+      "name": "Crimson Typhoon",
+      "race": "Prot",
+      "cardEntryCount": 100,
+      "description": "Button/Tooltip/HLT",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "InfestedBansheeArmada",
+      "name": "Infested Banshee",
+      "race": "Terr",
+      "cardEntryCount": 91,
+      "description": "Button/Tooltip/VP",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "SlaynsExecutor",
+      "name": "处刑者",
+      "race": "Tldr",
+      "cardEntryCount": 100,
+      "description": "Button/Tooltip/WP",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "BlackOpsLegionCombat",
+      "name": "黑色行动军团 无人机",
+      "race": "Terr",
+      "cardEntryCount": 97,
+      "description": "Button/Tooltip/BOA",
+      "train": [],
+      "spawnEffects": [
+        "SpawnSplitUpBOL"
+      ],
+      "status": "有专属生成效果，可能为召唤物、特殊形态或特殊出场单位。"
+    },
+    {
+      "unit": "BlackOpsLegionCollective",
+      "name": "黑色行动军团 统御",
+      "race": "Terr",
+      "cardEntryCount": 91,
+      "description": "Button/Tooltip/BOA",
+      "train": [],
+      "spawnEffects": [],
+      "status": "同舰副本、状态切换、分合、弹药或变身形态嫌疑，缺乏独立造舰依据。"
+    },
+    {
+      "unit": "BlackOpsLegionMiner",
+      "name": "黑色行动军团 矿船",
+      "race": "Terr",
+      "cardEntryCount": 94,
+      "description": "Button/Tooltip/BOA",
+      "train": [],
+      "spawnEffects": [],
+      "status": "同舰副本、状态切换、分合、弹药或变身形态嫌疑，缺乏独立造舰依据。"
+    },
+    {
+      "unit": "BlackOpsLegionFabricator",
+      "name": "黑色行动军团 工厂",
+      "race": "Terr",
+      "cardEntryCount": 92,
+      "description": "Button/Tooltip/BOA",
+      "train": [],
+      "spawnEffects": [],
+      "status": "同舰副本、状态切换、分合、弹药或变身形态嫌疑，缺乏独立造舰依据。"
+    },
+    {
+      "unit": "LhassirForgeCannonPlatform",
+      "name": "拉塞尔锻造巨炮平台",
+      "race": "Tldr",
+      "cardEntryCount": 112,
+      "description": "Button/Tooltip/LFCP",
+      "train": [],
+      "spawnEffects": [
+        "SpawnLhassirForgeCannonPlatform"
+      ],
+      "status": "有专属生成效果，可能为召唤物、特殊形态或特殊出场单位。"
+    },
+    {
+      "unit": "ThanosSuperCarrier",
+      "name": "Thanos Super Carrier",
+      "race": "Terr",
+      "cardEntryCount": 95,
+      "description": "Button/Tooltip/HAC",
+      "train": [],
+      "spawnEffects": [],
+      "status": "另有 PrototypeThanos 未接入训练记录，目标 ID 不同，无法证明是同一艘。"
+    },
+    {
+      "unit": "Consumer",
+      "name": "Consumer",
+      "race": "Zerg",
+      "cardEntryCount": 88,
+      "description": "Button/Tooltip/ABN",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "Exterminator",
+      "name": "Exterminator",
+      "race": "Terr",
+      "cardEntryCount": 99,
+      "description": "Button/Tooltip/DD",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "PETWeaponsLab",
+      "name": "P.E.T.武器实验室",
+      "race": "Terr",
+      "cardEntryCount": 86,
+      "description": "Button/Tooltip/TMWP",
+      "train": [],
+      "spawnEffects": [
+        "SpawnPETWL"
+      ],
+      "status": "有专属生成效果，可能为召唤物、特殊形态或特殊出场单位。"
+    },
+    {
+      "unit": "WarpNetworkPlatform",
+      "name": "折跃网络平台",
+      "race": "Prot",
+      "cardEntryCount": 116,
+      "description": "Button/Tooltip/WNP",
+      "train": [],
+      "spawnEffects": [
+        "SpawnWarpNetwrokPlatformWNP"
+      ],
+      "status": "有专属生成效果，可能为召唤物、特殊形态或特殊出场单位。"
+    },
+    {
+      "unit": "NemesisMaleB",
+      "name": "复仇 Beta",
+      "race": "ZHyb",
+      "cardEntryCount": 93,
+      "description": "Button/Tooltip/HNEM",
+      "train": [],
+      "spawnEffects": [],
+      "status": "同舰副本、状态切换、分合、弹药或变身形态嫌疑，缺乏独立造舰依据。"
+    },
+    {
+      "unit": "SpearOfAdun",
+      "name": "亚顿之矛",
+      "race": "Prot",
+      "cardEntryCount": 117,
+      "description": "Button/Tooltip/HSOA",
+      "train": [],
+      "spawnEffects": [
+        "SpawnSpearofAdunHSOA"
+      ],
+      "status": "有专属生成效果，可能为召唤物、特殊形态或特殊出场单位。"
+    },
+    {
+      "unit": "Alicorn",
+      "name": "Alicorn",
+      "race": null,
+      "cardEntryCount": 95,
+      "description": "Button/Tooltip/HWRH",
+      "train": [],
+      "spawnEffects": [],
+      "status": "保留单位数据，缺乏独立建造入口或明确预告，不能排除旧稿或模板。"
+    },
+    {
+      "unit": "BlackOpsBase",
+      "name": "黑色行动基地",
+      "race": "Bop",
+      "cardEntryCount": 137,
+      "description": "Button/Tooltip/TBOB",
+      "train": [],
+      "spawnEffects": [
+        "SpawnBlackOpsBase",
+        "SpawnDetonationDeploymentBlackOpsBaseCommander"
+      ],
+      "status": "有专属生成效果，可能为召唤物、特殊形态或特殊出场单位。"
+    },
+    {
+      "unit": "Megalith",
+      "name": "麦加利斯",
+      "race": "Puri",
+      "cardEntryCount": 48,
+      "description": "Button/Tooltip/DCM",
+      "train": [],
+      "spawnEffects": [],
+      "status": "同舰副本、状态切换、分合、弹药或变身形态嫌疑，缺乏独立造舰依据。"
+    },
+    {
+      "unit": "CybrosBeamPlatform",
+      "name": "塞普罗斯",
+      "race": "Puri",
+      "cardEntryCount": 117,
+      "description": "Button/Tooltip/DCM",
+      "train": [],
+      "spawnEffects": [
+        "SpawnCybros"
+      ],
+      "status": "有专属生成效果，可能为召唤物、特殊形态或特殊出场单位。"
+    },
+    {
+      "unit": "QueenArmada",
+      "name": "虫后",
+      "race": "Zerg",
+      "cardEntryCount": 106,
+      "description": "Button/Tooltip/QN",
+      "train": [
+        [
+          "TrainLarva",
+          "Train20"
+        ],
+        [
+          "TrainHiveNestZergSwarm",
+          "Train11"
+        ],
+        [
+          "TrainHiveNest",
+          "Train20"
+        ]
+      ],
+      "spawnEffects": [
+        "SpawnPlayerQN",
+        "SpawnQNCommander",
+        "SpawnPlayerZERGEMPTY"
+      ],
+      "status": "位于基地命令卡，另有生成效果或特殊解锁，不能按未上线处理。"
+    },
+    {
+      "unit": "RoughLeviathan",
+      "name": "狂暴利维坦",
+      "race": null,
+      "cardEntryCount": 35,
+      "description": "Button/Tooltip/LV",
+      "train": [],
+      "spawnEffects": [
+        "SpawnRoughLevi"
+      ],
+      "status": "有专属生成效果，可能为召唤物、特殊形态或特殊出场单位。"
+    }
+  ],
+  "missingTrainingTargets": [
+    {
+      "command": "TrainHiveNestZergHybrid,Train5",
+      "unit": "AbyssCarrier",
+      "button": "BuildTheAbyss",
+      "requirement": "COMMINGSOON"
+    },
+    {
+      "command": "TrainHiveNestZergHybrid,Train6",
+      "unit": "VoidFissureHVTR",
+      "button": "BuildVoidThrasher",
+      "requirement": "COMMINGSOON"
+    },
+    {
+      "command": "TrainHiveNestZergMoebius,Train3",
+      "unit": "PrototypeThanos",
+      "button": "BuildPrototypeThanos",
+      "requirement": "FlagshipBuildLimit"
+    }
+  ],
+  "likelyAlreadyReleased": [
+    {
+      "old": {
+        "id": "F01",
+        "button": "BuildreplicatorBroodlord",
+        "name": "建造复制巢虫领主",
+        "tip": "复制者巢虫领主。游戏风格：灵活-战斗构想完成......制作15%完成舰载机输出1号舰载机 飞虫(拦截机)2号舰载机 爆蚊(自爆兵)3特殊武器 伊贡大和炮",
+        "buttonHosts": [],
+        "unit": "",
+        "unitName": "",
+        "race": null,
+        "slots": {},
+        "spawnEffects": [],
+        "cardEntryCount": null
+      },
+      "live": "BuildTempest22",
+      "icon": "buttons\\Wireframe-Collection-Mecha-Bloodlord.dds",
+      "sameIcon": true,
+      "reason": "ReplicatorZerg 现名机械异虫，技能和图标重合。"
+    },
+    {
+      "old": {
+        "id": "F02",
+        "button": "BuildreplicatorCorruptor",
+        "name": "建造复制腐化者",
+        "tip": "复制者腐化者。游戏风格：进攻-专业型难度：困难？腐化者导弹弹幕构想完成....制作65%完成速度型输出(闪避型坦克？)与基础腐化者不同，以远程技能为主而非近战，设计为使用高机动性进行打带跑的输出",
+        "buttonHosts": [],
+        "unit": "",
+        "unitName": "",
+        "race": null,
+        "slots": {},
+        "spawnEffects": [],
+        "cardEntryCount": null
+      },
+      "live": "BuildMechaCorruptor",
+      "icon": "Assets\\Textures\\Wireframe-Collection-Mecha-Courrutor.dds",
+      "sameIcon": true,
+      "reason": "ReplicatorZerg 现名机械异虫，技能和图标重合。"
+    }
+  ]
+}

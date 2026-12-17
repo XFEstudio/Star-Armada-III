@@ -1,0 +1,235 @@
+{
+  "base_sha256": "eb526fede188b632205c5199639a2753b0f5a1ede9dcf966151144ce1ffed6e3",
+  "sha256": "c164948654882488104579f40b6749c3c6b94d3483f804765ff2896028b13463",
+  "offline_sha256": "82dea569425b6427df3514a7e0cee404d9bbf9666268090ba1ca64e01e23e2ed",
+  "entries": 2479,
+  "changed": [
+    "Base.SC2Data\\GameData\\UpgradeData.xml",
+    "SA3Pure.galaxy",
+    "(attributes)"
+  ],
+  "api": {
+    "main": {
+      "last": 1120,
+      "samples": 9,
+      "resources": [
+        1320,
+        678
+      ]
+    },
+    "32zh": {
+      "last": 5120,
+      "samples": 14,
+      "resources": [
+        999999,
+        999999
+      ]
+    },
+    "CombatB": {
+      "last": 800,
+      "samples": 8,
+      "resources": [
+        3450,
+        2590
+      ]
+    },
+    "StreakB": {
+      "last": 800,
+      "samples": 11,
+      "resources": [
+        2300,
+        1670
+      ]
+    },
+    "DTrialA": {
+      "last": 1760,
+      "samples": 9,
+      "resources": [
+        1005,
+        79002
+      ]
+    },
+    "DTrialB": {
+      "last": 1760,
+      "samples": 12,
+      "resources": [
+        2005,
+        207002
+      ]
+    },
+    "DropA": {
+      "last": 2592,
+      "samples": 12,
+      "resources": [
+        163000,
+        110000
+      ]
+    },
+    "DockA": {
+      "last": 656,
+      "samples": 10,
+      "resources": [
+        1090,
+        466
+      ]
+    },
+    "CardB": {
+      "last": 790,
+      "samples": 11,
+      "resources": [
+        895,
+        268
+      ]
+    },
+    "MechA": {
+      "last": 4064,
+      "samples": 11,
+      "resources": [
+        116000,
+        116000
+      ]
+    }
+  },
+  "combat": {
+    "Assists": 5,
+    "streak2": 2,
+    "savedold": 1,
+    "gabove": 48,
+    "mabove": 60,
+    "mlimit": 0,
+    "liveold": 1,
+    "noDamage": 0,
+    "badslot": 0,
+    "mnew": 500,
+    "gnew": 400,
+    "mnone": 0,
+    "gnpc": 48,
+    "tracked": 155,
+    "streak1": 1,
+    "menv": 30,
+    "savedabove": 3,
+    "savednew": 2,
+    "cleared": 0,
+    "liveempty": 0,
+    "gempty": 0,
+    "ticker": 400,
+    "genv": 24,
+    "bank": 5,
+    "savedenv": 5,
+    "liveenv": 5,
+    "liveabove": 3,
+    "gold": 400,
+    "livenpc": 4,
+    "livelimit": 2,
+    "glimit": 0,
+    "second": 1,
+    "first": 1,
+    "savednpc": 4,
+    "mnpc": 60,
+    "savednone": 0,
+    "livenone": 0,
+    "gnone": 0,
+    "savedlimit": 2,
+    "livenew": 2,
+    "mold": 500,
+    "savedempty": 0,
+    "mempty": 0,
+    "start": 1
+  },
+  "streak": {
+    "arm2": 298,
+    "streak2": 2,
+    "arm1": 299,
+    "streak1": 1,
+    "cleared": 0,
+    "ticker": 400,
+    "after": 2,
+    "remaining": 187,
+    "second": 1,
+    "first": 1,
+    "upgrade": 1,
+    "start": 1
+  },
+  "docks": {
+    "infestedStop": 0,
+    "regularResume": 0,
+    "regularOn": 3,
+    "regularStop": 1,
+    "infestedOn": 2,
+    "infestedResume": 0,
+    "infestedOff": 2,
+    "regularOff": 3
+  },
+  "lobby": [
+    {
+      "source": "work\\ballot\\build01\\星系舰队III纯净版.SC2Map",
+      "dry_run": false,
+      "values": [
+        "正常模式",
+        "死亡比赛",
+        "沙盒模式",
+        "攻城模式",
+        "统治模式",
+        "禁用",
+        "启用"
+      ],
+      "variants": [
+        {
+          "name": "随机分队",
+          "hidden": 49,
+          "random_team": true
+        },
+        {
+          "name": "自由车队",
+          "hidden": 1,
+          "random_team": false
+        }
+      ],
+      "attributes_sha256": "f3d66d787d73f55c86a44a3e056c5f9512aaa9373e35dae422f047c8fd087fd5"
+    }
+  ],
+  "teams": {
+    "scriptSha256": "b1b6de7b8429d82ebc173d0ab65c68382283ba21af792949cad52f4f66a9a327",
+    "results": [
+      {
+        "lobby": "3v3",
+        "layouts": 2,
+        "perVariant": 128,
+        "distinctTeam1PerLayout": 20
+      },
+      {
+        "lobby": "4v4",
+        "layouts": 2,
+        "perVariant": 512,
+        "distinctTeam1PerLayout": 70
+      },
+      {
+        "lobby": "5v5",
+        "layouts": 2,
+        "perVariant": 2048,
+        "distinctTeam1PerLayout": 252
+      },
+      {
+        "lobby": "6v6",
+        "layouts": 2,
+        "perVariant": 8192,
+        "distinctTeam1PerLayout": 924
+      },
+      {
+        "lobby": "3v5",
+        "layouts": 2,
+        "perVariant": 512,
+        "distinctTeam1PerLayout": 56
+      },
+      {
+        "lobby": "5v4",
+        "layouts": 2,
+        "perVariant": 1024,
+        "distinctTeam1PerLayout": 126
+      }
+    ],
+    "variantRuns": 24832,
+    "fallbackRuns": 24
+  },
+  "stats": "PASS: 12 viewers x 12 players, persistence, duplicate prevention, unsigned or invalid bank, no solo/sandbox writes, all modes, limits { saves: 70, labels: 648 }\n"
+}

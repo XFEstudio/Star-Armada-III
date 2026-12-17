@@ -1,0 +1,104 @@
+ll11lI1(){
+    int p;
+    int humans = 0;
+    bank b;
+    bool hadBank;
+    if (sa3StatsLoaded) { return; }
+    sa3StatsLoaded = true;
+    for (p = 1; p <= 12; p += 1) {
+        if (PlayerStatus(p) == Il11I1ll[77] && PlayerType(p) == Il11I1ll[129]) { humans += 1; }
+    }
+    sa3StatsMatch = humans >= 2 && MmLowCommitThreshold.l11ll1l != l11II11I1;
+    for (p = 1; p <= 12; p += 1) {
+        if (PlayerStatus(p) != Il11I1ll[77] || PlayerType(p) != Il11I1ll[129]) { continue; }
+        sa3Rating[p] = 2500;
+        hadBank = BankExists("SA3FairLocal", p);
+        b = BankLoad("SA3FairLocal", p);
+        if (b != null) {
+            BankOptionSet(b, c_bankOptionSignature, true);
+            if (BankVerify(b) || (!hadBank && BankSectionCount(b) == 0)) {
+                InputManager[p].l1lIlIlI = b;
+                sa3StatsValid[p] = true;
+                InputManager[p].II11I11l = SA3_ReadCounter(b, "GamesPlayed");
+                InputManager[p].powerIrp = SA3_ReadCounter(b, "Won");
+                InputManager[p].l11III1 = SA3_ReadCounter(b, "Lost");
+                InputManager[p].musicLoop = SA3_ReadCounter(b, "Kills");
+                InputManager[p].ll1l1llIl = SA3_ReadCounter(b, "Assists");
+                InputManager[p].powerState = SA3_ReadCounter(b, "Deaths");
+                InputManager[p].l1lI11IlI = SA3_ReadCounter(b, "HighestKillStreak");
+                InputManager[p].buildingCost = SA3_ReadCounter(b, "HighestShipBounty");
+                if (BankValueIsType(b, "Player", "GameTimeSpent", c_bankTypeFixed)) {
+                    InputManager[p].l1lIlI111 = BankValueGetAsFixed(b, "Player", "GameTimeSpent");
+                }
+                sa3Rating[p] = SA3_ReadCounter(b, "Rating");
+                if (sa3Rating[p] < 200 || sa3Rating[p] > 8000) { sa3Rating[p] = 2500; }
+            }
+        }
+        if (!sa3StatsValid[p]) {
+            UIDisplayMessage(PlayerGroupSingle(p), c_messageAreaSubtitle, StringExternal("Param/Value/6CF939A2"));
+            continue;
+        }
+        if (sa3StatsMatch) {
+            InputManager[p].II11I11l += 1;
+            BankValueSetFromInt(b, "Player", "GamesPlayed", InputManager[p].II11I11l);
+            BankValueSetFromInt(b, "Player", "Rating", sa3Rating[p]);
+            BankSave(b);
+        }
+    }
+}
+
+text SA3_WinLoss(int p) {
+    if (!sa3StatsValid[p]) { return StringToText("--"); }
+    return IntToText(InputManager[p].powerIrp) + StringToText(" / ") + IntToText(InputManager[p].l11III1);
+}
+
+text SA3_StatText(int p, bool rating) {
+    if (!sa3StatsValid[p]) { return StringToText("--"); }
+    if (rating) { return IntToText(sa3Rating[p]); }
+    return IntToText(InputManager[p].II11I11l);
+}
+
+void SA3_UpdateRow(int p) {
+    int viewer;
+    for (viewer = 1; viewer <= 12; viewer += 1) {
+        if (sa3RowReady[viewer][p]) {
+            DialogControlSetPropertyAsText(sa3ResultLabel[viewer][p], c_triggerControlPropertyText, PlayerGroupSingle(viewer), SA3_WinLoss(p));
+            DialogControlSetPropertyAsText(sa3RatingLabel[viewer][p], c_triggerControlPropertyText, PlayerGroupSingle(viewer), SA3_StatText(p, true));
+        }
+    }
+}
+
+// Only the resolved winner is authoritative. A second end trigger is harmless.
+// Independent local scores never feed into lobby assignment or player permissions.
+void SA3_FinishStats(int winner, bool rated) {
+    int p;
+    int delta;
+    bool won;
+    bank b;
+    if (!sa3StatsMatch || sa3StatsDone || (winner != 1 && winner != 2)) { return; }
+    sa3StatsDone = true;
+    for (p = 1; p <= 12; p += 1) {
+        if (!sa3StatsValid[p]) { continue; }
+        won = PlayerGroupHasPlayer(AsymmetricKeyAlgorithm.particleCount[winner], p);
+        if (!won && !PlayerGroupHasPlayer(AsymmetricKeyAlgorithm.particleCount[3-winner], p)) { continue; }
+        b = InputManager[p].l1lIlIlI;
+        if (won) {
+            InputManager[p].powerIrp += 1;
+            BankValueSetFromInt(b, "Player", "Won", InputManager[p].powerIrp);
+            delta = 4;
+        } else {
+            InputManager[p].l11III1 += 1;
+            BankValueSetFromInt(b, "Player", "Lost", InputManager[p].l11III1);
+            delta = -5;
+        }
+        if (rated) {
+            delta += 2 * (DefaultParticleGravity[p].musicLoop - DefaultParticleGravity[p].powerState);
+            sa3Rating[p] += delta;
+            if (sa3Rating[p] < 200) { sa3Rating[p] = 200; }
+            if (sa3Rating[p] > 8000) { sa3Rating[p] = 8000; }
+            BankValueSetFromInt(b, "Player", "Rating", sa3Rating[p]);
+        }
+        BankSave(b);
+        SA3_UpdateRow(p);
+    }
+}

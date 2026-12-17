@@ -1,0 +1,2309 @@
+{
+  "xml_sha256": "c76cb2a93e02ee1a835780ce5f7f38432650364921f3b4cf58e513d13a148562",
+  "changes": [
+    {
+      "id": "B08",
+      "upgrade": "ProtossNaraRangeUpgrade",
+      "original": {
+        "Reference": "Weapon,AntiMaterMissilesReaper,Range",
+        "Value": "0.25"
+      },
+      "updated": {
+        "Reference": "Weapon,AntiMaterMissilesReaper,Range",
+        "Value": "0.25"
+      }
+    },
+    {
+      "id": "B03",
+      "upgrade": "ProtossPUPArmorUpgrade",
+      "original": {
+        "Reference": "Unit,PurifierSupportDrone,LifeArmorLevel",
+        "Value": "1"
+      },
+      "updated": {
+        "Reference": "Unit,PurifierSupportDrone,LifeArmorLevel",
+        "Value": "1"
+      }
+    },
+    {
+      "id": "B03",
+      "upgrade": "ProtossPUPArmorUpgrade",
+      "original": {
+        "Reference": "Unit,PurifierSupportDrone,LifeMax",
+        "Value": "50"
+      },
+      "updated": {
+        "Reference": "Unit,PurifierSupportDrone,LifeMax",
+        "Value": "50"
+      }
+    },
+    {
+      "id": "B03",
+      "upgrade": "ProtossPUPArmorUpgrade",
+      "original": {
+        "Reference": "Unit,PurifierSupportDrone,LifeStart",
+        "Value": "50"
+      },
+      "updated": {
+        "Reference": "Unit,PurifierSupportDrone,LifeStart",
+        "Value": "50"
+      }
+    },
+    {
+      "id": "B07",
+      "upgrade": "ProtossTERangeUpgrade",
+      "original": {
+        "Reference": "Weapon,DummCollapseTYP,Range",
+        "Value": "5"
+      },
+      "updated": {
+        "Reference": "Weapon,DummCollapseTYP,Range",
+        "Value": "5"
+      }
+    },
+    {
+      "id": "B04",
+      "upgrade": "TerranPRRangeUP",
+      "original": {
+        "Reference": "Weapon,LaunchPriateWraithHC1A,Range",
+        "Value": "4"
+      },
+      "updated": {
+        "Reference": "Weapon,LaunchPriateWraithHC1A,Range",
+        "Value": "4"
+      }
+    },
+    {
+      "id": "D05",
+      "upgrade": "TerranBOPAbilityCloakSystemOptimisation",
+      "removed": {
+        "Reference": "Unit,BlackOpsRaven,ShieldRegenRate",
+        "Value": "15.000000"
+      }
+    },
+    {
+      "id": "D05",
+      "upgrade": "TerranBOPAbilityCloakSystemOptimisation",
+      "removed": {
+        "Reference": "Unit,BlackOpsRaven,ShieldsMax",
+        "Value": "750"
+      }
+    },
+    {
+      "id": "D05",
+      "upgrade": "TerranBOPAbilityCloakSystemOptimisation",
+      "removed": {
+        "Reference": "Unit,BlackOpsRaven,ShieldArmor",
+        "Value": "1"
+      }
+    },
+    {
+      "id": "B08",
+      "upgrade": "ProtossALLExponetionalUpgrade3",
+      "original": {
+        "Reference": "Weapon,AntiMaterMissilesReaper,Range",
+        "Value": "0.25"
+      },
+      "updated": {
+        "Reference": "Weapon,AntiMaterMissilesReaper,Range",
+        "Value": "0.25"
+      }
+    },
+    {
+      "id": "B07",
+      "upgrade": "ProtossALLExponetionalUpgrade3",
+      "original": {
+        "Reference": "Weapon,DummCollapseTYP,Range",
+        "Value": "5"
+      },
+      "updated": {
+        "Reference": "Weapon,DummCollapseTYP,Range",
+        "Value": "5"
+      }
+    },
+    {
+      "id": "B03",
+      "upgrade": "ProtossALLLinearUpgrade6",
+      "original": {
+        "Reference": "Unit,PurifierSupportDrone,LifeArmorLevel",
+        "Value": "1"
+      },
+      "updated": {
+        "Reference": "Unit,PurifierSupportDrone,LifeArmorLevel",
+        "Value": "1"
+      }
+    },
+    {
+      "id": "B03",
+      "upgrade": "ProtossALLLinearUpgrade6",
+      "original": {
+        "Reference": "Unit,PurifierSupportDrone,LifeMax",
+        "Value": "50"
+      },
+      "updated": {
+        "Reference": "Unit,PurifierSupportDrone,LifeMax",
+        "Value": "50"
+      }
+    },
+    {
+      "id": "B03",
+      "upgrade": "ProtossALLLinearUpgrade6",
+      "original": {
+        "Reference": "Unit,PurifierSupportDrone,LifeStart",
+        "Value": "50"
+      },
+      "updated": {
+        "Reference": "Unit,PurifierSupportDrone,LifeStart",
+        "Value": "50"
+      }
+    },
+    {
+      "id": "B02",
+      "upgrade": "ProtossALLLinearUpgrade8",
+      "original": {
+        "Reference": "Unit,ServitorSpawn,ShieldsMax",
+        "Value": "45"
+      },
+      "updated": {
+        "Reference": "Unit,ServitorSpawn,ShieldsMax",
+        "Value": "45"
+      }
+    },
+    {
+      "id": "B04",
+      "upgrade": "TerranALLExponentialUpgrade3",
+      "original": {
+        "Reference": "Weapon,LaunchPriateWraithHC1A,Range",
+        "Value": "4"
+      },
+      "updated": {
+        "Reference": "Weapon,LaunchPriateWraithHC1A,Range",
+        "Value": "4"
+      }
+    },
+    {
+      "id": "B01",
+      "upgrade": "ZergALLLinearUpgrade9",
+      "original": {
+        "Reference": "Unit,InfestedMobileShipyard,EnergyRegenRate",
+        "Value": "0.625000"
+      },
+      "updated": {
+        "Reference": "Unit,InfestedMobileShipyard,EnergyRegenRate",
+        "Value": "0.625000"
+      }
+    }
+  ],
+  "runs": {
+    "DTrialA": {
+      "560": {
+        "values": [
+          85005,
+          1002,
+          11
+        ],
+        "slots": {},
+        "upgrades": [
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "ANTICHEESEBASE"
+        ]
+      },
+      "608": {
+        "values": [
+          85000,
+          1000,
+          12
+        ],
+        "slots": {},
+        "upgrades": [
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "ANTICHEESEBASE"
+        ]
+      },
+      "656": {
+        "values": [
+          150005,
+          30002,
+          22
+        ],
+        "slots": {
+          "BlackOpsRaven": [
+            [
+              1501.0,
+              []
+            ]
+          ]
+        },
+        "upgrades": [
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "TerranBOPAbilityCloakSystemOptimisation",
+          "ANTICHEESEBASE"
+        ]
+      },
+      "736": {
+        "values": [
+          66005,
+          79002,
+          30
+        ],
+        "slots": {
+          "BlackOpsRaven": [
+            [
+              1501.0,
+              []
+            ]
+          ],
+          "ServitorSpawn": [
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ]
+          ],
+          "InfestedMobileShipyard": [
+            [
+              6000.0,
+              []
+            ]
+          ]
+        },
+        "upgrades": [
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "TerranBOPAbilityCloakSystemOptimisation",
+          "ANTICHEESEBASE"
+        ]
+      },
+      "1100": {
+        "values": [
+          1005,
+          79002,
+          31
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ]
+          ],
+          "BlackOpsRaven": [
+            [
+              1501.0,
+              []
+            ]
+          ],
+          "InfestedMobileShipyard": [
+            [
+              6000.0,
+              []
+            ]
+          ]
+        },
+        "upgrades": [
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "TerranBOPAbilityCloakSystemOptimisation",
+          "ANTICHEESEBASE"
+        ]
+      },
+      "1760": {
+        "values": [
+          1005,
+          79002,
+          32
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ]
+          ],
+          "BlackOpsRaven": [
+            [
+              1501.0,
+              []
+            ]
+          ],
+          "InfestedMobileShipyard": [
+            [
+              6000.0,
+              []
+            ]
+          ]
+        },
+        "upgrades": [
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "TerranBOPAbilityCloakSystemOptimisation",
+          "ANTICHEESEBASE"
+        ]
+      }
+    },
+    "DTrialB": {
+      "560": {
+        "values": [
+          85005,
+          1002,
+          11
+        ],
+        "slots": {},
+        "upgrades": [
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "ANTICHEESEBASE"
+        ]
+      },
+      "608": {
+        "values": [
+          85000,
+          1000,
+          12
+        ],
+        "slots": {},
+        "upgrades": [
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "ANTICHEESEBASE"
+        ]
+      },
+      "656": {
+        "values": [
+          75005,
+          15002,
+          21
+        ],
+        "slots": {
+          "BlackOpsRaven": [
+            [
+              751.0,
+              []
+            ]
+          ]
+        },
+        "upgrades": [
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "TerranBOPAbilityCloakSystemOptimisation",
+          "ANTICHEESEBASE"
+        ]
+      },
+      "736": {
+        "values": [
+          66005,
+          207002,
+          30
+        ],
+        "slots": {
+          "BlackOpsRaven": [
+            [
+              751.0,
+              []
+            ]
+          ],
+          "ServitorSpawn": [
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ]
+          ],
+          "InfestedMobileShipyard": [
+            [
+              6000.0,
+              [
+                [
+                  9557,
+                  0.153
+                ]
+              ]
+            ]
+          ]
+        },
+        "upgrades": [
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "TerranBOPAbilityCloakSystemOptimisation",
+          "ANTICHEESEBASE"
+        ]
+      },
+      "800": {
+        "values": [
+          625005,
+          45002,
+          50
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ]
+          ],
+          "BlackOpsRaven": [
+            [
+              751.0,
+              []
+            ]
+          ],
+          "InfestedMobileShipyard": [
+            [
+              6000.0,
+              [
+                [
+                  9557,
+                  0.353
+                ]
+              ]
+            ]
+          ]
+        },
+        "upgrades": [
+          "TerranALLExponentialUpgrade3",
+          "ZergALLLinearUpgrade9",
+          "ProtossALLLinearUpgrade6",
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "ProtossALLExponetionalUpgrade3",
+          "TerranBOPAbilityCloakSystemOptimisation",
+          "ANTICHEESEBASE",
+          "ProtossALLLinearUpgrade8"
+        ]
+      },
+      "864": {
+        "values": [
+          50000,
+          1000,
+          5
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ]
+          ],
+          "InfestedMobileShipyard": [
+            [
+              6000.0,
+              [
+                [
+                  9557,
+                  0.553
+                ]
+              ]
+            ]
+          ],
+          "BlackOpsRaven": [
+            [
+              751.0,
+              []
+            ]
+          ]
+        },
+        "upgrades": [
+          "TerranALLExponentialUpgrade3",
+          "ZergALLLinearUpgrade9",
+          "ProtossALLLinearUpgrade6",
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "ProtossALLExponetionalUpgrade3",
+          "TerranBOPAbilityCloakSystemOptimisation",
+          "ANTICHEESEBASE",
+          "ProtossALLLinearUpgrade8"
+        ]
+      },
+      "928": {
+        "values": [
+          4000,
+          5000,
+          25
+        ],
+        "slots": {
+          "BlackOpsRaven": [
+            [
+              751.0,
+              []
+            ]
+          ],
+          "ServitorSpawn": [
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ]
+          ],
+          "InfestedMobileShipyard": [
+            [
+              6000.0,
+              [
+                [
+                  9557,
+                  0.753
+                ]
+              ]
+            ]
+          ]
+        },
+        "upgrades": [
+          "TerranALLExponentialUpgrade3",
+          "ZergALLLinearUpgrade9",
+          "ProtossALLLinearUpgrade6",
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "ProtossALLExponetionalUpgrade3",
+          "TerranBOPAbilityCloakSystemOptimisation",
+          "ANTICHEESEBASE",
+          "ProtossALLLinearUpgrade8"
+        ]
+      },
+      "1100": {
+        "values": [
+          1005,
+          207002,
+          31
+        ],
+        "slots": {
+          "InfestedLiberator": [
+            [
+              4000.0,
+              []
+            ]
+          ],
+          "ServitorSpawn": [
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ]
+          ],
+          "BlackOpsRaven": [
+            [
+              751.0,
+              []
+            ]
+          ],
+          "InfestedMobileShipyard": [
+            [
+              6000.0,
+              []
+            ]
+          ]
+        },
+        "upgrades": [
+          "TerranALLExponentialUpgrade3",
+          "ZergALLLinearUpgrade9",
+          "ProtossALLLinearUpgrade6",
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "ProtossALLExponetionalUpgrade3",
+          "TerranBOPAbilityCloakSystemOptimisation",
+          "ANTICHEESEBASE",
+          "ProtossALLLinearUpgrade8"
+        ]
+      },
+      "1760": {
+        "values": [
+          2005,
+          207002,
+          32
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ],
+            [
+              1545.0,
+              []
+            ]
+          ],
+          "InfestedMobileShipyard": [
+            [
+              6000.0,
+              []
+            ]
+          ],
+          "InfestedLiberator": [
+            [
+              4000.0,
+              []
+            ]
+          ],
+          "BlackOpsRaven": [
+            [
+              751.0,
+              []
+            ]
+          ]
+        },
+        "upgrades": [
+          "TerranALLExponentialUpgrade3",
+          "ZergALLLinearUpgrade9",
+          "ProtossALLLinearUpgrade6",
+          "FlagshipSelected",
+          "LOCKFLAGSHIPBOB",
+          "ProtossALLExponetionalUpgrade3",
+          "TerranBOPAbilityCloakSystemOptimisation",
+          "ANTICHEESEBASE",
+          "ProtossALLLinearUpgrade8"
+        ]
+      }
+    },
+    "DropA": {
+      "624": {
+        "values": [
+          100000,
+          100000,
+          40
+        ],
+        "slots": {
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1300.0,
+              "maximum": 1300.0
+            }
+          ],
+          "ServitorSpawn": [
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ]
+          ],
+          "BroodlordMech": [
+            {
+              "x": 51.8,
+              "y": 210.6,
+              "energy": 1750.0,
+              "maximum": 1750.0
+            }
+          ],
+          "Servitor": [
+            {
+              "x": 74.5,
+              "y": 196.8,
+              "energy": 800.0,
+              "maximum": 800.0
+            },
+            {
+              "x": 62.6,
+              "y": 196.9,
+              "energy": 800.0,
+              "maximum": 800.0
+            }
+          ],
+          "LhassirForgeCannonPlatform": [
+            {
+              "x": 74.0,
+              "y": 214.0,
+              "energy": 3000.0,
+              "maximum": 3000.0
+            },
+            {
+              "x": 62.0,
+              "y": 214.0,
+              "energy": 3000.0,
+              "maximum": 3000.0
+            }
+          ]
+        },
+        "upgrades": [
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "656": {
+        "values": [
+          101000,
+          100000,
+          41
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ]
+          ],
+          "BroodlordMech": [
+            {
+              "x": 51.8,
+              "y": 210.6,
+              "energy": 1750.0,
+              "maximum": 1750.0
+            }
+          ],
+          "LhassirForgeCannonPlatform": [
+            {
+              "x": 62.0,
+              "y": 214.0,
+              "energy": 3000.0,
+              "maximum": 3000.0
+            },
+            {
+              "x": 74.0,
+              "y": 214.0,
+              "energy": 3000.0,
+              "maximum": 3000.0
+            }
+          ],
+          "Servitor": [
+            {
+              "x": 62.6,
+              "y": 196.9,
+              "energy": 800.0,
+              "maximum": 800.0
+            },
+            {
+              "x": 74.5,
+              "y": 196.8,
+              "energy": 800.0,
+              "maximum": 800.0
+            }
+          ],
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1300.0,
+              "maximum": 1300.0
+            }
+          ]
+        },
+        "upgrades": [
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "752": {
+        "values": [
+          103000,
+          100000,
+          42
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ]
+          ],
+          "BroodlordMech": [
+            {
+              "x": 51.8,
+              "y": 210.6,
+              "energy": 1750.0,
+              "maximum": 1750.0
+            }
+          ],
+          "LhassirForgeCannonPlatform": [
+            {
+              "x": 62.0,
+              "y": 214.0,
+              "energy": 3000.0,
+              "maximum": 3000.0
+            },
+            {
+              "x": 74.0,
+              "y": 214.0,
+              "energy": 3000.0,
+              "maximum": 3000.0
+            }
+          ],
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1300.0,
+              "maximum": 1300.0
+            }
+          ],
+          "Servitor": [
+            {
+              "x": 62.6,
+              "y": 196.9,
+              "energy": 800.0,
+              "maximum": 800.0
+            },
+            {
+              "x": 74.5,
+              "y": 196.8,
+              "energy": 800.0,
+              "maximum": 800.0
+            }
+          ]
+        },
+        "upgrades": [
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "2176": {
+        "values": [
+          103000,
+          100000,
+          43
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ]
+          ],
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1300.0,
+              "maximum": 1300.0
+            }
+          ],
+          "LhassirForgeCannonPlatform": [
+            {
+              "x": 74.0,
+              "y": 214.0,
+              "energy": 3000.0,
+              "maximum": 3000.0
+            },
+            {
+              "x": 62.0,
+              "y": 214.0,
+              "energy": 3000.0,
+              "maximum": 3000.0
+            }
+          ],
+          "Servitor": [
+            {
+              "x": 74.5,
+              "y": 196.8,
+              "energy": 800.0,
+              "maximum": 800.0
+            },
+            {
+              "x": 62.6,
+              "y": 196.9,
+              "energy": 800.0,
+              "maximum": 800.0
+            }
+          ],
+          "BroodlordMech": [
+            {
+              "x": 51.8,
+              "y": 210.6,
+              "energy": 1750.0,
+              "maximum": 1750.0
+            }
+          ]
+        },
+        "upgrades": [
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "2208": {
+        "values": [
+          107000,
+          101000,
+          44
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ]
+          ],
+          "LhassirForgeCannonPlatform": [
+            {
+              "x": 62.0,
+              "y": 214.0,
+              "energy": 3000.0,
+              "maximum": 3000.0
+            },
+            {
+              "x": 74.0,
+              "y": 214.0,
+              "energy": 3000.0,
+              "maximum": 3000.0
+            }
+          ],
+          "Servitor": [
+            {
+              "x": 62.6,
+              "y": 196.9,
+              "energy": 114.4,
+              "maximum": 800.0
+            },
+            {
+              "x": 74.5,
+              "y": 196.8,
+              "energy": 800.0,
+              "maximum": 800.0
+            }
+          ],
+          "ResourceContainerProtoss": [
+            {
+              "x": 63.0,
+              "y": 197.8,
+              "energy": 0.0,
+              "maximum": 0.0
+            }
+          ],
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1300.0,
+              "maximum": 1300.0
+            }
+          ],
+          "BroodlordMech": [
+            {
+              "x": 51.8,
+              "y": 210.6,
+              "energy": 1750.0,
+              "maximum": 1750.0
+            }
+          ]
+        },
+        "upgrades": [
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "2304": {
+        "values": [
+          115000,
+          102000,
+          45
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ]
+          ],
+          "Servitor": [
+            {
+              "x": 74.5,
+              "y": 196.8,
+              "energy": 800.0,
+              "maximum": 800.0
+            },
+            {
+              "x": 62.6,
+              "y": 196.9,
+              "energy": 478.1,
+              "maximum": 800.0
+            }
+          ],
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1300.0,
+              "maximum": 1300.0
+            }
+          ],
+          "LhassirForgeCannonPlatform": [
+            {
+              "x": 74.0,
+              "y": 214.0,
+              "energy": 3000.0,
+              "maximum": 3000.0
+            },
+            {
+              "x": 62.0,
+              "y": 214.0,
+              "energy": 2346.1,
+              "maximum": 3000.0
+            }
+          ],
+          "ResourceContainerProtoss": [
+            {
+              "x": 63.0,
+              "y": 197.8,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 63.1,
+              "y": 214.0,
+              "energy": 0.0,
+              "maximum": 0.0
+            }
+          ],
+          "BroodlordMech": [
+            {
+              "x": 51.8,
+              "y": 210.6,
+              "energy": 1750.0,
+              "maximum": 1750.0
+            }
+          ]
+        },
+        "upgrades": [
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "2400": {
+        "values": [
+          131005,
+          106002,
+          46
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ]
+          ],
+          "LhassirForgeCannonPlatform": [
+            {
+              "x": 62.0,
+              "y": 214.0,
+              "energy": 2888.5,
+              "maximum": 9750.0
+            },
+            {
+              "x": 74.0,
+              "y": 214.0,
+              "energy": 96.1,
+              "maximum": 9750.0
+            }
+          ],
+          "Servitor": [
+            {
+              "x": 74.4,
+              "y": 196.9,
+              "energy": 834.1,
+              "maximum": 3050.0
+            },
+            {
+              "x": 62.6,
+              "y": 196.9,
+              "energy": 834.1,
+              "maximum": 3050.0
+            }
+          ],
+          "ResourceContainerProtoss": [
+            {
+              "x": 74.4,
+              "y": 213.2,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 66.1,
+              "y": 214.0,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 74.1,
+              "y": 215.0,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 73.3,
+              "y": 213.3,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 74.9,
+              "y": 213.7,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 62.4,
+              "y": 199.1,
+              "energy": 0.0,
+              "maximum": 0.0
+            }
+          ],
+          "BroodlordMech": [
+            {
+              "x": 51.8,
+              "y": 210.6,
+              "energy": 1750.0,
+              "maximum": 1750.0
+            }
+          ],
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1300.0,
+              "maximum": 1300.0
+            }
+          ]
+        },
+        "upgrades": [
+          "ZergALLExponetionalUpgrade2",
+          "ProtossALLLinearUpgrade10",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "2496": {
+        "values": [
+          163000,
+          110000,
+          47
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              []
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              []
+            ]
+          ],
+          "Servitor": [
+            {
+              "x": 74.4,
+              "y": 196.9,
+              "energy": 114.4,
+              "maximum": 3050.0
+            },
+            {
+              "x": 62.6,
+              "y": 196.9,
+              "energy": 1197.7,
+              "maximum": 3050.0
+            }
+          ],
+          "ResourceContainerProtoss": [
+            {
+              "x": 73.7,
+              "y": 196.3,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 75.0,
+              "y": 220.9,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 68.8,
+              "y": 209.3,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 62.5,
+              "y": 199.1,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 80.7,
+              "y": 212.1,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 66.1,
+              "y": 214.0,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 73.9,
+              "y": 197.7,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 73.5,
+              "y": 197.3,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 76.9,
+              "y": 207.7,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 73.4,
+              "y": 196.9,
+              "energy": 0.0,
+              "maximum": 0.0
+            }
+          ],
+          "LhassirForgeCannonPlatform": [
+            {
+              "x": 62.0,
+              "y": 214.0,
+              "energy": 3430.9,
+              "maximum": 9750.0
+            },
+            {
+              "x": 74.0,
+              "y": 214.0,
+              "energy": 638.5,
+              "maximum": 9750.0
+            }
+          ],
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1300.0,
+              "maximum": 1300.0
+            }
+          ],
+          "BroodlordMech": [
+            {
+              "x": 51.8,
+              "y": 210.6,
+              "energy": 1750.0,
+              "maximum": 1750.0
+            }
+          ]
+        },
+        "upgrades": [
+          "ZergALLExponetionalUpgrade2",
+          "ProtossALLLinearUpgrade10",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "2592": {
+        "values": [
+          163000,
+          110000,
+          48
+        ],
+        "slots": {
+          "ServitorSpawn": [
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  16,
+                  0.0
+                ]
+              ]
+            ],
+            [
+              1500.0,
+              [
+                [
+                  23,
+                  0.0
+                ]
+              ]
+            ]
+          ],
+          "Servitor": [
+            {
+              "x": 74.4,
+              "y": 196.9,
+              "energy": 478.1,
+              "maximum": 3050.0
+            },
+            {
+              "x": 62.6,
+              "y": 196.9,
+              "energy": 1561.4,
+              "maximum": 3050.0
+            }
+          ],
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1300.0,
+              "maximum": 1300.0
+            }
+          ],
+          "BroodlordMech": [
+            {
+              "x": 51.8,
+              "y": 210.6,
+              "energy": 1750.0,
+              "maximum": 1750.0
+            }
+          ],
+          "ResourceContainerProtoss": [
+            {
+              "x": 66.1,
+              "y": 214.0,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 73.9,
+              "y": 195.9,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 73.3,
+              "y": 196.6,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 73.4,
+              "y": 197.6,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 81.7,
+              "y": 211.8,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 75.2,
+              "y": 221.8,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 74.2,
+              "y": 197.9,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 68.0,
+              "y": 208.7,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 77.4,
+              "y": 206.8,
+              "energy": 0.0,
+              "maximum": 0.0
+            },
+            {
+              "x": 62.6,
+              "y": 199.4,
+              "energy": 0.0,
+              "maximum": 0.0
+            }
+          ],
+          "LhassirForgeCannonPlatform": [
+            {
+              "x": 74.0,
+              "y": 214.0,
+              "energy": 1180.9,
+              "maximum": 9750.0
+            },
+            {
+              "x": 62.0,
+              "y": 214.0,
+              "energy": 3973.4,
+              "maximum": 9750.0
+            }
+          ]
+        },
+        "upgrades": [
+          "ZergALLExponetionalUpgrade2",
+          "ProtossALLLinearUpgrade10",
+          "AbilityBuyBroodlings"
+        ]
+      }
+    },
+    "MechA": {
+      "624": {
+        "values": [
+          100000,
+          100000,
+          10
+        ],
+        "slots": {
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 2350.0,
+              "maximum": 2350.0
+            }
+          ],
+          "BroodlordMech": [
+            {
+              "x": 64.0,
+              "y": 212.0,
+              "energy": 3250.0,
+              "maximum": 3250.0
+            }
+          ]
+        },
+        "upgrades": [
+          "AbilityBuyMakeMechScrap",
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "672": {
+        "values": [
+          110000,
+          110000,
+          10
+        ],
+        "slots": {
+          "BroodlordMech": [
+            {
+              "x": 64.0,
+              "y": 212.0,
+              "energy": 3250.0,
+              "maximum": 3250.0
+            }
+          ],
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 2350.0,
+              "maximum": 2350.0
+            }
+          ]
+        },
+        "upgrades": [
+          "AbilityBuyMakeMechScrap",
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "736": {
+        "values": [
+          108000,
+          110000,
+          15
+        ],
+        "slots": {
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1510.3,
+              "maximum": 2350.0
+            }
+          ],
+          "BroodlordMech": [
+            {
+              "x": 64.0,
+              "y": 212.0,
+              "energy": 3250.0,
+              "maximum": 3250.0
+            }
+          ]
+        },
+        "upgrades": [
+          "AbilityBuyMakeMechScrap",
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "816": {
+        "values": [
+          108000,
+          108000,
+          16
+        ],
+        "slots": {
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 2264.9,
+              "maximum": 2350.0
+            }
+          ],
+          "BroodlordMech": [
+            {
+              "x": 64.0,
+              "y": 212.0,
+              "energy": 2410.3,
+              "maximum": 3250.0
+            }
+          ]
+        },
+        "upgrades": [
+          "AbilityBuyMakeMechScrap",
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "928": {
+        "values": [
+          108000,
+          108000,
+          16
+        ],
+        "slots": {
+          "BroodlordMech": [
+            {
+              "x": 64.0,
+              "y": 212.0,
+              "energy": 3250.0,
+              "maximum": 3250.0
+            }
+          ],
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 2350.0,
+              "maximum": 2350.0
+            }
+          ]
+        },
+        "upgrades": [
+          "AbilityBuyMakeMechScrap",
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "3968": {
+        "values": [
+          118000,
+          118000,
+          16
+        ],
+        "slots": {
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 2350.0,
+              "maximum": 2350.0
+            }
+          ],
+          "BroodlordMech": [
+            {
+              "x": 64.0,
+              "y": 212.0,
+              "energy": 3250.0,
+              "maximum": 3250.0
+            }
+          ]
+        },
+        "upgrades": [
+          "AbilityBuyMakeMechScrap",
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "4016": {
+        "values": [
+          116000,
+          116000,
+          22
+        ],
+        "slots": {
+          "BroodlordMech": [
+            {
+              "x": 64.0,
+              "y": 212.0,
+              "energy": 2410.3,
+              "maximum": 3250.0
+            }
+          ],
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1510.3,
+              "maximum": 2350.0
+            }
+          ]
+        },
+        "upgrades": [
+          "AbilityBuyMakeMechScrap",
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      },
+      "4064": {
+        "values": [
+          116000,
+          116000,
+          22
+        ],
+        "slots": {
+          "CorruptorMecha": [
+            {
+              "x": 42.0,
+              "y": 205.0,
+              "energy": 1963.1,
+              "maximum": 2350.0
+            }
+          ],
+          "BroodlordMech": [
+            {
+              "x": 64.0,
+              "y": 212.0,
+              "energy": 2863.1,
+              "maximum": 3250.0
+            }
+          ]
+        },
+        "upgrades": [
+          "AbilityBuyMakeMechScrap",
+          "ZergALLExponetionalUpgrade2",
+          "AbilityBuyBroodlings"
+        ]
+      }
+    }
+  }
+}

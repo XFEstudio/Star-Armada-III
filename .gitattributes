@@ -1,0 +1,9 @@
+* -text
+*.SC2Map filter=lfs diff=lfs merge=lfs -text
+*.png binary
+*.webp binary
+*.jpg binary
+*.js diff
+*.py diff
+*.cjs diff
+*.galaxy diff

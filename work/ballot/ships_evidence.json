@@ -1,0 +1,264 @@
+[
+  {
+    "id": "F01",
+    "button": "BuildreplicatorCerebro",
+    "name": "建造复制脑虫",
+    "tip": "复制者大君主。游戏风格：防御-进攻难度：中等构想完成.....制作待定中设计为战场输出而非如基础大君主般的定点输出制作待定中，兼作为给复制者或异虫提供有益效果的战场支援",
+    "buttonHosts": [],
+    "unit": "",
+    "unitName": "",
+    "race": null,
+    "slots": {},
+    "spawnEffects": [],
+    "cardEntryCount": null
+  },
+  {
+    "id": "F02",
+    "button": "BuildBlackOpsArtemis",
+    "name": "建造黑色行动阿尔忒弥斯",
+    "tip": "制作中",
+    "buttonHosts": [
+      "QuantumGate",
+      "HiveNest",
+      "FlagshipDock"
+    ],
+    "unit": "BlackOpSMinotaurBattlecruiser",
+    "unitName": "特型战列巡洋舰",
+    "race": "Bop",
+    "slots": {
+      "TrainFlagshipDockTerranBlackOps,Train9": {
+        "command": [
+          "BlackOpSMinotaurBattlecruiser",
+          "BuildBlackOpsArtemis",
+          "COMMINGSOON"
+        ],
+        "cards": [
+          [
+            "QuantumGate",
+            "BuildBlackOpsArtemis"
+          ],
+          [
+            "HiveNest",
+            "BuildBlackOpsArtemis"
+          ],
+          [
+            "FlagshipDock",
+            "BuildBlackOpsArtemis"
+          ]
+        ]
+      }
+    },
+    "spawnEffects": [],
+    "cardEntryCount": 119
+  },
+  {
+    "id": "F03",
+    "button": "BuildAdvancedScienceVessel",
+    "name": "建造先进科学球",
+    "tip": "先进科学球是近期研制的最新型尖端舰船，以实验性的伽马发射器为主要武器。它可以使用各种先进技术来干扰敌人或者辅助队友。游戏风格：自适应-支援难度：中等折跃空间撕裂防御矩阵辐射弹头时间跳跃",
+    "buttonHosts": [],
+    "unit": "AdvancedScienceVessel",
+    "unitName": "先进科学球",
+    "race": "Terr",
+    "slots": {
+      "TrainFlagshipDock,Train9": {
+        "command": [
+          "AdvancedScienceVessel",
+          "BuildAdvancedScienceVessel",
+          "FlagshipBuildLimit"
+        ],
+        "cards": []
+      }
+    },
+    "spawnEffects": [],
+    "cardEntryCount": 116
+  },
+  {
+    "id": "F04",
+    "button": "Garrybuild",
+    "name": "建造盖瑞",
+    "tip": "盖瑞是斯台特曼最得意的作品。作为机械异虫军团中的大脑，盖瑞可以自由切换多达三种光环辅助他的盟友，并在关键时刻强化特定的光环以支持盟友进行追击或撤离。但同样的，作为一艘标准的辅助型舰船，盖瑞仅装备了最基本的动能武器，并且自身护甲也并不厚重。如此强大的力量！动力卫星支援光环高斯瞄准系统MKII",
+    "buttonHosts": [],
+    "unit": "AdvProspectorVessel",
+    "unitName": "盖瑞",
+    "race": "Terr",
+    "slots": {
+      "TrainHiveNest,Train23": {
+        "command": [
+          "AdvProspectorVessel",
+          "Garrybuild",
+          "FlagshipBuildLimit"
+        ],
+        "cards": []
+      }
+    },
+    "spawnEffects": [],
+    "cardEntryCount": 110
+  },
+  {
+    "id": "F05",
+    "button": "ShadowMotherShipBuild",
+    "name": "建造暗影母舰",
+    "tip": "新建文件夹",
+    "buttonHosts": [],
+    "unit": "ShadowMotherShips",
+    "unitName": "暗影母舰",
+    "race": "DPrt",
+    "slots": {
+      "TrainQuantumGate,Train29": {
+        "command": [
+          "ShadowMotherShips",
+          "ShadowMotherShipBuild",
+          "COMMINGSOON"
+        ],
+        "cards": []
+      }
+    },
+    "spawnEffects": [],
+    "cardEntryCount": 114
+  },
+  {
+    "id": "F06",
+    "button": "BuildMayhemCarrier",
+    "name": "建造混乱航母",
+    "tip": "莫罗斯重型航母是组成人类舰队的中坚力量。它以牺牲速度为代价，通过部署重型战机，换取持久能力和作战半径的提升。游戏风格：自适应-战斗难度：容易粒子光束炮龙牙导弹齐射紧急折跃协议精英湿婆轰炸机",
+    "buttonHosts": [],
+    "unit": "MayhemCarrier",
+    "unitName": "Mayhem Carrier",
+    "race": "Zerg",
+    "slots": {
+      "TrainHiveNest,Train16": {
+        "command": [
+          "MayhemCarrier",
+          "BuildMayhemCarrier",
+          "COMMINGSOON"
+        ],
+        "cards": []
+      }
+    },
+    "spawnEffects": [],
+    "cardEntryCount": 97
+  },
+  {
+    "id": "F07",
+    "button": "InfectionMimesis",
+    "name": "感染之源",
+    "tip": "拟态者该舰于■■于坐标■■■■■■失踪。行动代号：■■■■■保密等级：绝密该舰船扫描结果异常，需要前往内部使用■■■■■■查看我们是她的奴隶！■■■■我们没救了……■■■来了 游戏风格：前线-领舰难度：中等扎根释放腐败病毒 致命感染 ■■",
+    "buttonHosts": [],
+    "unit": "InfectionMimesis",
+    "unitName": "Mimesis",
+    "race": "Zerg",
+    "slots": {
+      "TrainQuantumGateSec,Train3": {
+        "command": [
+          "InfectionMimesis",
+          "CommanderZeratulLevel08",
+          "FlagshipBuildLimit"
+        ],
+        "cards": []
+      }
+    },
+    "spawnEffects": [],
+    "cardEntryCount": 88
+  },
+  {
+    "id": "F08",
+    "button": "BuildPrimalBroodlord",
+    "name": "建造原始巢虫领主",
+    "tip": "原始巢虫领主是最大的生物之一，只有虫群泰坦能与之匹敌。它在甲壳坚固性上的不足，用肉体和可怕的近战武器来弥补。游戏风格：自适应-战斗难度：中等巢虫领主酸性飞虫炸弹酸性飞虫炸弹茧休眠爆蚊卵",
+    "buttonHosts": [],
+    "unit": "PrimalBroodlord",
+    "unitName": "原始巢虫领主",
+    "race": "PZrg",
+    "slots": {},
+    "spawnEffects": [],
+    "cardEntryCount": 95
+  },
+  {
+    "id": "F09",
+    "button": "BuildEbonyTerror",
+    "name": "Build Ebony Terror",
+    "tip": "黯黑恐惧，这个名字对它而言再贴切不过了。当混合体被培育得远超预期的体型，并经过机械改造强化后，就会产生这种怪物。莫比乌斯的科学家们创造出了这个杰作，甚至让埃蒙都自愧不如。游戏风格：进攻-战斗难度：困难完美谢幕重型灵能冲击埃蒙之视虚空裂隙",
+    "buttonHosts": [],
+    "unit": "EbonyTerror",
+    "unitName": "Ebony Terror",
+    "race": "HybR",
+    "slots": {},
+    "spawnEffects": [],
+    "cardEntryCount": 95
+  },
+  {
+    "id": "F10",
+    "button": "BuildMalignancy",
+    "name": "Build Malignancy",
+    "tip": "恶性体，这个词恰如其分地描述了这艘宇宙中的灾星。一旦接近敌群，它便能用酸液和爆炸将他们融化殆尽，造成大规模破坏。游戏风格：自适应-战斗难度：中等巢虫领主酸性飞虫炸弹酸性飞虫炸弹茧休眠爆蚊卵",
+    "buttonHosts": [],
+    "unit": "Malignancy",
+    "unitName": "Malignancy",
+    "race": "Terr",
+    "slots": {},
+    "spawnEffects": [],
+    "cardEntryCount": 98
+  },
+  {
+    "id": "F11",
+    "button": "BuildPhantasm",
+    "name": "Build Phantasm",
+    "tip": "超级航母是星灵舰队的中流砥柱。尽管航速缓慢，但它携带着大量战机，可以从远处攻击对手。假如形势需要，您也可以禁用战机系统，转而使用舰首的裂痕光束炮。游戏风格：自适应-战斗难度：中等碎星光束炮支援修理无人机观察者",
+    "buttonHosts": [],
+    "unit": "Phantasm",
+    "unitName": "Phantasm",
+    "race": "HybP",
+    "slots": {},
+    "spawnEffects": [],
+    "cardEntryCount": 100
+  },
+  {
+    "id": "F12",
+    "button": "BuildBattleship",
+    "name": "建造重型战列巡洋舰",
+    "tip": "在人类与异虫及星灵首次接触之前，这种型号的战舰就已经投入使用了。它们从旧联邦的时代一直沿用至今。在那个时代，它们曾是人类最先进的武器，专门负责对付其它的大型舰船。也正因为如此，它在面对大量的战机时显得无能为力。然而，即使以今天的标准来看，这艘携带着导弹和等离子武器的战舰仍然可堪一用。游戏风格：自适应-战斗难度：简单飓风导弹舱空投仓深空雷达紧急折跃协议",
+    "buttonHosts": [],
+    "unit": "Battleship",
+    "unitName": "重型战列舰",
+    "race": "Terr",
+    "slots": {
+      "TrainFlagshipDock,Train24": {
+        "command": [
+          "Battleship",
+          "BuildBattleship",
+          "FlagshipBuildLimit"
+        ],
+        "cards": []
+      }
+    },
+    "spawnEffects": [
+      "SpawnPlayerHBS"
+    ],
+    "cardEntryCount": 110
+  },
+  {
+    "id": "F13",
+    "button": "SPCHeavyBattlecruiser",
+    "name": "幻影战列舰",
+    "tip": "幻影战列舰是黑色行动部队的新成员，作为对隐形立场研究的最新成果，幻影战列舰能够充能三种等离子束基准武器，并自由选择是否覆盖隐形立场，在远处发起偷袭；抑或是利用充能等离子和隐形折跃狩猎轻型舰船。注意，虽然幻影战列舰可以使用极为先进的维修设备，但其本身仍然相当脆弱。游戏风格：自适应-战斗难度：中等BFG-500隐形大和炮电冲等离子炮大和炮充能电池",
+    "buttonHosts": [],
+    "unit": "SPCHeavyBattlecruiser",
+    "unitName": "幻影战列舰",
+    "race": "Terr",
+    "slots": {
+      "TrainQuantumGateSec,Train7": {
+        "command": [
+          "SPCHeavyBattlecruiser",
+          "SPCHeavyBattlecruiser",
+          "COMMINGSOON"
+        ],
+        "cards": []
+      }
+    },
+    "spawnEffects": [
+      "SpawnPlayerSHBC"
+    ],
+    "cardEntryCount": 114
+  }
+]
