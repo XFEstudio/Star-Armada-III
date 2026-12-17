@@ -27,7 +27,7 @@ try:
   now=obs.player_common
   owned=Counter(ids[u.unit_type] for u in obs.raw_data.units if u.owner==1)
   print(n,now.minerals,now.vespene,now.food_cap,dict(owned),[up[x]for x in obs.raw_data.player.upgrade_ids if any(k in up[x].lower() for k in ['bounty','blackops','bob','anticheese','ravenshield','flagshipselected'])])
-  if n==64:talk(sess,'-vote '+os.getenv('FLEET_RACE','Terran'))
+  if n==64 and os.getenv("FLEET_RACE","Terran"):talk(sess,'-vote '+os.getenv('FLEET_RACE','Terran'))
   for pair in os.getenv("FLEET_ACTIONS","").split("|"):
    if pair and int(pair.split(":",1)[0])==n:talk(sess,pair.split(":",1)[1])
  sess.request(leave_game=sc.RequestLeaveGame())

@@ -7,10 +7,10 @@ def lookup(name,values):
 def build(ar):
  ch={**bugs.apply(ar),**textfix.apply(ar)}
  icons=hulls.apply(ch,ar)
- if (folder/'descriptions.py').is_file():
-  from fleet import descriptions
-  descriptions.apply(ch,ar)
- sc=registry.apply(ar.read_file(code))
+ from fleet import tower,leaver,emp,descriptions
+ descriptions.apply(ch,ar)
+ emp.apply(ch,ar)
+ sc=leaver.apply(tower.apply(registry.apply(ar.read_file(code))))
  head='''
 bool SA3_TestFleetOn=false;
 unit SA3_TrialBase(int p){
@@ -26,7 +26,7 @@ unit SA3_TrialBase(int p){
  ui=lookup('Number',['F%02d'%i for i in range(1,16)])+lookup('Name',hulls.names)+lookup('Role',hulls.roles)+lookup('Tip',hulls.tips)
  ui+='string SA3_Label(int i){return SA3_Number(i)+" "+SA3_Name(i);}\n'
  ui+=(folder/'ui.galaxy').read_text('utf8')+'\n'
- if (folder/'extras.galaxy').is_file(): ui+=(folder/'extras.galaxy').read_text('utf8')+'\n'
+ ui+=(folder/'extras.galaxy').read_text('utf8')+'\n'
  marker=b'void SA3_Initialize(){'
  sc=once(sc,marker,ui.encode()+marker)
  hook=b'll11l1III(); IllIlll1();'

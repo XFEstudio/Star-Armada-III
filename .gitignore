@@ -49,3 +49,4 @@
 /work/fleet/*private*.json
 /work/fleet/*temp*.json
 /work/fleet/*obs*.json
+*.bundle
