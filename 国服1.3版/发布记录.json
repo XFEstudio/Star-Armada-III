@@ -1,0 +1,44 @@
+{
+  "region": "CN",
+  "document": {
+    "name": "星系舰队III纯净版.SC2Map",
+    "cn_map_id": 15903,
+    "version": "1.3",
+    "dependencies": [
+      {
+        "0": 1096,
+        "1": 0
+      },
+      {
+        "0": 3,
+        "1": 0
+      }
+    ],
+    "locked_sha256": "c8eb8d553d317ba0db7d65e60dd8632390408ccee326f4da7c48eb05a96e7fae",
+    "header_sha256": "5e8fdfc598f74ffa6182f9b7ec24060ed8b0b23b1d18c4226bc79618ebdd90f5"
+  },
+  "published": true,
+  "visibility": "public",
+  "locked": true,
+  "verified_at": "2026-12-18T05:54:05+08:00",
+  "source_tag": "battle-perf-v2",
+  "source_sha256": "41035cbeaf6636c403a8b1cb58332d8d9df6da1976c90a6ad78e3b671c85b461",
+  "locked_bytes": 271197947,
+  "unchanged_entries": 2472,
+  "localization": {
+    "Strings_zhCN.xml": {
+      "bytes": 13784,
+      "sha256": "2afe40eee0bed7ec838dc5fcc3522d593f14f4c5876ecf40728b7c5f99b30318"
+    },
+    "GameStrings.txt": {
+      "bytes": 1980877,
+      "sha256": "8ee9cbae7d3be7a230a86ecf3a194788afc8a04103d8b4225daff694d9e0829e"
+    }
+  },
+  "evidence": {
+    "传输结果.png": "90ba855226686fc7e705234c9cd091f5a2efccb7004225c7ad16a6a35e928ac5",
+    "响应慢.png": "81047f74a238d43decd0c8f8508d9287712b46d7a0424f8a5e770ee33d4c88bd",
+    "国服版本.png": "7f6260f74da76e76cb09aa821b80ef953d9ccbc82570783d39733e9b3b3d41bf",
+    "多行显示模拟.png": "db2dacb54153db4ae7431ed688e62ca56b09c4eff36a5e6c214354eadc30d4ad"
+  }
+}
