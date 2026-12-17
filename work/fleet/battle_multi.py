@@ -102,10 +102,10 @@ def play(pool, sessions, label, step=4):
         start=perf_counter()
         readings=both(advance)
         elapsed=round((perf_counter()-start)*1000,4)
-        if label.startswith("Signal") and end in (584,600,668,704,764,780,828):
+        if label.startswith("Signal") and end in (584,600,656,668,672,704,764,780,828):
             sleep(.6)
             sessions[0].capture_window(sessions[0].folder/(label+"-"+str(end)))
-            if end in (600,668):
+            if end in (600,656,668,672,704,780):
                 sessions[1].capture_window(sessions[1].folder/(label+"-"+str(end)))
         if end==64:
             for cmd in ("-vote Terran","-tf yes"):

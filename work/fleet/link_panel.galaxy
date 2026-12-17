@@ -1,6 +1,5 @@
 // Local-only display of the latest UI echo received from each participant.
 // No player connection, gameplay, unit, account or clock changes.
-int SA3_LinkButton;
 int SA3_LinkDialog;
 int SA3_LinkBox;
 int SA3_LinkTick;
@@ -8,12 +7,10 @@ int[13] SA3_LinkEcho;
 int[13] SA3_LinkState;
 int[13] SA3_LinkPilot;
 int[13] SA3_LinkBadge;
-int[13] SA3_LinkStrip;
 int[13] SA3_LinkRow;
 int[13] SA3_LinkRowStatus;
 int SA3_LinkSlots;
 playergroup SA3_LinkView;
-playergroup SA3_LinkFull;
 trigger SA3_LinkTimer;
 trigger SA3_LinkEvent;
 
@@ -49,79 +46,27 @@ int SA3_LinkRead(int p){
 }
 
 text SA3_LinkTag(int state){
-    if(state==1){return StringToText("<c val=\"B0C8D8\">检测中</c>");}
-    if(state==2){return StringToText("<c val=\"66F4BC\">正常</c>");}
     if(state==3){return StringToText("<c val=\"FFC669\">响应慢</c>");}
     if(state==4){return StringToText("<c val=\"FF806B\">未响应</c>");}
     return StringToText("<c val=\"C0CAD6\">无回报</c>");
 }
 
-void SA3_LinkShow(int viewer){
-    int i;
-    int p;
-    bool full=PlayerGroupHasPlayer(SA3_LinkFull,viewer);
-    bool visible;
-    playergroup one=PlayerGroupSingle(viewer);
-    for(i=1;i<=SA3_LinkSlots;i+=1){
-        p=SA3_LinkRow[i];
-        visible=p>0 && (full || SA3_LinkState[p]==3 || SA3_LinkState[p]==4);
-        DialogControlSetVisible(SA3_LinkStrip[i],one,visible);
-        DialogControlSetVisible(SA3_LinkPilot[i],one,visible);
-        DialogControlSetVisible(SA3_LinkBadge[i],one,visible);
-    }
-}
-
-void SA3_LinkFlip(int p){
-    if(PlayerGroupHasPlayer(SA3_LinkFull,p)){PlayerGroupRemove(SA3_LinkFull,p);}
-    else{PlayerGroupAdd(SA3_LinkFull,p);}
-    SA3_LinkShow(p);
-}
-
-bool SA3_LinkToggle(bool tc,bool run){
-    int p=EventPlayer();
-    if(!run || EventDialogControl()!=SA3_LinkButton || !SA3_LinkHuman(p)){return true;}
-    SA3_LinkFlip(p);
-    return true;
-}
-
-void SA3_LinkUpdateRow(int row,int state){
-    bool alert=state==3 || state==4;
-    if(SA3_LinkRowStatus[row]==state){return;}
-    SA3_LinkRowStatus[row]=state;
-    DialogControlSetVisible(SA3_LinkStrip[row],SA3_LinkView,alert);
-    DialogControlSetVisible(SA3_LinkPilot[row],SA3_LinkView,alert);
-    DialogControlSetVisible(SA3_LinkBadge[row],SA3_LinkView,alert);
-    if(state==0){return;}
-    if(!alert && PlayerGroupCount(SA3_LinkFull)>0){
-        DialogControlSetVisible(SA3_LinkStrip[row],SA3_LinkFull,true);
-        DialogControlSetVisible(SA3_LinkPilot[row],SA3_LinkFull,true);
-        DialogControlSetVisible(SA3_LinkBadge[row],SA3_LinkFull,true);
-    }
-    DialogControlSetPropertyAsText(SA3_LinkBadge[row],c_triggerControlPropertyText,SA3_LinkView,SA3_LinkTag(state));
-}
-
 void SA3_LinkRefresh(){
     int p;
+    int i;
     int priority;
     int state;
     int row=0;
-    int late=0;
-    int missing=0;
     int live=0;
-    int measuring=0;
+    int[3] priorities;
     bool changed=false;
-    text title;
     for(p=1;p<=12;p+=1){
         state=SA3_LinkRead(p);
         if(state!=SA3_LinkState[p]){
             SA3_LinkState[p]=state;
             changed=true;
         }
-        if(state==0){continue;}
-        live+=1;
-        if(state==1){measuring+=1;}
-        if(state==3 || state==4){late+=1;}
-        if(state==5){missing+=1;}
+        if(state!=0){live+=1;}
     }
     if(!changed){return;}
     if(live<2){
@@ -130,32 +75,38 @@ void SA3_LinkRefresh(){
         TriggerEnable(SA3_LinkEvent,false);
         return;
     }
-    if(late>0){title=StringToText("<c val=\"FFAD75\">"+IntToString(late)+" 人延迟</c>");}
-    else if(missing>0){title=StringToText("<c val=\"C0CAD6\">无回报 "+IntToString(missing)+"</c>");}
-    else if(measuring>0){title=StringToText("同步检测");}
-    else{title=StringToText("<c val=\"66F4BC\">同步正常</c>");}
-    DialogControlSetPropertyAsText(SA3_LinkButton,c_triggerControlPropertyText,SA3_LinkView,
-        StringToText("<s val=\"HighScoreLine\">")+title+StringToText("</s>"));
-    // Alert rows come first. Player numbers break ties and are stable across viewers.
-    for(priority=4;priority>=0;priority-=1){
+    // Show only exceptions, with stale replies first and unconfirmed players last.
+    priorities[0]=4;
+    priorities[1]=3;
+    priorities[2]=5;
+    for(i=0;i<3;i+=1){
+        priority=priorities[i];
         for(p=1;p<=12;p+=1){
-            state=SA3_LinkState[p];
-            if(state==0){continue;}
-            if(state==5){if(priority!=0){continue;}}
-            else if(state!=priority){continue;}
+            if(SA3_LinkState[p]!=priority){continue;}
             row+=1;
             if(SA3_LinkRow[row]!=p){
                 SA3_LinkRow[row]=p;
                 DialogControlSetPropertyAsText(SA3_LinkPilot[row],c_triggerControlPropertyText,SA3_LinkView,
-                    StringToText("<c val=\"97C9ED\">"+IntToString(p)+"</c>  ")+PlayerName(p));
+                    StringToText("<c val=\"97C9ED\">"+IntToString(p)+"</c>  <c val=\"F1F8FF\">")+PlayerName(p)+StringToText("</c>"));
             }
-            SA3_LinkUpdateRow(row,state);
+            if(SA3_LinkRowStatus[row]!=priority){
+                DialogControlSetPropertyAsText(SA3_LinkBadge[row],c_triggerControlPropertyText,SA3_LinkView,SA3_LinkTag(priority));
+                if(SA3_LinkRowStatus[row]==0){
+                    DialogControlSetVisible(SA3_LinkPilot[row],SA3_LinkView,true);
+                    DialogControlSetVisible(SA3_LinkBadge[row],SA3_LinkView,true);
+                }
+                SA3_LinkRowStatus[row]=priority;
+            }
         }
     }
-    for(p=row+1;p<=SA3_LinkSlots;p+=1){
-        SA3_LinkRow[p]=0;
-        SA3_LinkUpdateRow(p,0);
+    for(i=row+1;i<=SA3_LinkSlots;i+=1){
+        if(SA3_LinkRow[i]==0){break;}
+        SA3_LinkRow[i]=0;
+        SA3_LinkRowStatus[i]=0;
+        DialogControlSetVisible(SA3_LinkPilot[i],SA3_LinkView,false);
+        DialogControlSetVisible(SA3_LinkBadge[i],SA3_LinkView,false);
     }
+    DialogSetVisible(SA3_LinkDialog,SA3_LinkView,row>0);
 }
 
 bool SA3_LinkBeat(bool tc,bool run){
@@ -181,7 +132,6 @@ bool SA3_LinkInit(bool tc,bool run){
     int d;
     if(!run || SA3_LinkDialog!=0){return true;}
     SA3_LinkView=PlayerGroupEmpty();
-    SA3_LinkFull=PlayerGroupEmpty();
     for(p=1;p<=12;p+=1){
         if(SA3_LinkHuman(p)){PlayerGroupAdd(SA3_LinkView,p);count+=1;}
     }
@@ -191,29 +141,14 @@ bool SA3_LinkInit(bool tc,bool run){
     SA3_LinkEvent=TriggerCreate("SA3_LinkReply");
     TriggerAddEventDialogControl(SA3_LinkEvent,c_playerAny,SA3_LinkBox,c_triggerControlEventTypeTextChanged);
     SA3_LinkSlots=count;
-    SA3_LinkDialog=DialogCreate(224,40+count*23,c_anchorTopRight,8,150,true);
+    SA3_LinkDialog=DialogCreate(284,count*23,c_anchorTopRight,12,147,true);
     DialogSetImageVisible(SA3_LinkDialog,false);
-    SA3_LinkButton=DialogControlCreate(SA3_LinkDialog,c_triggerControlTypeButton);
-    DialogControlSetSize(SA3_LinkButton,SA3_LinkView,122,36);
-    DialogControlSetPosition(SA3_LinkButton,SA3_LinkView,c_anchorTopRight,0,0);
-    DialogControlSetPropertyAsText(SA3_LinkButton,c_triggerControlPropertyTooltip,SA3_LinkView,
-        StringToText("点击展开或收起玩家列表。<n/>仅显示客户端同步回报，不能判断网络或设备故障。<n/>无回报表示尚未收到该玩家的数据。"));
     for(p=1;p<=count;p+=1){
-        SA3_LinkStrip[p]=DialogControlCreate(SA3_LinkDialog,c_triggerControlTypeImage);
-        DialogControlSetSize(SA3_LinkStrip[p],SA3_LinkView,222,22);
-        DialogControlSetPosition(SA3_LinkStrip[p],SA3_LinkView,c_anchorTopRight,0,38+(p-1)*23);
-        DialogControlSetPropertyAsString(SA3_LinkStrip[p],c_triggerControlPropertyImage,SA3_LinkView,"Assets/Textures/white32.dds");
-        DialogControlSetPropertyAsInt(SA3_LinkStrip[p],c_triggerControlPropertyImageType,SA3_LinkView,c_triggerImageTypeNormal);
-        DialogControlSetPropertyAsColor(SA3_LinkStrip[p],c_triggerControlPropertyColor,SA3_LinkView,ColorWithAlpha(2,6,11,75));
-        DialogControlSetVisible(SA3_LinkStrip[p],SA3_LinkView,false);
-        SA3_LinkPilot[p]=SA3_LinkLabel(147,68,38+(p-1)*23);
-        DialogControlSetPropertyAsString(SA3_LinkPilot[p],c_triggerControlPropertyStyle,SA3_LinkView,"TalentTitle");
-        SA3_LinkBadge[p]=SA3_LinkLabel(62,4,38+(p-1)*23);
+        SA3_LinkPilot[p]=SA3_LinkLabel(218,66,(p-1)*23);
+        SA3_LinkBadge[p]=SA3_LinkLabel(60,0,(p-1)*23);
     }
-    TriggerAddEventDialogControl(TriggerCreate("SA3_LinkToggle"),c_playerAny,SA3_LinkButton,c_triggerControlEventTypeClick);
     SA3_LinkTimer=TriggerCreate("SA3_LinkBeat");
     TriggerAddEventTimePeriodic(SA3_LinkTimer,0.5,c_timeGame);
     SA3_LinkRefresh();
-    DialogSetVisible(SA3_LinkDialog,SA3_LinkView,true);
     return true;
 }

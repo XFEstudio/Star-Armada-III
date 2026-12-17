@@ -112,21 +112,28 @@ def verify(candidate):
                 防御塔一致项=len(towers), 交付包测试终点=1350)
 
 
-def multi(candidate):
+def multi(candidate, benchmark):
     from fleet.link_test import verify as check_signal
+    from fleet.link_layout_test import verify as check_layout
     from fleet.lc4_check import evidence
     suffix = candidate.removeprefix("Battle")
     signals = check_signal("Signal" + suffix)
+    layout = check_layout("List" + suffix)
+    test = sample("PanelPair"+suffix)[0]
+    assert test["label"]=="Signal"+suffix and sorted(test["players"])==[1,2]
+    assert test["rows"][-1]["loop"]==912 and all(len(row["clients"])==2 for row in test["rows"])
     clock = bank("PairEcho","Clock")
     assert clock["active"]==2 and clock["pow23"]==clock["pow20"]==524287
     assert clock["pausedUnits"]>0 and clock["pauseElapsedX100"]==0 and clock["normalElapsedX100"]>0
     assert clock["scaleAfterX10000"]==10000 and clock["seen1"]>0 and clock["seen2"]>0
     proof=evidence()
     proof["actual_branch_and_event_rate"]="第三分支，依据同一版本独立测试中 Pow2I 的两个返回值推断。未执行原版管理脚本。"
-    records=sample("PanelPair"+suffix)
-    assert len(records)==5 and records[0]["label"]=="Signal"+suffix
+    # Keep the measured build explicit when only the presentation changes.
+    measured=benchmark.removeprefix("Battle")
+    records=sample("PanelPair"+measured)
+    assert len(records)==5 and records[0]["label"]=="Signal"+measured
     pairs=records[1:]
-    assert [x["label"] for x in pairs]==["Pair120","Pair"+suffix,"Pair"+suffix,"Pair120"]
+    assert [x["label"] for x in pairs]==["Pair120","Pair"+measured,"Pair"+measured,"Pair120"]
     report=[]
     raw=[]
     for game in pairs:
@@ -149,13 +156,15 @@ def multi(candidate):
         raw.append(dict(地图=game["label"], 列=["模拟循环","双端批次耗时毫秒","客户端1单位数","客户端2单位数"],
                         采样=[[r["loop"],r["wall_ms"],r["clients"][0][1],r["clients"][1][1]] for r in rows]))
     output=dict(客户端="5.0.15.98370",环境="同一台主机，两独立客户端，本地回环，非实时，同步推进，无额外图像回传",
-                原图静态检查=proof, 独立时钟测试=clock, 面板测试=signals, 双端交战=report, 双端原始记录=raw)
+                原图静态检查=proof, 独立时钟测试=clock, 提示版本=candidate, 面板测试=signals,
+                单客户端十二人排版模拟=layout, 双端交战版本=benchmark, 双端交战=report, 双端原始记录=raw)
     (OUT/"多人同步测试.json").write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n","utf8")
 
 
 if __name__ == "__main__":
     candidate = sys.argv[1]
-    assert candidate.startswith("Battle")
+    benchmark = sys.argv[2] if len(sys.argv)>2 else candidate
+    assert candidate.startswith("Battle") and benchmark.startswith("Battle")
     normal = sample("FinalG") + sample("RepeatG1") + sample("RepeatG2") + sample("ReverseG")
     bursts = sample("BurstsG")
     second = sample("FinalH")
@@ -166,7 +175,7 @@ if __name__ == "__main__":
                    计时单位="毫秒，每批包含四个模拟循环、一次图像和状态回传，无实时锁步",
                    计时分段="按每批结束循环划分，空闲 580 至 828，交火 832 至 1084，密集弹着 1088 至 1340，后段 1344 至 1456",
                    交付版本=candidate, 专项=verify(candidate),
-                   提示="此文件为添加面板前的单客户端试验，最终版两人同局数据见多人同步测试.json。",
+                   提示=f"此文件记录添加提示前的单客户端试验。{candidate} 的同步提示测试及 {benchmark} 的双端交战计时见多人同步测试.json。",
                    G常规=summarize(normal, ("Ref120", "FastG")),
                    G额外爆炸=summarize(bursts, ("Flare120", "FlareG")),
                    H常规=summarize(second, ("Ref120", "FastH")),
@@ -178,4 +187,4 @@ if __name__ == "__main__":
         for r in series[1:]:
             del r["states"]
     (OUT / "原始采样.json").write_text(json.dumps(normal+bursts+second+effects, indent=2)+"\n","utf8")
-    multi(candidate)
+    multi(candidate, benchmark)
