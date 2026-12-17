@@ -107,6 +107,7 @@ bool SA3_TrialCanSelect(int p,int index){
     if(SA3_TrialChoice[p]!=0){
         if(SA3_TrialChoice[p]!=index){return false;}
         if(SA3_TrialHull[p]!=null && UnitIsAlive(SA3_TrialHull[p])){return false;}
+        if(index==9 && TechTreeUnitCount(p,"VoidRiftTransitHWRH",c_techCountQueuedOrBetter)>0){return false;}
     }
     else{
         if(HashIterationCount[p]!="" || TechTreeUpgradeCount(p,"FlagshipSelected",c_techCountQueuedOrBetter)>0){return false;}
@@ -135,6 +136,7 @@ void SA3_TrialCommit(int p,int index){
         SA3_TrialGrant(p,"TerranALLAbilityShieldGenerator");
     }
     if(index==5){SA3_TrialGrant(p,"ProtossSTHCAbilityCloakModule");}
+    if(index==9){SA3_TrialGrant(p,"SA3EbonyRift");}
     SA3_TrialGrant(p,"FlagshipSelected");
     for(n=1;n<=15;n+=1){
         if(n!=index){TechTreeAbilityAllow(p,AbilityCommand("SA3TestYard",n-1),false);}
@@ -145,8 +147,10 @@ bool SA3_RegisterTrial(unit ship,int team,int slot){
     int p;
     int index;
     int n;
-    if(EventUnitCreatedAbil()!="SA3TestYard"){return false;}
     p=UnitGetOwner(ship);
+    if(EventUnitCreatedAbil()!="SA3TestYard"){
+        if(p<1 || p>12 || SA3_TrialChoice[p]!=9 || UnitGetType(ship)!="EbonyTerror"){return false;}
+    }
     index=SA3_TrialIndex(UnitGetType(ship));
     if(!SA3_TrialAllowed(p) || index==0){UnitRemove(ship);return true;}
     if(SA3_TrialChoice[p]==0){

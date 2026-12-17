@@ -1,4 +1,5 @@
 from fleet.integrate import *
+from fleet.economy import TIME_SOURCES
 def create(label,index):
  ar=src();ch=build(ar)
  s=br'''
@@ -15,7 +16,6 @@ bool SA3_BallotTest(bool c,bool a){
     sa3Proof=InputManager[1].l1lIlIlI;
     sa3Log("at",1);
     if(SA3_TestFleetOn){sa3Log("vote",1);}
-    if(sa3FleetShown[1]){sa3Log("menu",1);}
     if(baseDock!=null){sa3Log("base",1);}
     if(UnitAbilityExists(baseDock,"SA3TestYard")){sa3Log("has",1);}
     if(TechTreeAbilityIsAllowed(1,AbilityCommand("SA3TestYard",i-1))){sa3Log("allowed",1);}
@@ -28,7 +28,7 @@ bool SA3_BallotTest(bool c,bool a){
     Wait(0.5,c_timeGame);
     sa3Log("after",PlayerGetPropertyInt(1,c_playerPropCustom));
     if(UnitQueueItemGet(baseDock,1,1)!=""){sa3Log("queued",1);}
-    Wait(12.0,c_timeGame);
+    Wait(@TIME@,c_timeGame);
     sa3Log("choice",SA3_TrialChoice[1]);
     u=SA3_TrialHull[1];
     if(u!=null && UnitIsAlive(u)){sa3Log("alive",1);}
@@ -38,6 +38,6 @@ bool SA3_BallotTest(bool c,bool a){
     sa3Log("done",1);
     return true;
 }
-'''.replace(b'@',str(index).encode())
+'''.replace(b'@TIME@',str(TIME_SOURCES[index-1][2]+2).encode()+b'.0').replace(b'@',str(index).encode())
  laboratory(label,probe(ch.pop(code),s,38),ar,ch)
 if __name__=='__main__':create(sys.argv[1],int(sys.argv[2]))

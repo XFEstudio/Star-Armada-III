@@ -58,7 +58,7 @@ bool SA3_BallotTest(bool testConds,bool runActions){
     sa3LeaveProof=InputManager[1].l1lIlIlI;
     SA3_LeaveCheck("enabled",SA3_TestFleetOn);
     SA3_LeaveCheck("spawn",SA3_TrialOrder(1,6));
-    Wait(12.0,c_timeGame);
+    Wait(62.0,c_timeGame);
     hull=SA3_TrialHull[1];
     dock=SA3_TrialBase(1);
     if(hull==null || !UnitIsAlive(hull) || dock==null){SA3_LeaveLog("missing",1);return true;}
@@ -116,7 +116,7 @@ bool SA3_BallotTest(bool testConds,bool runActions){
         SA3_LeaveCheck("duplicateDenied",!SA3_LeaveRebuild(2,1));
         Wait(0.5,c_timeGame);
         SA3_LeaveLog("livesUsed",lives-PlayerGetPropertyInt(1,c_playerPropCustom));
-        Wait(11.5,c_timeGame);
+        Wait(61.5,c_timeGame);
         replacement=SA3_TrialHull[1];
         SA3_LeaveCheck("rebuilt",replacement!=null && replacement!=hull && UnitIsAlive(replacement) && UnitGetOwner(replacement)==1 && UnitGetType(replacement)=="MayhemCarrier");
         if(replacement!=null && UnitIsAlive(replacement)){
@@ -143,8 +143,8 @@ def ordinary():
     script = change(_TEST, 'SA3_LeaveCheck("enabled",SA3_TestFleetOn);',
                     'SA3_LeaveCheck("standard",SA3_TrialChoice[1]==0);')
     script = change(script, 'SA3_TrialOrder(1,6)', train)
-    script = change(script, 'Wait(12.0,c_timeGame);', 'Wait(22.0,c_timeGame);')
-    script = change(script, 'Wait(11.5,c_timeGame);', 'Wait(21.5,c_timeGame);')
+    script = change(script, 'Wait(62.0,c_timeGame);', 'Wait(22.0,c_timeGame);')
+    script = change(script, 'Wait(61.5,c_timeGame);', 'Wait(21.5,c_timeGame);')
     script = change(script, 'if(SA3_LeaveRebuild(2,1)){ordered=true;',
                     f'if(SA3_LeaveEligible(1,2) && UnitOrderIsValid(dock,{order}) && {train}){{ordered=true;')
     script = change(script, '"duplicateDenied",!SA3_LeaveRebuild(2,1)',

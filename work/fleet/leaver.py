@@ -64,7 +64,7 @@ void SA3_LeaveRefresh(int owner){
         if(grant){
             PlayerSetAlliance(owner,c_allianceIdVision,q,true);
             info=IntToString(owner)+" 号队友已离线。可控制其舰船和基地，共用其资源。";
-            info=info+"普通舰在原基地重建，测试舰可输入 -rb "+IntToString(owner)+" 重建。";
+            info=info+"在离线队友的基地进入对应阵营菜单，可重建其原舰。";
             SA3_LeaveMessage(q,info);
         }
         SA3_LeaveLinked[owner][q]=grant;

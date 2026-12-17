@@ -65,20 +65,3 @@ bool SA3_TrialPulse(bool tc,bool run){
     }
     return true;
 }
-bool SA3_TrialTray(bool tc,bool run){
-    int p;
-    bool show;
-    if(!run || !SA3_TestFleetOn){return true;}
-    for(p=1;p<=12;p+=1){
-        if(!SA3_Pilot(p)){continue;}
-        if(SA3_TrialChoice[p]!=0){
-            show=SA3_TrialHull[p]==null || !UnitIsAlive(SA3_TrialHull[p]);
-        }else{
-            show=HashIterationCount[p]=="" && TechTreeUpgradeCount(p,"FlagshipSelected",c_techCountQueuedOrBetter)==0;
-        }
-        if(show){show=SA3_TrialBase(p)!=null && PlayerGetPropertyInt(p,c_playerPropCustom)>0;}
-        if(!show && sa3FleetShown[p]){SA3_ToggleMenu(p,false);}
-        DialogSetVisible(sa3FleetTray,PlayerGroupSingle(p),show);
-    }
-    return true;
-}

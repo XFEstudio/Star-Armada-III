@@ -1,0 +1,1555 @@
+{
+  "地图SHA256": "9ff449500dde42ec1873968f3e25a26eecc2590dad01ac77369cb914757bd708",
+  "说明": "本地客户端隔离副本。初建和重建按游戏秒计。F01 至 F15 计时含触发器采样延迟，AAD 读取两次生产队列总时长。赏金按矿、气排列。专项测试另含调整建造时间前的对照记录。",
+  "最终版本": "本地正式包加载成功。最后修订只改幻象航母生命和感染核导弹提示，已复测该航母。全赏金实测使用 BountyA，与交付文件的基础赏金及四项修正逐一比较一致。额外复跑时 DirectX 设备不可用，未进入对局。",
+  "分队组合执行次数": 24832,
+  "赏金样本数": 306,
+  "实际击杀到账": [
+    500,
+    500
+  ],
+  "舰船矩阵": [
+    {
+      "id": "F01",
+      "unit": "SA3ReplicatorOverlord",
+      "trainSeconds": 40,
+      "first": 40.0625,
+      "rebuild": 40.0,
+      "baseReference": "HiveCerebro",
+      "bounty": {
+        "base": [
+          400,
+          400
+        ],
+        "time": [
+          600,
+          600
+        ],
+        "streak": [
+          600,
+          600
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          4800,
+          4800
+        ],
+        "mix": [
+          4000,
+          4000
+        ],
+        "reset": [
+          400,
+          400
+        ],
+        "kill": [
+          800,
+          800
+        ]
+      }
+    },
+    {
+      "id": "F02",
+      "unit": "BlackOpSMinotaurBattlecruiser",
+      "trainSeconds": 20,
+      "first": 20.0625,
+      "rebuild": 20.0,
+      "baseReference": "MinotaurBattlecruiser",
+      "bounty": {
+        "base": [
+          250,
+          250
+        ],
+        "time": [
+          375,
+          375
+        ],
+        "streak": [
+          375,
+          375
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          3000,
+          3000
+        ],
+        "mix": [
+          2500,
+          2500
+        ],
+        "reset": [
+          250,
+          250
+        ],
+        "kill": [
+          500,
+          500
+        ]
+      }
+    },
+    {
+      "id": "F03",
+      "unit": "AdvancedScienceVessel",
+      "trainSeconds": 30,
+      "first": 30.0625,
+      "rebuild": 30.0,
+      "baseReference": "AdvancedScienceVessel",
+      "bounty": {
+        "base": [
+          300,
+          300
+        ],
+        "time": [
+          450,
+          450
+        ],
+        "streak": [
+          450,
+          450
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          3600,
+          3600
+        ],
+        "mix": [
+          3000,
+          3000
+        ],
+        "reset": [
+          300,
+          300
+        ],
+        "kill": [
+          600,
+          600
+        ]
+      }
+    },
+    {
+      "id": "F04",
+      "unit": "AdvProspectorVessel",
+      "trainSeconds": 45,
+      "first": 45.0625,
+      "rebuild": 45.0,
+      "baseReference": "AdvProspectorVessel",
+      "bounty": {
+        "base": [
+          250,
+          250
+        ],
+        "time": [
+          375,
+          375
+        ],
+        "streak": [
+          375,
+          375
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          3000,
+          3000
+        ],
+        "mix": [
+          2500,
+          2500
+        ],
+        "reset": [
+          250,
+          250
+        ],
+        "kill": [
+          500,
+          500
+        ]
+      }
+    },
+    {
+      "id": "F05",
+      "unit": "ShadowMotherShips",
+      "trainSeconds": 60,
+      "first": 60.0625,
+      "rebuild": 60.0,
+      "baseReference": "ShadowMotherShips",
+      "bounty": {
+        "base": [
+          400,
+          400
+        ],
+        "time": [
+          600,
+          600
+        ],
+        "streak": [
+          600,
+          600
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          4800,
+          4800
+        ],
+        "mix": [
+          4000,
+          4000
+        ],
+        "reset": [
+          400,
+          400
+        ],
+        "kill": [
+          800,
+          800
+        ]
+      }
+    },
+    {
+      "id": "F06",
+      "unit": "MayhemCarrier",
+      "trainSeconds": 60,
+      "first": 60.0625,
+      "rebuild": 60.0,
+      "baseReference": "MayhemCarrier",
+      "bounty": {
+        "base": [
+          400,
+          400
+        ],
+        "time": [
+          600,
+          600
+        ],
+        "streak": [
+          600,
+          600
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          4800,
+          4800
+        ],
+        "mix": [
+          4000,
+          4000
+        ],
+        "reset": [
+          400,
+          400
+        ],
+        "kill": [
+          800,
+          800
+        ]
+      }
+    },
+    {
+      "id": "F07",
+      "unit": "InfectionMimesis",
+      "trainSeconds": 40,
+      "first": 40.0625,
+      "rebuild": 40.0,
+      "baseReference": "Abomination",
+      "bounty": {
+        "base": [
+          400,
+          400
+        ],
+        "time": [
+          600,
+          600
+        ],
+        "streak": [
+          600,
+          600
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          4800,
+          4800
+        ],
+        "mix": [
+          4000,
+          4000
+        ],
+        "reset": [
+          400,
+          400
+        ],
+        "kill": [
+          800,
+          800
+        ]
+      }
+    },
+    {
+      "id": "F08",
+      "unit": "PrimalBroodlord",
+      "trainSeconds": 25,
+      "first": 25.0625,
+      "rebuild": 25.0,
+      "baseReference": "BroodlordArmada",
+      "bounty": {
+        "base": [
+          250,
+          250
+        ],
+        "time": [
+          375,
+          375
+        ],
+        "streak": [
+          375,
+          375
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          3000,
+          3000
+        ],
+        "mix": [
+          2500,
+          2500
+        ],
+        "reset": [
+          250,
+          250
+        ],
+        "kill": [
+          500,
+          500
+        ]
+      }
+    },
+    {
+      "id": "F09",
+      "unit": "EbonyTerror",
+      "trainSeconds": 20,
+      "first": 20.0625,
+      "rebuild": 20.0,
+      "baseReference": "WraithArmada",
+      "bounty": {
+        "base": [
+          300,
+          300
+        ],
+        "time": [
+          450,
+          450
+        ],
+        "streak": [
+          450,
+          450
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          3600,
+          3600
+        ],
+        "mix": [
+          3000,
+          3000
+        ],
+        "reset": [
+          300,
+          300
+        ],
+        "kill": [
+          600,
+          600
+        ]
+      }
+    },
+    {
+      "id": "F10",
+      "unit": "Malignancy",
+      "trainSeconds": 25,
+      "first": 25.0625,
+      "rebuild": 25.0,
+      "baseReference": "LiberatorAssault",
+      "bounty": {
+        "base": [
+          250,
+          250
+        ],
+        "time": [
+          375,
+          375
+        ],
+        "streak": [
+          375,
+          375
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          3000,
+          3000
+        ],
+        "mix": [
+          2500,
+          2500
+        ],
+        "reset": [
+          250,
+          250
+        ],
+        "kill": [
+          500,
+          500
+        ]
+      }
+    },
+    {
+      "id": "F11",
+      "unit": "Phantasm",
+      "trainSeconds": 35,
+      "first": 35.0625,
+      "rebuild": 35.0,
+      "baseReference": "EclipseCarrier",
+      "bounty": {
+        "base": [
+          300,
+          300
+        ],
+        "time": [
+          450,
+          450
+        ],
+        "streak": [
+          450,
+          450
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          3600,
+          3600
+        ],
+        "mix": [
+          3000,
+          3000
+        ],
+        "reset": [
+          300,
+          300
+        ],
+        "kill": [
+          600,
+          600
+        ]
+      }
+    },
+    {
+      "id": "F12",
+      "unit": "Battleship",
+      "trainSeconds": 45,
+      "first": 45.0625,
+      "rebuild": 45.0,
+      "baseReference": "Battleship",
+      "bounty": {
+        "base": [
+          350,
+          350
+        ],
+        "time": [
+          525,
+          525
+        ],
+        "streak": [
+          525,
+          525
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          4200,
+          4200
+        ],
+        "mix": [
+          3500,
+          3500
+        ],
+        "reset": [
+          350,
+          350
+        ],
+        "kill": [
+          700,
+          700
+        ]
+      }
+    },
+    {
+      "id": "F13",
+      "unit": "SPCHeavyBattlecruiser",
+      "trainSeconds": 30,
+      "first": 30.0625,
+      "rebuild": 30.0,
+      "baseReference": "SPCHeavyBattlecruiser",
+      "bounty": {
+        "base": [
+          300,
+          300
+        ],
+        "time": [
+          450,
+          450
+        ],
+        "streak": [
+          450,
+          450
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          3600,
+          3600
+        ],
+        "mix": [
+          3000,
+          3000
+        ],
+        "reset": [
+          300,
+          300
+        ],
+        "kill": [
+          600,
+          600
+        ]
+      }
+    },
+    {
+      "id": "F14",
+      "unit": "InfestedMobileShipyard",
+      "trainSeconds": 70,
+      "first": 70.0625,
+      "rebuild": 70.0,
+      "baseReference": "InfestedMobileShipyard",
+      "bounty": {
+        "base": [
+          400,
+          400
+        ],
+        "time": [
+          600,
+          600
+        ],
+        "streak": [
+          600,
+          600
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          4800,
+          4800
+        ],
+        "mix": [
+          4000,
+          4000
+        ],
+        "reset": [
+          400,
+          400
+        ],
+        "kill": [
+          800,
+          800
+        ]
+      }
+    },
+    {
+      "id": "F15",
+      "unit": "CommandCarrier",
+      "trainSeconds": 60,
+      "first": 60.0625,
+      "rebuild": 60.0,
+      "baseReference": "CommandCarrier",
+      "bounty": {
+        "base": [
+          400,
+          400
+        ],
+        "time": [
+          600,
+          600
+        ],
+        "streak": [
+          600,
+          600
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          4800,
+          4800
+        ],
+        "mix": [
+          4000,
+          4000
+        ],
+        "reset": [
+          400,
+          400
+        ],
+        "kill": [
+          800,
+          800
+        ]
+      }
+    },
+    {
+      "id": "AAD",
+      "unit": "AdvancedAssimillatorDrone",
+      "trainSeconds": 20,
+      "first": 20,
+      "rebuild": 20,
+      "baseReference": "AdvancedAssimillatorDrone",
+      "bounty": {
+        "base": [
+          150,
+          150
+        ],
+        "time": [
+          225,
+          225
+        ],
+        "streak": [
+          225,
+          225
+        ],
+        "death": [
+          0,
+          0
+        ],
+        "noob": [
+          0,
+          0
+        ],
+        "max": [
+          1800,
+          1800
+        ],
+        "mix": [
+          1500,
+          1500
+        ],
+        "reset": [
+          150,
+          150
+        ],
+        "kill": [
+          300,
+          300
+        ]
+      }
+    }
+  ],
+  "专项对照": {
+    "Move9": {
+      "id": 9,
+      "warp": 1,
+      "speed": 21,
+      "ready": 1,
+      "after": 0,
+      "fast": 42,
+      "done": 1,
+      "cd": 0
+    },
+    "RiftFinal": {
+      "dupOther": 0,
+      "readyRift": 1,
+      "elapsedLives": 3,
+      "secondYard": 0,
+      "callG": 198,
+      "rebuilt": 1,
+      "secondLock": 1,
+      "deadRoster": 0,
+      "initialHull": 1,
+      "finalLives": 2,
+      "newBody": 1,
+      "callM": 195,
+      "readySelect": 0,
+      "finalSelect": 0,
+      "secondLives": 3,
+      "initialWrong": 0,
+      "dupSelect": 0,
+      "initialYard": 0,
+      "initialLock": 1,
+      "elapsedPilot": 0,
+      "secondVisible": 0,
+      "secondRift": 1,
+      "backOther": 0,
+      "hasCall": 1,
+      "initialRift": 0,
+      "finalWrong": 0,
+      "secondPilot": 0,
+      "backTech": 1,
+      "buyVisible": 1,
+      "initialLives": 4,
+      "backVisible": 0,
+      "secondSelect": 0,
+      "secondChoice": 9,
+      "dupYard": 0,
+      "dupRiftTech": 1,
+      "dupIssue": 1,
+      "backRiftTech": 1,
+      "backLock": 1,
+      "readyRiftTech": 1,
+      "costG": 1250,
+      "elapsedYard": 1,
+      "secondOther": 0,
+      "dupQueued": 0,
+      "done": 1,
+      "elapsedChoice": 9,
+      "elapsedRift": 0,
+      "dupLock": 1,
+      "dupChoice": 9,
+      "backPilot": 1,
+      "finalLock": 1,
+      "readyLock": 1,
+      "finalRift": 0,
+      "backHull": 1,
+      "callValid": 1,
+      "callVisible": 1,
+      "initialOther": 0,
+      "secondWrong": 0,
+      "readyRoster": 0,
+      "dupRift": 0,
+      "backYard": 0,
+      "readyLives": 4,
+      "deadVisible": 0,
+      "deadLock": 1,
+      "finalChoice": 9,
+      "secondRiftTech": 1,
+      "called": 1,
+      "readyYard": 0,
+      "deadRiftTech": 1,
+      "deadLives": 4,
+      "initialSelect": 0,
+      "backWrong": 0,
+      "readyPilot": 0,
+      "deadYard": 0,
+      "base": 1,
+      "initialRiftTech": 1,
+      "elapsedOther": 0,
+      "elapsedRoster": 0,
+      "elapsedLock": 1,
+      "dupRoster": 1,
+      "dupWrong": 0,
+      "dupHull": 1,
+      "tech": 1,
+      "finalOther": 0,
+      "finalPilot": 1,
+      "finalRiftTech": 1,
+      "secondRoster": 0,
+      "readyWrong": 0,
+      "readyHull": 0,
+      "costM": 1250,
+      "initialVisible": 0,
+      "readyOther": 0,
+      "deadChoice": 9,
+      "deadRift": 1,
+      "initialRoster": 1,
+      "initialPilot": 1,
+      "dupVisible": 0,
+      "backRoster": 1,
+      "bought": 1,
+      "ordered": 1,
+      "elapsedRiftTech": 1,
+      "deadSelect": 0,
+      "finalHull": 1,
+      "elapsedVisible": 1,
+      "dupPilot": 1,
+      "dupLives": 3,
+      "initialChoice": 9,
+      "deadPilot": 0,
+      "passive": 1,
+      "buyValid": 1,
+      "finalVisible": 0,
+      "elapsedSelect": 1,
+      "backChoice": 9,
+      "backRift": 0,
+      "deadHull": 0,
+      "finalRoster": 1,
+      "elapsedWrong": 0,
+      "backSelect": 0,
+      "backLives": 3,
+      "waited": 9,
+      "deadOther": 0,
+      "finalYard": 0,
+      "elapsedHull": 0,
+      "readyVisible": 0,
+      "startCD": 1,
+      "secondHull": 0,
+      "readyChoice": 9,
+      "deadWrong": 0,
+      "voted": 1
+    },
+    "EbonyB": {
+      "fieldBuy": 1,
+      "b8": 1,
+      "cap": 5500,
+      "amp1": 1,
+      "summon": 3,
+      "ended": 0,
+      "b14": 1,
+      "b3L": 1,
+      "jump": 1,
+      "blast": 1,
+      "warp": 1,
+      "b11": 1,
+      "rockBuff": 1,
+      "ownRock": 1,
+      "escort": 0,
+      "b13L": 1,
+      "b7L": 1,
+      "b6": 1,
+      "b5": 1,
+      "b4": 1,
+      "pilot": 1,
+      "seen": 1,
+      "sight": 1,
+      "warm": 0,
+      "b8L": 1,
+      "b2": 1,
+      "b10L": 1,
+      "b3": 1,
+      "end": 0,
+      "tunnel": 1,
+      "makeBomb": 1,
+      "b7": 1,
+      "b6L": 1,
+      "b5L": 1,
+      "b1L": 1,
+      "sac": 1,
+      "distance": 12,
+      "field": 1,
+      "b2L": 1,
+      "amp2": 1,
+      "endBuff": 0,
+      "sacBuff": 1,
+      "rock": 1,
+      "portal": 2,
+      "b14L": 1,
+      "b10": 1,
+      "b9": 1,
+      "endE": 0,
+      "sacE": 4944,
+      "blastE": 729,
+      "sightE": 0,
+      "fieldE": 0,
+      "fast": 324,
+      "makeEscort": 0,
+      "b1": 1,
+      "done": 1,
+      "jumpE": 979,
+      "tear": 1,
+      "tunnelE": 0,
+      "fieldBase": 1,
+      "on": 1,
+      "b12": 1,
+      "b11L": 1,
+      "amp0": 1,
+      "amp3": 1,
+      "off": 1,
+      "move": 1,
+      "b12L": 1,
+      "b4L": 1,
+      "b9L": 1,
+      "rockE": 0,
+      "tearE": 0,
+      "fieldLevel": 1,
+      "preBase": 0,
+      "normal": 206,
+      "bombs": 1,
+      "b13": 1
+    },
+    "EbonyC": {
+      "fieldBuy": 1,
+      "b8": 1,
+      "amp1": 1,
+      "ended": 0,
+      "blast": 1,
+      "b11": 1,
+      "beforeEnd": 1,
+      "rockBuff": 1,
+      "escort": 1,
+      "b13L": 1,
+      "b7L": 1,
+      "b6": 1,
+      "b5": 1,
+      "pilot": 1,
+      "sight": 1,
+      "b10L": 1,
+      "b3": 1,
+      "end": 1,
+      "tunnel": 1,
+      "b7": 1,
+      "b6L": 1,
+      "b5L": 1,
+      "b1L": 1,
+      "b2L": 1,
+      "amp2": 1,
+      "rock": 1,
+      "b10": 1,
+      "b9": 1,
+      "endE": 0,
+      "sightE": 0,
+      "makeEscort": 1,
+      "done": 1,
+      "jumpE": 979,
+      "tear": 1,
+      "b11L": 1,
+      "escArmed": 1,
+      "amp3": 1,
+      "off": 0,
+      "move": 1,
+      "b4L": 1,
+      "b9L": 1,
+      "tearE": 0,
+      "fieldLevel": 1,
+      "normal": 206,
+      "bombs": 1,
+      "b13": 1,
+      "cap": 5500,
+      "summon": 3,
+      "bombArmed": 1,
+      "b14": 1,
+      "b3L": 1,
+      "jump": 1,
+      "warp": 0,
+      "limited": 0,
+      "ownRock": 1,
+      "b4": 1,
+      "seen": 1,
+      "warm": 0,
+      "b8L": 1,
+      "b2": 1,
+      "makeBomb": 1,
+      "escMade": 1,
+      "distance": 12,
+      "field": 1,
+      "endBuff": 1,
+      "portal": 2,
+      "b14L": 1,
+      "blastE": 733,
+      "fieldE": 0,
+      "fast": 206,
+      "b1": 1,
+      "tunnelE": 0,
+      "fieldBase": 1,
+      "on": 0,
+      "b12": 1,
+      "amp0": 1,
+      "b12L": 1,
+      "rockE": 0,
+      "preBase": 0
+    },
+    "Passive9B": {
+      "grown": 1,
+      "stacks": 3,
+      "b3L": 1,
+      "pilot": 1,
+      "b2": 1,
+      "b3": 1,
+      "b1L": 1,
+      "b2L": 1,
+      "e1": 11081,
+      "b1": 1,
+      "done": 1,
+      "s0": 1957,
+      "armor3": 4621,
+      "armor0": 3000,
+      "s1": 2066,
+      "armor1": 4421,
+      "e0": 8081
+    },
+    "EbonyGunD": {
+      "preDamageBX100": 45000,
+      "preA2X100": 12100,
+      "postShieldLossX100": 122550,
+      "postTech": 1,
+      "preEnabled": 1,
+      "postStartX100": 150000,
+      "preBeforeX100": 150000,
+      "hostile": 1,
+      "postA": 3,
+      "prePilot": 1,
+      "preOther": 0,
+      "postOther": 0,
+      "postDamageBX100": 67500,
+      "preB2X100": 15000,
+      "postOtherX100": 0,
+      "postIndex": 3,
+      "preA": 3,
+      "preAfterX100": 120000,
+      "preTech": 0,
+      "build": 1,
+      "vote": 1,
+      "postA3X100": 18350,
+      "postAfterX100": 105000,
+      "preIndex": 3,
+      "postBaseHits": 0,
+      "postCostX100": 45000,
+      "postCdX100": 0,
+      "ready": 1,
+      "atBase": 1,
+      "preB3X100": 15000,
+      "preStartX100": 150000,
+      "postEnabled": 1,
+      "postShield": 7500,
+      "paidM": 3000,
+      "preBaseHits": 6,
+      "preB": 3,
+      "choice": 9,
+      "done": 1,
+      "postA1X100": 18350,
+      "postFrame": 2,
+      "preDamageAX100": 36300,
+      "preB1X100": 15000,
+      "postB3X100": 22500,
+      "postRegenX100": 0,
+      "paidE": 1000,
+      "preBoostHits": 0,
+      "preCostX100": 30000,
+      "preA3X100": 12100,
+      "preAlive": 1,
+      "postDamageAX100": 55050,
+      "postBoostHits": 6,
+      "postA2X100": 18350,
+      "postAlive": 1,
+      "paidG": 3000,
+      "preDamageX100": 81300,
+      "preA1X100": 12100,
+      "preRegenX100": 0,
+      "preShield": 7500,
+      "postB2X100": 22500,
+      "postBeforeX100": 150000,
+      "preOtherX100": 0,
+      "preFrame": 2,
+      "preCdX100": 0,
+      "postDamageX100": 122550,
+      "postB": 3,
+      "postB1X100": 22500,
+      "postPilot": 1,
+      "buy": 1,
+      "preShieldLossX100": 81300
+    },
+    "SightOld": {
+      "F13after": 0,
+      "F13scan": 2,
+      "F12vis": 16,
+      "F9far": 0,
+      "F6vis": 16,
+      "F1vis": 16,
+      "F6far": 16,
+      "F5after": 0,
+      "F1scan": 1,
+      "F12after": 0,
+      "F9after": 0,
+      "F16after": 0,
+      "F5far": 16,
+      "F2far": 0,
+      "F13far": 0,
+      "F11far": 0,
+      "F9vis": 16,
+      "F16vis": 16,
+      "F5scan": 4,
+      "F4far": 16,
+      "F2scan": 2,
+      "F10scan": 3,
+      "F10far": 0,
+      "F8after": 1,
+      "F7scan": 0,
+      "F15after": 0,
+      "F10vis": 16,
+      "F8far": 8,
+      "F6scan": 0,
+      "F12scan": 0,
+      "F11after": 0,
+      "F10after": 0,
+      "F6after": 0,
+      "F5vis": 16,
+      "F4after": 0,
+      "F7after": 0,
+      "F15vis": 16,
+      "F8vis": 16,
+      "F4vis": 16,
+      "F3scan": 3,
+      "F7vis": 16,
+      "F11vis": 16,
+      "F12far": 0,
+      "F8scan": 2,
+      "F4scan": 1,
+      "choice": 7,
+      "done": 1,
+      "F14vis": 16,
+      "F16far": 16,
+      "F3far": 16,
+      "F1far": 16,
+      "F14after": 0,
+      "F16scan": 5,
+      "F1after": 0,
+      "F15far": 16,
+      "F13vis": 16,
+      "F3after": 0,
+      "F2after": 0,
+      "F11scan": 1,
+      "F3vis": 16,
+      "F2vis": 16,
+      "F7far": 0,
+      "F15scan": 5,
+      "F14far": 16,
+      "F14scan": 4,
+      "F9scan": 3
+    },
+    "SightNew": {
+      "F13after": 0,
+      "F13scan": 2,
+      "F12vis": 16,
+      "F9far": 16,
+      "F6vis": 16,
+      "F1vis": 16,
+      "F6far": 16,
+      "F5after": 0,
+      "F1scan": 1,
+      "F12after": 0,
+      "F9after": 0,
+      "F16after": 0,
+      "F5far": 16,
+      "F2far": 0,
+      "F13far": 16,
+      "F11far": 16,
+      "F9vis": 16,
+      "F16vis": 16,
+      "F5scan": 4,
+      "F4far": 16,
+      "F2scan": 2,
+      "F10scan": 3,
+      "F10far": 0,
+      "F8after": 1,
+      "F7scan": 0,
+      "F15after": 0,
+      "F10vis": 16,
+      "F8far": 16,
+      "F6scan": 0,
+      "F12scan": 0,
+      "F11after": 0,
+      "F10after": 0,
+      "F6after": 0,
+      "F5vis": 16,
+      "F4after": 0,
+      "F7after": 0,
+      "F15vis": 16,
+      "F8vis": 16,
+      "F4vis": 16,
+      "F3scan": 3,
+      "F7vis": 16,
+      "F11vis": 16,
+      "F12far": 16,
+      "F8scan": 2,
+      "F4scan": 1,
+      "choice": 7,
+      "done": 1,
+      "F14vis": 16,
+      "F16far": 16,
+      "F3far": 16,
+      "F1far": 16,
+      "F14after": 0,
+      "F16scan": 5,
+      "F1after": 0,
+      "F15far": 16,
+      "F13vis": 16,
+      "F3after": 0,
+      "F2after": 0,
+      "F11scan": 1,
+      "F3vis": 16,
+      "F2vis": 16,
+      "F7far": 16,
+      "F15scan": 5,
+      "F14far": 16,
+      "F14scan": 4,
+      "F9scan": 3
+    },
+    "DockYes": {
+      "switchDead": 0,
+      "lock": 1,
+      "regular": 1,
+      "duplicate": 0,
+      "native": 1,
+      "rebuilt": 1,
+      "warp": 1,
+      "again": 1,
+      "switch": 0,
+      "alive": 1,
+      "lives": 5,
+      "end": 3,
+      "ordered": 1,
+      "disabled": 0,
+      "ready": 15,
+      "rebuild": 1,
+      "after": 4,
+      "done": 1,
+      "hidden": 0,
+      "panel": 374,
+      "valid": 1,
+      "hashed": 1,
+      "selected": 1,
+      "queued": 1,
+      "before": 0,
+      "access": 1,
+      "voted": 1
+    },
+    "DockNo": {
+      "lock": 0,
+      "regular": 1,
+      "duplicate": 0,
+      "native": 1,
+      "warp": 0,
+      "blocked": 1,
+      "switch": 0,
+      "alive": 0,
+      "lives": 5,
+      "ordered": 1,
+      "disabled": 0,
+      "ready": 0,
+      "after": 5,
+      "done": 1,
+      "hidden": 1,
+      "panel": 374,
+      "valid": 0,
+      "hashed": 0,
+      "selected": 0,
+      "queued": 0,
+      "normalBuilt": 1,
+      "before": 0,
+      "access": 0,
+      "voted": 0
+    },
+    "Equip10": {
+      "id": 10,
+      "done": 1,
+      "convertedButtons": 8
+    },
+    "AmmoFinal": {
+      "empAgainOK": 1,
+      "syLeft1": 574,
+      "hBuyLock": 0,
+      "empShot": 1,
+      "hDmg10": 35000,
+      "hBuyReady": 1,
+      "hBuyBase": 1,
+      "empLoadLock": 1,
+      "empLoadM": 745,
+      "empBuyBase": 1,
+      "empStormOwner": 1,
+      "empShow": 1,
+      "endCD": 0,
+      "hAgainReady": 1,
+      "hLost": 18307,
+      "empElectronicHits": 1,
+      "field0": 0,
+      "empBuyOK": 1,
+      "sySpent": 26,
+      "manual": 1,
+      "empValid": 1,
+      "syLoadBase": 1,
+      "hFull": 20,
+      "empLost": 15000,
+      "missile": 1,
+      "hShot": 1,
+      "syPeak": 26,
+      "vote": 1,
+      "fieldTicks": 48,
+      "hAfter": 0,
+      "syHits": 17,
+      "ammo": 1,
+      "shotCD": 0,
+      "empShields": 13000,
+      "range": 7,
+      "hAgainBase": 1,
+      "sy0": 0,
+      "hStart": 0,
+      "done": 1,
+      "empAgainE": 978,
+      "hTech": 1,
+      "empLoadOK": 1,
+      "empAgainM": 750,
+      "empDmg10": 150,
+      "hRestored": 20,
+      "hAgainG": 0,
+      "syLoadReady": 1,
+      "empAgainShow": 1,
+      "target": 14,
+      "hAgainE": 478,
+      "hAgainM": 75,
+      "empLoadShow": 1,
+      "empBuyM": 4000,
+      "empAgainLock": 1,
+      "syLoadLock": 0,
+      "syDmg10": 85,
+      "hLoadLock": 1,
+      "empLoadG": -2,
+      "cd": 0,
+      "hAgainLock": 1,
+      "autoNow": 0,
+      "hAgainOK": 1,
+      "empRestored": 1,
+      "empAfter": 0,
+      "syLoadShow": 1,
+      "syAttack": 1,
+      "syLeft0": 600,
+      "empBuyG": 4000,
+      "energyMax": 2400,
+      "empHp": 15000,
+      "hHits": 20,
+      "hLoadG": 0,
+      "hBuyM": 750,
+      "hBuyOK": 1,
+      "empLoadBase": 1,
+      "hAgainShow": 1,
+      "hLoadE": 478,
+      "empBuyLock": 0,
+      "hostile": 1,
+      "syLoadG": 0,
+      "empAgainG": 0,
+      "empAgainReady": 1,
+      "hBuyShow": 1,
+      "empTech": 1,
+      "empBuyShow": 1,
+      "empElectronicDmg10": 0,
+      "hLoadReady": 1,
+      "build": 1,
+      "empAgainBase": 1,
+      "auto": 1,
+      "hLoadBase": 1,
+      "syLeft2": 600,
+      "syLoadOK": 1,
+      "ship": 10,
+      "hLoadOK": 1,
+      "hBuyG": 250,
+      "empBuyE": 978,
+      "empHits": 1,
+      "empElectronicOwner": 1,
+      "hLoadShow": 1,
+      "hValid": 1,
+      "empStart": 0,
+      "waited": 253,
+      "syLoadE": 178,
+      "empFull": 1,
+      "empLoadE": 978,
+      "empLoadReady": 1,
+      "syLoadM": 0,
+      "hLoadM": 75,
+      "empBuyReady": 1,
+      "startCD": 0,
+      "syEnd": 0,
+      "hBuyE": 478
+    },
+    "DockTime": {
+      "switchDead": 0,
+      "lock": 1,
+      "regular": 1,
+      "duplicate": 0,
+      "native": 1,
+      "rebuilt": 1,
+      "warp": 1,
+      "again": 1,
+      "switch": 0,
+      "alive": 1,
+      "lives": 5,
+      "end": 3,
+      "ordered": 1,
+      "disabled": 0,
+      "ready": 15,
+      "rebuild": 1,
+      "after": 4,
+      "done": 1,
+      "firstTime": 20,
+      "hidden": 0,
+      "panel": 374,
+      "valid": 1,
+      "againTime": 20,
+      "hashed": 1,
+      "selected": 1,
+      "queued": 1,
+      "before": 0,
+      "access": 1,
+      "voted": 1
+    },
+    "CarrierA": {
+      "deltaG": 800,
+      "reactor": 25,
+      "beforeBirthElapsedX10": 589,
+      "beforeBirthLives": 4,
+      "rebuildRemainingX10": 2995,
+      "beforeOrder": 0,
+      "duplicate": 0,
+      "postM": 1200,
+      "energy": 2750,
+      "beforeBirthQueued": 1,
+      "firstElapsedX10": 4,
+      "rebuilt": 1,
+      "lateTotal": 300,
+      "progressRemainingX10": 2965,
+      "deadLives": 0,
+      "endCount": 0,
+      "lateRemainingX10": 10,
+      "lateCount": 1,
+      "endLives": 0,
+      "progressElapsedX10": 35,
+      "rebuildLives": 0,
+      "deadCount": 0,
+      "postG": 1200,
+      "tech": 1,
+      "alive": 1,
+      "rebuildQueued": 1,
+      "rebuildCount": 1,
+      "progressCount": 1,
+      "build": 1,
+      "initialLives": 5,
+      "vote": 1,
+      "lateElapsedX10": 2990,
+      "accepted": 1,
+      "visible": 1,
+      "firstQueued": 1,
+      "progressQueued": 1,
+      "progressLives": 0,
+      "deltaM": 800,
+      "paidLives": 1,
+      "ready": 1,
+      "atBase": 1,
+      "endQueued": 0,
+      "afterDeath": 3,
+      "paidM": 1500,
+      "choice": 15,
+      "beforeBirthRemainingX10": 10,
+      "firstRemainingX10": 595,
+      "firstTotal": 60,
+      "done": 1,
+      "lateLives": 0,
+      "otherHull": 0,
+      "dead": 1,
+      "preG": 400,
+      "firstCount": 1,
+      "valid": 1,
+      "techBefore": 0,
+      "firstLives": 4,
+      "complete": 1,
+      "paidG": 1500,
+      "preM": 400,
+      "lateQueued": 1,
+      "wait": 0,
+      "beforeBirthTotal": 60,
+      "progressTotal": 300,
+      "rebuildElapsedX10": 5,
+      "rebuildTotal": 300,
+      "visibleDead": 1,
+      "deadQueued": 0,
+      "buy": 1,
+      "beforeBirthCount": 1
+    }
+  }
+}

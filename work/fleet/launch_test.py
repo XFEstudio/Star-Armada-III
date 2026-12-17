@@ -13,7 +13,7 @@ bool SA3_BallotTest(bool tc,bool run){
     if(!run || GameIsOnline()){return true;}
     sa3Proof=InputManager[1].l1lIlIlI;
     if(!SA3_TrialOrder(1,6)){return false;}
-    Wait(11.0,c_timeGame);
+    Wait(61.0,c_timeGame);
     ship=SA3_TrialHull[1];
     if(ship==null || !UnitIsAlive(ship)){return false;}
     rec("stock",UnitMagazineCount(ship,"HeavyAssaultCarrierHangarA"));

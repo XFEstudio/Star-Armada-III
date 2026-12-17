@@ -11,7 +11,7 @@ bool SA3_BallotTest(bool tc,bool run){
     if(!run || GameIsOnline()){return true;}
     sa3Proof=InputManager[1].l1lIlIlI;
     if(SA3_TrialOrder(1,10)){rec("start",1);}
-    Wait(11.0,c_timeGame);
+    Wait(26.0,c_timeGame);
     ship=SA3_TrialHull[1];
     if(ship==null || !UnitIsAlive(ship)){return false;}
     UnitSetPosition(ship,Point(66.0,208.0),false);
@@ -54,7 +54,7 @@ bool SA3_BallotTest(bool tc,bool run){
         if(SA3_TrialOrder(1,10)){rec("order",i);break;}
         Wait(1.0,c_timeGame);
     }
-    Wait(12.0,c_timeGame);
+    Wait(27.0,c_timeGame);
     if(UnitIsAlive(SA3_TrialHull[1]) && SA3_TrialHull[1]!=ship){rec("rebuilt",1);}
     rec("end",PlayerGetPropertyInt(1,c_playerPropCustom));
     return true;

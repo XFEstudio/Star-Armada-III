@@ -23,8 +23,18 @@ unit SA3_TrialBase(int p){
 }
 '''+lookup('TrialIcon',icons)
  sc=once(sc,b'trigger sa3SandboxJoin;',b'trigger sa3SandboxJoin;\n'+head.encode())
- ui=lookup('Number',['F%02d'%i for i in range(1,16)])+lookup('Name',hulls.names)+lookup('Role',hulls.roles)+lookup('Tip',hulls.tips)
- ui+='string SA3_Label(int i){return SA3_Number(i)+" "+SA3_Name(i);}\n'
+ from fleet import cards, publish_cn, resources, commons, ammo, resupply, support, ebony, economy
+ resources.apply(ch,ar)
+ commons.apply(ch,ar)
+ ammo.apply(ch,ar)
+ resupply.apply(ch,ar)
+ support.apply(ch,ar)
+ cards.apply(ch,ar)
+ ebony.apply(ch,ar)
+ economy.apply(ch,ar)
+ resupply.verify(ch,ar)
+ publish_cn.revise(ch)
+ ui=''
  ui+=(folder/'ui.galaxy').read_text('utf8')+'\n'
  ui+=(folder/'extras.galaxy').read_text('utf8')+'\n'
  marker=b'void SA3_Initialize(){'

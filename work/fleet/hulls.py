@@ -1,4 +1,4 @@
-"""Data layer for voted, optional flagships. The original build cards and random pools stay untouched."""
+"""Data layer for voted flagships. cards.py attaches the commands to each faction."""
 from fleet.base import *
 from fleet.registry import FLEET
 from xml.etree import ElementTree as ET
@@ -7,16 +7,16 @@ keys=[z[0]for z in FLEET]
 names=['复制者大君主','黑色行动阿尔忒弥斯','先进科学球','盖瑞','暗影母舰','混乱航母','拟态者','原始巢虫领主','黯黑恐惧','恶性体','幻象航母','重型战列舰','幻影战列舰','感染船坞','净化者禁卫航母']
 roles=['机动支援','潜行突击','战场干扰','光环支援','隐匿掩护','触手母舰','近距感染','巢虫突袭','灵能压制','酸液轰击','虚空舰载机','重炮攻坚','隐形伏击','工程生产','净化者支援']
 tips=[
- '灵能武器掩护舰队。每 2 秒为 12 范围内其他友方旗舰补充 30 点护盾和 12 点能量。可主动释放灵能毁灭。',
+ '出场按 C 可提前破茧。每 2 秒为 12 范围内其他友方旗舰补充 30 点护盾和 12 点能量。可主动释放灵能毁灭。',
  '携带大和炮、隐形设备与核鱼雷。适合从侧翼干扰和击破敌方火力舰。',
  '伽马射线与辐射弹头压制敌舰，可使用防御矩阵保护队友，利用时间跳跃撤离。',
  '通过治疗、加速与能量场支援附近队友。选好光环并抓准强化时机。',
  '借助隐形力场掩护舰队，用暗影护盾和全息诱饵应对集火。',
  '舰载机在外线牵制，近身时用触手和感染导弹作战。',
  '利用触手和冲锋压住前线。每 2 秒使 8 范围内的敌方旗舰受到 60 点感染伤害。',
- '利用近身吸取和巢虫持续消耗敌人，必要时结茧。',
+ '出场按 C 可提前破茧。利用近身吸取和巢虫持续消耗敌人，必要时结茧。',
  '使用重型灵能冲击、埃蒙之视和虚空裂隙限制敌方行动。',
- '突入敌群后每 2 秒对 7 范围内的敌方旗舰造成 90 点酸蚀伤害。阵亡时在 10 范围内引发 300 点酸爆。',
+ '每 2 秒对 7 范围内的敌方旗舰造成 90 点酸蚀伤害。阵亡时在 10 范围内引发 300 点酸爆。研究 EMP 后，在基地按 E → R → G 装填，需 1000 能量。返回主面板，按 R 选中敌舰发射。',
  '混合体航母，利用虚空拦截机与侦察机作战，可发动毁灭波或相位转移。',
  '重型高速等离子炮组集中对付大型目标。注意保护侧翼，避免被舰载机包围。',
  '隐形力场掩护蓄能，切换等离子武器把握伏击时机。',
@@ -84,14 +84,21 @@ def yard(ch,ar):
  header=y.split(b'<InfoArray',1)[0].replace(b'TrainFlagshipDockTerranBlackOps',b'SA3TestYard')
  rows=[];bt=get(ch,ar,'Button')
  btns=[];icons=[]
+ from fleet.economy import times
+ durations=times(ab)
  for i,(k,face) in enumerate(zip(keys,buttons),1):
   nm='SA3F%02d'%i
-  train=ET.fromstring(basic); train.set('index','Train%d'%i);train.set('Time','10')
+  train=ET.fromstring(basic); train.set('index','Train%d'%i);train.set('Time',str(durations[i-1]))
   train.find('Button').set('Requirements','SA3TrialFlagshipLimit')
   train.find('Button').set('DefaultButtonFace',nm)
   train.find('Unit').set('value',k)
   rows.append(ET.tostring(train,encoding='utf8',xml_declaration=False))
   icon=val(ET.fromstring(block(bt,'CButton',face)),'Icon')
+  # Two legacy wireframes are almost solid black on the command grid.
+  # Use the carrier-family silhouette and the coloured Mimesis icon.
+  if i in (6,7):
+   icon={6:r'Assets\Textures\wireframe-terran-morros.dds',7:r'Assets\Textures\InfectionMimesis.dds'}[i]
+   assert ar.read_file(icon)[:4]==b'DDS '
   icons.append(icon.replace('\\','/'))
   btns.append(('<CButton id="%s"><Icon value="%s"/><AlertIcon value="%s"/><TooltipImage value="%s"/></CButton>'%(nm,icon,icon,icon)).encode())
  ch[path('Button')]=append(bt,btns)
