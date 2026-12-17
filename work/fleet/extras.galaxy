@@ -1,0 +1,84 @@
+// Only registered, live flagships can receive an aura. Never affect the source.
+void SA3_Refill(unit u,int prop,int cap,fixed amount){
+    fixed limit=UnitGetPropertyFixed(u,cap,c_unitPropCurrent);
+    fixed value=UnitGetPropertyFixed(u,prop,c_unitPropCurrent);
+    if(value>=limit || limit<=0.0){return;}
+    if(value+amount>limit){value=limit;}else{value+=amount;}
+    UnitSetPropertyFixed(u,prop,value);
+}
+void SA3_FleetAura(unit caster,int i,bool burst){
+    int p=UnitGetOwner(caster);
+    int q;
+    int team;
+    int slot;
+    unit target;
+    bool ally;
+    fixed radius;
+    point origin=UnitGetPosition(caster);
+    if(i==1){radius=12.0;}
+    else if(i==7){radius=8.0;}
+    else if(i==10){if(burst){radius=10.0;}else{radius=7.0;}}
+    else{return;}
+    for(team=1;team<=2;team+=1){
+        for(slot=1;slot<=6;slot+=1){
+            target=DefaultResourceRegeneration.lII1l1lI[team][slot];
+            if(target==null || target==caster || !UnitIsAlive(target) || UnitTestState(target,c_unitStateHidden)){continue;}
+            q=UnitGetOwner(target);
+            if(q<1 || q>12 || q==p){continue;}
+            if(DistanceBetweenPoints(origin,UnitGetPosition(target))>radius){continue;}
+            ally=PlayerGetAlliance(p,c_allianceIdPassive,q);
+            if(i==1){
+                if(!ally || !PlayerGetAlliance(q,c_allianceIdPassive,p)){continue;}
+                SA3_Refill(target,c_unitPropShields,c_unitPropShieldsMax,30.0);
+                SA3_Refill(target,c_unitPropEnergy,c_unitPropEnergyMax,12.0);
+            }else if(!ally && !PlayerGetAlliance(q,c_allianceIdPassive,p) && !UnitTestState(target,c_unitStateInvulnerable)){
+                if(i==7){UnitCreateEffectUnit(caster,"SA3Spore",target);}
+                else if(burst){UnitCreateEffectUnit(caster,"SA3Burst",target);}
+                else{UnitCreateEffectUnit(caster,"SA3Acid",target);}
+            }
+        }
+    }
+}
+bool SA3_TrialDeath(bool tc,bool run){
+    int p;
+    unit u;
+    if(!run || !SA3_TestFleetOn){return true;}
+    u=EventUnit();
+    p=UnitGetOwner(u);
+    if(p>=1 && p<=12 && SA3_TrialChoice[p]==10 && SA3_TrialHull[p]==u){
+        SA3_FleetAura(u,10,true);
+    }
+    return true;
+}
+bool SA3_TrialPulse(bool tc,bool run){
+    int p;
+    int i;
+    unit u;
+    if(!run || !SA3_TestFleetOn){return true;}
+    for(p=1;p<=12;p+=1){
+        i=SA3_TrialChoice[p];
+        if(i!=1 && i!=7 && i!=10){continue;}
+        u=SA3_TrialHull[p];
+        if(u!=null && UnitIsAlive(u) && UnitGetOwner(u)==p && !UnitTestState(u,c_unitStateHidden)){
+            SA3_FleetAura(u,i,false);
+        }
+    }
+    return true;
+}
+bool SA3_TrialTray(bool tc,bool run){
+    int p;
+    bool show;
+    if(!run || !SA3_TestFleetOn){return true;}
+    for(p=1;p<=12;p+=1){
+        if(!SA3_Pilot(p)){continue;}
+        if(SA3_TrialChoice[p]!=0){
+            show=SA3_TrialHull[p]==null || !UnitIsAlive(SA3_TrialHull[p]);
+        }else{
+            show=HashIterationCount[p]=="" && TechTreeUpgradeCount(p,"FlagshipSelected",c_techCountQueuedOrBetter)==0;
+        }
+        if(show){show=SA3_TrialBase(p)!=null && PlayerGetPropertyInt(p,c_playerPropCustom)>0;}
+        if(!show && sa3FleetShown[p]){SA3_ToggleMenu(p,false);}
+        DialogSetVisible(sa3FleetTray,PlayerGroupSingle(p),show);
+    }
+    return true;
+}

@@ -1,0 +1,220 @@
+// Fleet selection and the one-round vote use synced triggers only.
+int sa3FleetPoll;
+int sa3FleetYes;
+int sa3FleetNo;
+int sa3FleetTitle;
+int sa3FleetMenu;
+int sa3FleetTray;
+int sa3FleetOpen;
+int sa3FleetClose;
+int sa3FleetConfirm;
+int sa3FleetDetails;
+int sa3FleetStatus;
+int[16] sa3FleetButtons;
+int[16] sa3FleetVote;
+int[16] sa3FleetPick;
+bool[16] sa3FleetShown;
+bool sa3FleetPolling=false;
+trigger sa3FleetClicks;
+
+bool SA3_Pilot(int p){
+    return p>=1 && p<=12 && PlayerType(p)==c_playerTypeUser && PlayerStatus(p)==c_playerStatusActive;
+}
+void SA3_Tell(int p,string s){
+    UIDisplayMessage(PlayerGroupSingle(p),c_messageAreaSubtitle,StringToText(s));
+}
+int SA3_MakeControl(int d,int kind,int x,int y,int w,int h,string s){
+    int ctl=DialogControlCreate(d,kind);
+    DialogControlSetSize(ctl,PlayerGroupAll(),w,h);
+    DialogControlSetPosition(ctl,PlayerGroupAll(),c_anchorTopLeft,x,y);
+    DialogControlSetPropertyAsText(ctl,c_triggerControlPropertyText,PlayerGroupAll(),StringToText(s));
+    if(kind==c_triggerControlTypeButton){
+        TriggerAddEventDialogControl(sa3FleetClicks,c_playerAny,ctl,c_triggerControlEventTypeClick);
+    }
+    DialogControlSetVisible(ctl,PlayerGroupAll(),true);
+    return ctl;
+}
+void SA3_UpdateChoice(int p,int i){
+    playergroup g=PlayerGroupSingle(p);
+    sa3FleetPick[p]=i;
+    DialogControlSetPropertyAsText(sa3FleetDetails,c_triggerControlPropertyText,g,StringToText(SA3_Label(i)+"    "+SA3_Tip(i)));
+    DialogControlSetEnabled(sa3FleetConfirm,g,SA3_TrialCanSelect(p,i));
+    DialogControlSetPropertyAsText(sa3FleetConfirm,c_triggerControlPropertyText,g,StringToText("建造 "+SA3_Number(i)));
+}
+void SA3_ToggleMenu(int p,bool show){
+    int i;
+    int first=0;
+    playergroup g=PlayerGroupSingle(p);
+    if(!SA3_TestFleetOn || !SA3_Pilot(p)){return;}
+    if(show){
+        for(i=1;i<=15;i+=1){
+            if(SA3_TrialCanSelect(p,i)){
+                DialogControlSetEnabled(sa3FleetButtons[i],g,true);
+                if(first==0){first=i;}
+            }else{DialogControlSetEnabled(sa3FleetButtons[i],g,false);}
+        }
+        if(first==0){SA3_Tell(p,"请先确认基地空闲、尚未选定其他旗舰，且本舰符合分队规则。");return;}
+        if(sa3FleetPick[p]!=0 && SA3_TrialCanSelect(p,sa3FleetPick[p])){first=sa3FleetPick[p];}
+        SA3_UpdateChoice(p,first);
+    }
+    sa3FleetShown[p]=show;
+    DialogSetVisible(sa3FleetMenu,g,show);
+}
+bool SA3_TrialTrain(int p,int i){
+    unit home;
+    order cmd;
+    if(!SA3_TrialCanSelect(p,i)){return false;}
+    home=SA3_TrialBase(p);
+    cmd=Order(AbilityCommand("SA3TestYard",i-1));
+    if(home==null || !UnitIsAlive(home) || UnitGetOwner(home)!=p){return false;}
+    if(PlayerGetPropertyInt(p,c_playerPropCustom)<1){return false;}
+    if(!UnitOrderIsValid(home,cmd)){return false;}
+    if(!UnitIssueOrder(home,cmd,c_orderQueueAddToEnd)){return false;}
+    return true;
+}
+bool SA3_TrialRebuild(int p,int i){
+    if(p<1 || p>12 || i<1 || i>15 || SA3_Pilot(p) || SA3_TrialChoice[p]!=i){return false;}
+    return SA3_TrialTrain(p,i);
+}
+bool SA3_TrialOrder(int p,int i){
+    if(!SA3_Pilot(p) || !SA3_TrialTrain(p,i)){return false;}
+    SA3_ToggleMenu(p,false);
+    SA3_Tell(p,"已下达建造指令："+SA3_Label(i)+"。请在基地查看进度。");
+    return true;
+}
+void SA3_VoteForTrials(int p,int vote){
+    playergroup g;
+    if(!sa3FleetPolling || !SA3_Pilot(p) || (vote!=1 && vote!=2)){return;}
+    g=PlayerGroupSingle(p);
+    sa3FleetVote[p]=vote;
+    DialogControlSetEnabled(sa3FleetYes,g,vote!=1);
+    DialogControlSetEnabled(sa3FleetNo,g,vote!=2);
+    if(vote==1){
+        DialogControlSetPropertyAsText(sa3FleetYes,c_triggerControlPropertyText,g,StringToText("已选 · 启用"));
+        DialogControlSetPropertyAsText(sa3FleetNo,c_triggerControlPropertyText,g,StringToText("不启用"));
+    }else{
+        DialogControlSetPropertyAsText(sa3FleetNo,c_triggerControlPropertyText,g,StringToText("已选 · 不启用"));
+        DialogControlSetPropertyAsText(sa3FleetYes,c_triggerControlPropertyText,g,StringToText("启用"));
+    }
+}
+bool SA3_TrialClick(bool tc,bool run){
+    int p;
+    int ctl;
+    int i;
+    if(!run){return true;}
+    p=EventPlayer();
+    if(!SA3_Pilot(p)){return false;}
+    ctl=EventDialogControl();
+    if(sa3FleetPolling){
+        if(ctl==sa3FleetYes){SA3_VoteForTrials(p,1);}
+        if(ctl==sa3FleetNo){SA3_VoteForTrials(p,2);}
+        return true;
+    }
+    if(!SA3_TestFleetOn){return false;}
+    if(ctl==sa3FleetOpen){SA3_ToggleMenu(p,!sa3FleetShown[p]);return true;}
+    if(!sa3FleetShown[p]){return false;}
+    if(ctl==sa3FleetClose){SA3_ToggleMenu(p,false);return true;}
+    if(ctl==sa3FleetConfirm){
+        if(!SA3_TrialOrder(p,sa3FleetPick[p])){SA3_Tell(p,"无法建造。请检查基地队列、命数和造舰冷却。");}
+        return true;
+    }
+    for(i=1;i<=15;i+=1){if(ctl==sa3FleetButtons[i] && SA3_TrialCanSelect(p,i)){SA3_UpdateChoice(p,i);}}
+    return true;
+}
+bool SA3_TrialChat(bool tc,bool run){
+    int p;
+    string msg;
+    if(!run){return true;}
+    p=EventPlayer();msg=EventChatMessage(false);
+    if(!SA3_Pilot(p)){return false;}
+    if(msg=="-tf yes"){SA3_VoteForTrials(p,1);}
+    if(msg=="-tf no"){SA3_VoteForTrials(p,2);}
+    if(msg=="-tf" && SA3_TestFleetOn){SA3_ToggleMenu(p,!sa3FleetShown[p]);}
+    return true;
+}
+void SA3_MenuCreate(){
+    int i;
+    int x;
+    int y;
+    int label;
+    sa3FleetTray=DialogCreate(174,62,c_anchorTopRight,24,148,false);
+    DialogSetImageVisible(sa3FleetTray,false);
+    DialogSetVisible(sa3FleetTray,PlayerGroupAll(),false);
+    sa3FleetOpen=SA3_MakeControl(sa3FleetTray,c_triggerControlTypeButton,0,0,170,54,"测试舰库");
+    sa3FleetMenu=DialogCreate(960,609,c_anchorCenter,0,-170,false);
+    label=SA3_MakeControl(sa3FleetMenu,c_triggerControlTypeLabel,42,36,872,38,"测试舰库    /    选择舰船查看能力，再确认建造");
+    DialogControlSetPropertyAsString(label,c_triggerControlPropertyStyle,PlayerGroupAll(),"ModCenterSize24");
+    for(i=1;i<=15;i+=1){
+        x=39+((i-1)%3)*297;
+        y=133+((i-1)/3)*69;
+        sa3FleetButtons[i]=SA3_MakeControl(sa3FleetMenu,c_triggerControlTypeButton,x,y,289,66,SA3_Number(i)+"  "+SA3_Name(i)+"<n/>"+SA3_Role(i));
+        DialogControlSetPropertyAsString(sa3FleetButtons[i],c_triggerControlPropertyStyle,PlayerGroupAll(),"ModCenterSize20");
+        DialogControlSetPropertyAsText(sa3FleetButtons[i],c_triggerControlPropertyTooltip,PlayerGroupAll(),StringToText(SA3_Tip(i)));
+    }
+    sa3FleetDetails=SA3_MakeControl(sa3FleetMenu,c_triggerControlTypeLabel,40,68,880,62,"");
+    sa3FleetStatus=SA3_MakeControl(sa3FleetMenu,c_triggerControlTypeLabel,44,487,430,66,"消耗 1 命，建造 10 秒。<n/>完工后本局锁定该舰型。");
+    DialogControlSetPropertyAsString(sa3FleetStatus,c_triggerControlPropertyStyle,PlayerGroupAll(),"ModCenterSize20");
+    DialogControlSetPropertyAsString(sa3FleetDetails,c_triggerControlPropertyStyle,PlayerGroupAll(),"ModCenterSize20");
+    sa3FleetClose=SA3_MakeControl(sa3FleetMenu,c_triggerControlTypeButton,508,492,177,60,"返回");
+    sa3FleetConfirm=SA3_MakeControl(sa3FleetMenu,c_triggerControlTypeButton,700,492,210,60,"建造");
+    DialogSetVisible(sa3FleetMenu,PlayerGroupAll(),false);
+}
+void SA3_EnableTrials(){
+    int p;
+    SA3_TestFleetOn=true;
+    SA3_MenuCreate();
+    TriggerAddEventTimePeriodic(TriggerCreate("SA3_TrialTray"),1.0,c_timeGame);
+    TriggerAddEventTimePeriodic(TriggerCreate("SA3_TrialPulse"),2.0,c_timeGame);
+    TriggerAddEventUnitDied(TriggerCreate("SA3_TrialDeath"),null);
+    for(p=1;p<=12;p+=1){
+        if(SA3_Pilot(p)){
+            TechTreeUpgradeAddLevel(p,"SA3TrialAccess",1);
+            SA3_Tell(p,"本局已启用测试舰。点击右上角的测试舰库，或发送 -tf。");
+        }
+    }
+}
+bool SA3_FleetPasses(int yesCount,int present){
+    return present>0 && yesCount*2>present;
+}
+bool SA3_TrialPoll(bool tc,bool run){
+    int p;
+    int yesCount;
+    int noCount;
+    int present;
+    int info;
+    int remaining;
+    trigger chat;
+    if(!run){return true;}
+    sa3FleetClicks=TriggerCreate("SA3_TrialClick");
+    chat=TriggerCreate("SA3_TrialChat");
+    TriggerAddEventChatMessage(chat,c_playerAny,"-tf yes",true);
+    TriggerAddEventChatMessage(chat,c_playerAny,"-tf no",true);
+    TriggerAddEventChatMessage(chat,c_playerAny,"-tf",true);
+    sa3FleetPoll=DialogCreate(680,176,c_anchorTop,0,113,false);
+    sa3FleetTitle=SA3_MakeControl(sa3FleetPoll,c_triggerControlTypeLabel,60,31,560,38,"本局是否启用测试舰？");
+    info=SA3_MakeControl(sa3FleetPoll,c_triggerControlTypeLabel,43,114,598,36,"");
+    DialogControlSetPropertyAsString(sa3FleetTitle,c_triggerControlPropertyStyle,PlayerGroupAll(),"ModCenterSize24");
+    DialogControlSetPropertyAsString(info,c_triggerControlPropertyStyle,PlayerGroupAll(),"ModCenterSize20");
+    sa3FleetYes=SA3_MakeControl(sa3FleetPoll,c_triggerControlTypeButton,92,66,238,49,"启用");
+    sa3FleetNo=SA3_MakeControl(sa3FleetPoll,c_triggerControlTypeButton,350,66,238,49,"不启用");
+    sa3FleetPolling=true;
+    for(p=1;p<=12;p+=1){if(SA3_Pilot(p)){DialogSetVisible(sa3FleetPoll,PlayerGroupSingle(p),true);}}
+    for(remaining=19;remaining>=0;remaining-=1){
+        yesCount=0;noCount=0;present=0;
+        for(p=1;p<=12;p+=1){
+            if(SA3_Pilot(p)){
+                present+=1;
+                if(sa3FleetVote[p]==1){yesCount+=1;}
+                if(sa3FleetVote[p]==2){noCount+=1;}
+            }
+        }
+        if(remaining==0 || (yesCount+noCount==present && present>0)){break;}
+        DialogControlSetPropertyAsText(info,c_triggerControlPropertyText,PlayerGroupAll(),StringToText("全场过半启用    "+IntToString(yesCount)+" 赞成    "+IntToString(noCount)+" 反对    剩余 "+IntToString(remaining)+" 秒"));
+        Wait(1.0,c_timeGame);
+    }
+    sa3FleetPolling=false;
+    DialogSetVisible(sa3FleetPoll,PlayerGroupAll(),false);
+    if(SA3_FleetPasses(yesCount,present)){SA3_EnableTrials();}
+    else{UIDisplayMessage(PlayerGroupAll(),c_messageAreaSubtitle,StringToText("本局使用常规舰池，未启用测试舰。"));}
+    return true;
+}
