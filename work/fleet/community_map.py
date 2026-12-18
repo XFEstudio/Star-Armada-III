@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from editor_pack import dst, gs, mpyq, pack, unpacked, getblock
-from fleet import native_trials, epimetheus
+from fleet import native_trials, epimetheus, trial_skills, trial_icons, trial_markers, trial_research
 from fleet.base import code
 
 BASE = Path("国服1.3版") / dst
@@ -106,6 +106,11 @@ def build(label):
     updates = {gs.encode(): text}
     native_trials.apply(updates, a)
     proto = epimetheus.apply(updates, a)
+    trial_skills.apply(updates, a)
+    icons = trial_icons.apply(updates, a)
+    trial_skills.info_cards(updates, a)
+    trial_research.apply(updates, a)
+    markers = trial_markers.apply(updates, a)
     text = updates[gs.encode()]
     assert len(text) < 2000000
     values = parse_text(text)
@@ -124,7 +129,10 @@ def build(label):
         if key == "(attributes)" or hashlib.sha256(unpacked(*getblock(a, key.encode()))).hexdigest() != digest:
             changes.append(key)
     assert set(changes) == {k.decode() for k in updates} | {"(attributes)"}
-    assert b.read_file(code) == native_trials.team_events(a.read_file(code))
+    assert b.read_file(code) == trial_markers.hud(native_trials.team_events(a.read_file(code)), icons)
+    assert trial_icons.verify({}, b) == icons
+    assert trial_markers.verify({}, b) == markers
+    trial_skills.verify(b)
     assert b'SA3NativeLog' not in b.read_file(code)
     for key, expected in updates.items():
         assert b.read_file(key) == expected
@@ -136,7 +144,7 @@ def build(label):
     assert checks["team_check"]["variantRuns"] == 24832 and checks["team_check"]["fallbackRuns"] == 24
     report = dict(base=BASE_SHA, sha256=sha(out), entries=len(entries), changed=changes,
                   website=SITE, group=GROUP, strings_bytes=len(text), checks=checks,
-                  native_trials=native_trials.ROUTES, prototype=proto)
+                  native_trials=native_trials.ROUTES, prototype=proto, icons=icons, markers=markers)
     (dest / "verified.json").write_bytes((json.dumps(report, ensure_ascii=False, indent=2) + "\n").encode())
     print("PASS", report["sha256"], changes, len(text))
 

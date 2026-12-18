@@ -1,7 +1,7 @@
 {
-  "source_sha256": "277edfc6f24c4170bb1ec21d5e90fd76ce009c482f63d28256e97e2234270e34",
+  "source_sha256": "c6f345683a6f104bbd223a28abbbd127f32543ad605ecb657544d47f949d01d3",
   "SC2": "5.0.15.98370",
-  "solo_loops": 1350,
+  "solo_loops": 2648,
   "variant_runs": 24832,
   "fallback_runs": 24,
   "only_local_test_copies": {
@@ -98,5 +98,63 @@
       "lives": 4,
       "paid": 4
     }
-  }
+  },
+  "previous_build_for_only_local_test_copies": "277edfc6f24c4170bb1ec21d5e90fd76ce009c482f63d28256e97e2234270e34",
+  "local_map_production": {
+    "FlagshipDock": {
+      "training": [
+        "BC",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "AAD",
+        "PEP",
+        "HSOA",
+        "QN"
+      ],
+      "cancelled": 19,
+      "produced": "QueenArmada",
+      "finished": 2648
+    },
+    "QuantumGate": {
+      "training": [
+        "F06",
+        "AAD",
+        "F05"
+      ],
+      "cancelled": 2,
+      "produced": "ShadowMotherShips",
+      "finished": 1612
+    },
+    "HiveNest": {
+      "training": [
+        "F06",
+        "PEP",
+        "F06"
+      ],
+      "cancelled": 2,
+      "produced": "MayhemCarrier",
+      "finished": 1740
+    }
+  },
+  "trial_display": {
+    "unique_icons": 19,
+    "world_markers": 19,
+    "skill_summaries": 76,
+    "preview": "独立离线副本使用相同本地化键和游戏引擎排版，未逐个悬停。",
+    "locale_bytes": 1993532
+  },
+  "only_local_test_copies_note": "该组指挥资格、锁船和重建记录取自显示更新前的离线副本。三座基地的生产测试取自本次成品。"
 }
