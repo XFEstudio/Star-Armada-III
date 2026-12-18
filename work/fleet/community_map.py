@@ -8,11 +8,13 @@ import sys
 from pathlib import Path
 
 from editor_pack import dst, gs, mpyq, pack, unpacked, getblock
+from fleet import native_trials, epimetheus
+from fleet.base import code
 
 BASE = Path("国服1.3版") / dst
 BASE_SHA = "41035cbeaf6636c403a8b1cb58332d8d9df6da1976c90a6ad78e3b671c85b461"
-SITE = "https://sc.xfe.studio"
-DOMAIN = SITE.split("//")[1]
+SITE = "sc.xfe.studio"
+DOMAIN = SITE
 GROUP = "849531097"
 WEBSITE = "DocInfo/Website"
 DESCRIPTION = "DocInfo/DescLong"
@@ -101,12 +103,18 @@ def build(label):
     out = dest / dst
     a = mpyq.MPQArchive(str(BASE))
     text = update_text(a.read_file(gs))
+    updates = {gs.encode(): text}
+    native_trials.apply(updates, a)
+    proto = epimetheus.apply(updates, a)
+    text = updates[gs.encode()]
+    assert len(text) < 2000000
     values = parse_text(text)
     header = update_header(a.read_file(HEADER), values)
     for data in (text, header):
         assert not re.search(b"754496540|stararmada2[.]prophpbb[.]com|patreon[.]com", data, re.I)
     dest.mkdir()
-    pack(BASE, out, {gs.encode(): text, HEADER: header})
+    updates[HEADER] = header
+    pack(BASE, out, updates.copy())
     b = mpyq.MPQArchive(str(out))
     assert a.files == b.files
     assert b.read_file(HEADER) == header and b.read_file(gs) == text
@@ -115,8 +123,11 @@ def build(label):
     for key, digest in entries.items():
         if key == "(attributes)" or hashlib.sha256(unpacked(*getblock(a, key.encode()))).hexdigest() != digest:
             changes.append(key)
-    assert set(changes) == {gs, "DocumentHeader", "(attributes)"}
-    assert a.read_file("SA3Pure.galaxy") == b.read_file("SA3Pure.galaxy")
+    assert set(changes) == {k.decode() for k in updates} | {"(attributes)"}
+    assert b.read_file(code) == native_trials.team_events(a.read_file(code))
+    assert b'SA3NativeLog' not in b.read_file(code)
+    for key, expected in updates.items():
+        assert b.read_file(key) == expected
     a.file.close()
     b.file.close()
     checks = {}
@@ -124,7 +135,8 @@ def build(label):
         checks[tool] = json.loads(subprocess.check_output([sys.executable, f"work/modes/{tool}.py", str(out)]))
     assert checks["team_check"]["variantRuns"] == 24832 and checks["team_check"]["fallbackRuns"] == 24
     report = dict(base=BASE_SHA, sha256=sha(out), entries=len(entries), changed=changes,
-                  website=SITE, group=GROUP, strings_bytes=len(text), checks=checks)
+                  website=SITE, group=GROUP, strings_bytes=len(text), checks=checks,
+                  native_trials=native_trials.ROUTES, prototype=proto)
     (dest / "verified.json").write_bytes((json.dumps(report, ensure_ascii=False, indent=2) + "\n").encode())
     print("PASS", report["sha256"], changes, len(text))
 
