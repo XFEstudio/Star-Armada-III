@@ -1,0 +1,14 @@
+[
+  "BankList.xml",
+  "Base.SC2Data\\GameData\\AbilData.xml",
+  "Base.SC2Data\\GameData\\BehaviorData.xml",
+  "Base.SC2Data\\GameData\\EffectData.xml",
+  "Base.SC2Data\\GameData\\UnitData.xml",
+  "Base.SC2Data\\GameData\\UpgradeData.xml",
+  "Base.SC2Data\\GameData\\ValidatorData.xml",
+  "Base.SC2Data\\GameData\\WeaponData.xml",
+  "DocumentHeader",
+  "SA3Pure.galaxy",
+  "zhCN.SC2Data\\LocalizedData\\GameStrings.txt",
+  "zhCN.SC2Data\\LocalizedData\\TriggerStrings.txt"
+]

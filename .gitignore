@@ -4,6 +4,10 @@
 *.SC2Replay
 *.SC2Bank
 *.SC2Map
+*.SC2Mod
+!/双版本分账号发布/Maps/星系舰队III纯净版.SC2Map
+!/双版本分账号发布/Maps/星系舰队III 2027.SC2Map
+!/双版本分账号发布/Mods/SA3_2027_Assets.SC2Mod
 !/国服1.1版/星系舰队III纯净版.SC2Map
 !/国服1.2版/星系舰队III纯净版.SC2Map
 !/国服1.3版/星系舰队III纯净版.SC2Map
@@ -36,9 +40,12 @@
 !/work/check.js
 !/work/ballot/
 !/work/fleet/
+!/work/split_release/
 !/work/zhfix/
 !/work/modes/
 /work/*/*
+!/work/split_release/paths.json
+!/work/split_release/*.patch.gz
 !/work/*/*.py
 !/work/*/*.cjs
 !/work/*/*.md
